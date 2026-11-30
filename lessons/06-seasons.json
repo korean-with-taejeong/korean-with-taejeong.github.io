@@ -1,0 +1,1307 @@
+{
+ "id": "06-seasons",
+ "num": {
+  "en": "Lesson 6",
+  "de": "Lektion 6",
+  "ko": "6과"
+ },
+ "title": {
+  "en": "Korea’s four seasons",
+  "de": "Die vier Jahreszeiten in Korea",
+  "ko": "한국의 사계절"
+ },
+ "level": "A1",
+ "xl": "de",
+ "voice": "Danbi",
+ "model": "eleven_v4",
+ "focus": {
+  "de": "-지 않아요 · 바람이 많이 불어요 · [따뜨태요] · ㅎ fällt weg",
+  "ko": "-지 않아요 · 바람이 많이 불어요 · 격음화 · ㅎ 탈락"
+ },
+ "audio": "audio/06-seasons.mp3",
+ "text": "한국은 봄, 여름, 가을, 겨울이 있어요. 봄은 바람이 많이 불어요. 하지만 따뜻해요. 여름은 아주 더워요. 자주 비가 와요. 가을은 날씨가 맑아요. 춥지 않아요. 그리고 덥지 않아요. 겨울은 추워요. 눈도 내려요.",
+ "words": [
+  {
+   "t": "한국은",
+   "s": 0.0,
+   "e": 0.7,
+   "p": "한구근",
+   "tags": [
+    "연음"
+   ],
+   "r": "hangugeun"
+  },
+  {
+   "t": "봄,",
+   "s": 1.0,
+   "e": 1.2,
+   "r": "bom"
+  },
+  {
+   "t": "여름,",
+   "s": 1.44,
+   "e": 1.84,
+   "r": "yeoreum"
+  },
+  {
+   "t": "가을,",
+   "s": 2.16,
+   "e": 2.56,
+   "r": "gaeul"
+  },
+  {
+   "t": "겨울이",
+   "s": 2.76,
+   "e": 3.04,
+   "p": "겨우리",
+   "tags": [
+    "연음"
+   ],
+   "r": "gyeouri"
+  },
+  {
+   "t": "있어요.",
+   "s": 3.12,
+   "e": 3.6,
+   "p": "이써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "isseoyo"
+  },
+  {
+   "t": "봄은",
+   "s": 4.32,
+   "e": 4.64,
+   "p": "보믄",
+   "tags": [
+    "연음"
+   ],
+   "r": "bomeun"
+  },
+  {
+   "t": "바람이",
+   "s": 4.72,
+   "e": 5.12,
+   "p": "바라미",
+   "tags": [
+    "연음"
+   ],
+   "r": "barami",
+   "f": 1
+  },
+  {
+   "t": "많이",
+   "s": 5.24,
+   "e": 5.44,
+   "p": "마니",
+   "tags": [
+    "ㅎ 탈락",
+    "연음"
+   ],
+   "r": "mani"
+  },
+  {
+   "t": "불어요.",
+   "s": 5.52,
+   "e": 5.84,
+   "p": "부러요",
+   "tags": [
+    "연음"
+   ],
+   "r": "bureoyo"
+  },
+  {
+   "t": "하지만",
+   "s": 6.24,
+   "e": 6.72,
+   "r": "hajiman"
+  },
+  {
+   "t": "따뜻해요.",
+   "s": 6.84,
+   "e": 7.36,
+   "p": "따뜨태요",
+   "tags": [
+    "받침 대표음",
+    "격음화"
+   ],
+   "r": "ttatteutaeyo",
+   "f": 1
+  },
+  {
+   "t": "여름은",
+   "s": 8.08,
+   "e": 8.72,
+   "p": "여르믄",
+   "tags": [
+    "연음"
+   ],
+   "r": "yeoreumeun"
+  },
+  {
+   "t": "아주",
+   "s": 8.8,
+   "e": 9.12,
+   "r": "aju"
+  },
+  {
+   "t": "더워요.",
+   "s": 9.2,
+   "e": 9.76,
+   "r": "deowoyo",
+   "f": 1
+  },
+  {
+   "t": "자주",
+   "s": 10.16,
+   "e": 10.48,
+   "r": "jaju"
+  },
+  {
+   "t": "비가",
+   "s": 10.56,
+   "e": 10.72,
+   "r": "biga",
+   "f": 1
+  },
+  {
+   "t": "와요.",
+   "s": 10.8,
+   "e": 11.06,
+   "r": "wayo"
+  },
+  {
+   "t": "가을은",
+   "s": 11.92,
+   "e": 12.4,
+   "p": "가으른",
+   "tags": [
+    "연음"
+   ],
+   "r": "gaeureun"
+  },
+  {
+   "t": "날씨가",
+   "s": 12.48,
+   "e": 12.88,
+   "r": "nalssiga"
+  },
+  {
+   "t": "맑아요.",
+   "s": 12.96,
+   "e": 13.44,
+   "p": "말가요",
+   "tags": [
+    "연음"
+   ],
+   "r": "malgayo",
+   "f": 1
+  },
+  {
+   "t": "춥지",
+   "s": 13.88,
+   "e": 14.08,
+   "p": "춥찌",
+   "tags": [
+    "경음화"
+   ],
+   "r": "chupjji",
+   "f": 1
+  },
+  {
+   "t": "않아요.",
+   "s": 14.16,
+   "e": 14.52,
+   "p": "아나요",
+   "tags": [
+    "ㅎ 탈락",
+    "연음"
+   ],
+   "r": "anayo"
+  },
+  {
+   "t": "그리고",
+   "s": 14.96,
+   "e": 15.32,
+   "r": "geurigo"
+  },
+  {
+   "t": "덥지",
+   "s": 15.6,
+   "e": 15.84,
+   "p": "덥찌",
+   "tags": [
+    "경음화"
+   ],
+   "r": "deopjji",
+   "f": 1
+  },
+  {
+   "t": "않아요.",
+   "s": 15.92,
+   "e": 16.26,
+   "p": "아나요",
+   "tags": [
+    "ㅎ 탈락",
+    "연음"
+   ],
+   "r": "anayo"
+  },
+  {
+   "t": "겨울은",
+   "s": 17.16,
+   "e": 17.6,
+   "p": "겨우른",
+   "tags": [
+    "연음"
+   ],
+   "r": "gyeoureun"
+  },
+  {
+   "t": "추워요.",
+   "s": 17.68,
+   "e": 18.1,
+   "r": "chuwoyo",
+   "f": 1
+  },
+  {
+   "t": "눈도",
+   "s": 18.48,
+   "e": 18.8,
+   "r": "nundo",
+   "f": 1
+  },
+  {
+   "t": "내려요.",
+   "s": 18.88,
+   "e": 19.3,
+   "r": "naeryeoyo"
+  }
+ ],
+ "segs": [
+  {
+   "w": [
+    0,
+    0
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    0.0,
+    0.77
+   ]
+  },
+  {
+   "w": [
+    1,
+    1
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    0.77,
+    1.37
+   ]
+  },
+  {
+   "w": [
+    2,
+    2
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    1.37,
+    2.04
+   ]
+  },
+  {
+   "w": [
+    3,
+    3
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    2.04,
+    2.62
+   ]
+  },
+  {
+   "w": [
+    4,
+    5
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    2.62,
+    3.68
+   ]
+  },
+  {
+   "w": [
+    6,
+    9
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    4.1,
+    5.92
+   ]
+  },
+  {
+   "w": [
+    10,
+    11
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    6.14,
+    7.44
+   ]
+  },
+  {
+   "w": [
+    12,
+    14
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    7.96,
+    9.84
+   ]
+  },
+  {
+   "w": [
+    15,
+    17
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    10.02,
+    11.14
+   ]
+  },
+  {
+   "w": [
+    18,
+    20
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    11.72,
+    13.52
+   ]
+  },
+  {
+   "w": [
+    21,
+    22
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    13.68,
+    14.6
+   ]
+  },
+  {
+   "w": [
+    23,
+    23
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    14.84,
+    15.38
+   ]
+  },
+  {
+   "w": [
+    24,
+    25
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    15.38,
+    16.34
+   ]
+  },
+  {
+   "w": [
+    26,
+    27
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    16.96,
+    18.18
+   ]
+  },
+  {
+   "w": [
+    28,
+    29
+   ],
+   "tone": "↘",
+   "pause": "",
+   "t": [
+    18.34,
+    19.44
+   ]
+  }
+ ],
+ "paras": [
+  {
+   "id": "a",
+   "key": "A",
+   "title": {
+    "de": "Frühling und Sommer",
+    "ko": "봄과 여름"
+   },
+   "segs": [
+    0,
+    8
+   ],
+   "chunks": [
+    [
+     0
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "tr": {
+    "de": "In Korea gibt es Frühling, Sommer, Herbst und Winter. Im Frühling ist es sehr windig. Aber es ist warm. Im Sommer ist es sehr heiß. Es regnet oft.",
+    "ko": "In Korea gibt es Frühling, Sommer, Herbst und Winter. Im Frühling ist es sehr windig. Aber es ist warm. Im Sommer ist es sehr heiß. Es regnet oft."
+   },
+   "items": [
+    [
+     "발음 변화",
+     0,
+     0,
+     {
+      "de": "ㄱ rutscht zu 은 (연음) → [한구근].",
+      "ko": "ㄱ이 넘어가요(연음) → [한구근]."
+     }
+    ],
+    [
+     "억양",
+     0,
+     "@t",
+     {
+      "de": "Erst das Thema: Bei 한국 geht die Stimme hoch, bei 은 kommt sie etwas herunter – aber der Satz ist noch nicht zu Ende →.",
+      "ko": "주제 먼저. \"한국\"에서 올라가고 \"은\"에서 조금 내려오지만 문장은 이어져요 →."
+     }
+    ],
+    [
+     "쉼",
+     0,
+     "@p",
+     {
+      "de": "Kurze Pause (|) nach 한국은 – im Audio etwa 0,15 Sekunden.",
+      "ko": "\"한국은\" 뒤에서 짧게 쉬어요 (|). 약 0.15초."
+     }
+    ],
+    [
+     "억양",
+     1,
+     "@t",
+     {
+      "de": "Aufzählung: Bei jedem Komma geht die Stimme leicht nach oben → – so hört man, dass noch etwas kommt. Fast keine Pause bei den Kommas.",
+      "ko": "나열: 쉼표마다 살짝 올려요 →. 쉼표에서 거의 쉬지 않아요."
+     }
+    ],
+    [
+     "소리",
+     2,
+     2,
+     {
+      "de": "여름: 여 mit ㅕ (offen, Lippen nicht rund), 름 mit ㅡ (Lippen breit, nicht rund).",
+      "ko": "여름: ㅕ와 ㅡ는 입술을 둥글게 하지 않아요."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     4,
+     {
+      "de": "ㄹ rutscht zu 이 (연음) → [겨우리].",
+      "ko": "ㄹ이 넘어가요(연음) → [겨우리]."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     5,
+     {
+      "de": "ㅆ rutscht zu 어 (연음) → [이써요].",
+      "ko": "ㅆ이 넘어가요(연음) → [이써요]."
+     }
+    ],
+    [
+     "억양",
+     4,
+     "@t",
+     {
+      "de": "Erst hier ist der Satz zu Ende: Die Stimme fällt ↘.",
+      "ko": "여기서 문장이 끝나요. 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     4,
+     "@p",
+     {
+      "de": "Lange Pause (||) zwischen den Sätzen – etwa 0,6 Sekunden.",
+      "ko": "문장 사이에서 길게 쉬어요 (||). 약 0.6초."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     6,
+     {
+      "de": "ㅁ rutscht zu 은 (연음) → [보믄].",
+      "ko": "ㅁ이 넘어가요(연음) → [보믄]."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     7,
+     {
+      "de": "ㅁ rutscht zu 이 (연음) → [바라미].",
+      "ko": "ㅁ이 넘어가요(연음) → [바라미]."
+     }
+    ],
+    [
+     "강조",
+     5,
+     7,
+     {
+      "de": "Neue Information: der Wind (바람). Koreanisch hat keine Wortbetonung – fett markiert nur neue Information und Gegensätze.",
+      "ko": "새 정보: \"바람\". 한국어에는 단어 강세가 없어서, 굵은 글씨는 새 정보와 대조만 표시해요."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     8,
+     {
+      "de": "많이 → [마니]: Das ㅎ in ㄶ hört man vor einem Vokal nicht (ㅎ 탈락), und ㄴ rutscht weiter (연음).",
+      "ko": "ㄶ의 ㅎ은 모음 앞에서 소리 나지 않고(ㅎ 탈락), ㄴ이 넘어가요(연음) → [마니]."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     9,
+     {
+      "de": "ㄹ rutscht zu 어 (연음) → [부러요]. ㄹ zwischen zwei Vokalen klingt wie ein kurzes, weiches „r“.",
+      "ko": "ㄹ이 넘어가요(연음) → [부러요]. 모음 사이의 ㄹ은 가볍게 [r]."
+     }
+    ],
+    [
+     "억양",
+     5,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "억양",
+     6,
+     "@t",
+     {
+      "de": "하지만 (aber) und 따뜻해요 ohne Pause hintereinander. Am Ende fällt die Stimme ↘.",
+      "ko": "\"하지만\" 뒤에서 쉬지 않고 \"따뜻해요\"까지. 끝을 내려요 ↘."
+     }
+    ],
+    [
+     "발음 변화",
+     6,
+     11,
+     {
+      "de": "따뜻해요 → [따뜨태요]: ㅅ am Silbenende klingt wie [ㄷ] (받침 대표음), und [ㄷ] + ㅎ wird zu [ㅌ] mit Luftstoß (격음화). Im Audio hörst du nach einer kurzen Stille einen Hauch.",
+      "ko": "받침 ㅅ은 [ㄷ](받침 대표음), [ㄷ]+ㅎ은 [ㅌ](격음화) → [따뜨태요]. 음성에서 잠깐 막혔다가 바람 소리가 나요."
+     }
+    ],
+    [
+     "강조",
+     6,
+     11,
+     {
+      "de": "Gegensatz nach 하지만: windig – ABER warm.",
+      "ko": "\"하지만\" 뒤의 대조: 바람이 불지만 \"따뜻해요\"."
+     }
+    ],
+    [
+     "소리",
+     6,
+     11,
+     {
+      "de": "따 und 뜨 mit gespanntem ㄸ: Zunge fest, kein Luftstoß. 태 dagegen mit Luftstoß (ㅌ).",
+      "ko": "\"따\", \"뜨\"는 된소리(바람 없이), \"태\"는 거센소리(바람 있게)."
+     }
+    ],
+    [
+     "발음 변화",
+     7,
+     12,
+     {
+      "de": "ㅁ rutscht zu 은 (연음) → [여르믄].",
+      "ko": "ㅁ이 넘어가요(연음) → [여르믄]."
+     }
+    ],
+    [
+     "강조",
+     7,
+     14,
+     {
+      "de": "Neue Information: heiß (더워요). 아주 = sehr.",
+      "ko": "새 정보: \"더워요\". 아주 = 매우."
+     }
+    ],
+    [
+     "억양",
+     7,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "강조",
+     8,
+     16,
+     {
+      "de": "Neue Information: Regen (비).",
+      "ko": "새 정보: \"비\"."
+     }
+    ],
+    [
+     "소리",
+     8,
+     17,
+     {
+      "de": "와 ist eine Silbe: schnell von „o“ zu „a“ – wie „wa“.",
+      "ko": "\"와\"는 한 소리로 빠르게."
+     }
+    ],
+    [
+     "억양",
+     8,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "한국은 → | 봄, → 여름, → 가을, → 겨울이 있어요 ↘ ||",
+      "ko": "한국은 → | 봄, → 여름, → 가을, → 겨울이 있어요 ↘ ||"
+     },
+     {
+      "de": "Erst das Thema (Korea), kurze Pause, dann die Aufzählung. Bei jedem Komma bleibt die Stimme oben, erst am Satzende fällt sie.",
+      "ko": "주제 → 짧은 쉼 → 나열. 쉼표에서는 높게, 문장 끝에서 내려요."
+     }
+    ],
+    [
+     {
+      "de": "봄은 … / 여름은 …",
+      "ko": "봄은 … / 여름은 …"
+     },
+     {
+      "de": "Jeder Satz beginnt mit der Jahreszeit + 은. 은/는 stellt die Jahreszeiten einander gegenüber.",
+      "ko": "문장마다 계절 + \"은\". \"은/는\"으로 계절을 대조해요."
+     }
+    ],
+    [
+     {
+      "de": "[따뜨태요] · [마니]",
+      "ko": "[따뜨태요] · [마니]"
+     },
+     {
+      "de": "ㅅ + ㅎ wird zu einem behauchten [ㅌ]. Im ㄶ von 많이 hört man das ㅎ nicht.",
+      "ko": "ㅅ+ㅎ → [ㅌ]. \"많이\"의 ㅎ은 소리 나지 않아요."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "N은/는 N이/가 있어요",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "(In) N gibt es …",
+      "ko": "N에 …이/가 있다"
+     },
+     "note": {
+      "de": "한국은 봄, 여름, 가을, 겨울이 있어요 = In Korea gibt es Frühling, Sommer, Herbst und Winter. Wie in Lektion 2: 책상 위에는 사진이 있어요.",
+      "ko": "2과의 \"책상 위에는 사진이 있어요\"와 같은 형태."
+     },
+     "s": 4
+    },
+    {
+     "de": "봄 · 여름 · 가을 · 겨울",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "Frühling · Sommer · Herbst · Winter",
+      "ko": "사계절"
+     },
+     "note": {
+      "de": "Jahreszeit = 계절. Die vier Jahreszeiten = 사계절.",
+      "ko": "계절, 사계절."
+     },
+     "s": 1
+    },
+    {
+     "de": "바람이 (많이) 불어요",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Es ist (sehr) windig. Wörtlich: Der Wind weht viel.",
+      "ko": "바람이 세게, 자주 불다"
+     },
+     "note": {
+      "de": "불다 = wehen. 많이 = viel.",
+      "ko": "불다 → 불어요."
+     },
+     "s": 5
+    },
+    {
+     "de": "하지만",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "aber (am Satzanfang)",
+      "ko": "앞과 반대되는 내용"
+     },
+     "note": {
+      "de": "Kennst du aus Lektion 3: 맑았어요. 하지만 쌀쌀했어요.",
+      "ko": "3과: 맑았어요. 하지만 쌀쌀했어요."
+     },
+     "s": 6
+    },
+    {
+     "de": "따뜻하다 · 덥다",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "warm · heiß",
+      "ko": "알맞게 따뜻하다 · 덥다"
+     },
+     "note": {
+      "de": "덥다 → 더워요: ㅂ wird zu 워 (ㅂ-unregelmäßig).",
+      "ko": "덥다 → 더워요 (ㅂ 불규칙)."
+     },
+     "s": 7
+    },
+    {
+     "de": "아주",
+     "tag": {
+      "de": "Wort",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "sehr",
+      "ko": "매우"
+     },
+     "note": {
+      "de": "아주 더워요 = sehr heiß. Ähnlich: 정말 (wirklich), 너무 (sehr / zu).",
+      "ko": "비슷한 말: 정말, 너무."
+     },
+     "s": 7
+    },
+    {
+     "de": "자주",
+     "tag": {
+      "de": "Wort",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "oft",
+      "ko": "여러 번, 잦게"
+     },
+     "note": {
+      "de": "자주 비가 와요 = Es regnet oft. Genauso richtig: 비가 자주 와요.",
+      "ko": "\"비가 자주 와요\"도 같은 뜻."
+     },
+     "s": 8
+    },
+    {
+     "de": "비가 와요",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Es regnet. Wörtlich: Regen kommt.",
+      "ko": "비가 내리다"
+     },
+     "note": {
+      "de": "Genauso: 눈이 와요 = Es schneit.",
+      "ko": "눈이 와요."
+     },
+     "s": 8
+    }
+   ],
+   "checks": [
+    {
+     "de": "Nach 한국은 eine kurze Pause, dann 봄, 여름, 가을, 겨울 ohne Stopp – bei den Kommas blieb die Stimme oben.",
+     "ko": "\"한국은\" 뒤에서 짧게 쉬고, 계절 이름은 멈추지 않고 높게 이어 읽었다."
+    },
+    {
+     "de": "많이 klang wie [마니] – ohne h.",
+     "ko": "\"많이\"를 [마니]로 읽었다."
+    },
+    {
+     "de": "따뜻해요 klang wie [따뜨태요] – mit Hauch bei 태.",
+     "ko": "\"따뜻해요\"를 [따뜨태요]로 읽었다."
+    },
+    {
+     "de": "봄은 [보믄], 바람이 [바라미], 여름은 [여르믄] habe ich verbunden.",
+     "ko": "[보믄], [바라미], [여르믄]을 이어 읽었다."
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "key": "B",
+   "title": {
+    "de": "Herbst und Winter",
+    "ko": "가을과 겨울"
+   },
+   "segs": [
+    9,
+    14
+   ],
+   "chunks": [
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     10,
+     11,
+     12
+    ],
+    [
+     13
+    ],
+    [
+     14
+    ],
+    [
+     13,
+     14
+    ]
+   ],
+   "tr": {
+    "de": "Im Herbst ist das Wetter klar und schön. Es ist nicht kalt. Und es ist nicht heiß. Im Winter ist es kalt. Es schneit auch.",
+    "ko": "Im Herbst ist das Wetter klar und schön. Es ist nicht kalt. Und es ist nicht heiß. Im Winter ist es kalt. Es schneit auch."
+   },
+   "items": [
+    [
+     "발음 변화",
+     9,
+     18,
+     {
+      "de": "ㄹ rutscht zu 은 (연음) → [가으른]. Das ㄹ klingt hier wie ein weiches „r“.",
+      "ko": "ㄹ이 넘어가요(연음) → [가으른]."
+     }
+    ],
+    [
+     "소리",
+     9,
+     19,
+     {
+      "de": "날씨: 씨 mit gespanntem ㅆ – scharf, ohne Luftstoß (wie in Lektion 3).",
+      "ko": "\"씨\"는 된소리 ㅆ."
+     }
+    ],
+    [
+     "발음 변화",
+     9,
+     20,
+     {
+      "de": "맑 hat zwei Endkonsonanten (ㄺ): ㄹ bleibt, ㄱ rutscht zu 아 (연음) → [말가요]. Kennst du aus Lektion 3: [말가써요].",
+      "ko": "겹받침 ㄺ: ㄹ은 남고 ㄱ이 넘어가요(연음) → [말가요]."
+     }
+    ],
+    [
+     "강조",
+     9,
+     20,
+     {
+      "de": "Neue Information: klares, schönes Wetter (맑아요).",
+      "ko": "새 정보: \"맑아요\"."
+     }
+    ],
+    [
+     "억양",
+     9,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "발음 변화",
+     10,
+     21,
+     {
+      "de": "춥지 → [춥찌]: Nach ㅂ am Silbenende wird ㅈ gespannt [ㅉ] (경음화). Das ㅂ nicht „explodieren“ lassen – die Lippen nur kurz schließen.",
+      "ko": "받침 ㅂ 뒤의 ㅈ은 된소리 [ㅉ](경음화) → [춥찌]. 받침 ㅂ은 터뜨리지 않아요."
+     }
+    ],
+    [
+     "강조",
+     10,
+     21,
+     {
+      "de": "Gegensatz: nicht KALT (춥지 않아요) … und nicht HEISS (덥지 않아요).",
+      "ko": "대조: \"춥지\" 않아요 / \"덥지\" 않아요."
+     }
+    ],
+    [
+     "발음 변화",
+     10,
+     22,
+     {
+      "de": "않아요 → [아나요]: Das ㅎ in ㄶ hört man nicht (ㅎ 탈락), ㄴ rutscht weiter (연음).",
+      "ko": "ㄶ의 ㅎ은 소리 나지 않고(ㅎ 탈락), ㄴ이 넘어가요(연음) → [아나요]."
+     }
+    ],
+    [
+     "억양",
+     10,
+     "@t",
+     {
+      "de": "Verneinung mit -지 않아요 – am Satzende fällt die Stimme ↘.",
+      "ko": "부정 \"-지 않아요\". 끝을 내려요 ↘."
+     }
+    ],
+    [
+     "억양",
+     11,
+     "@t",
+     {
+      "de": "그리고 (und): Am Ende geht die Stimme hoch →, dann kommt eine Pause.",
+      "ko": "\"그리고\": 끝을 올리고 → 잠깐 쉬어요."
+     }
+    ],
+    [
+     "쉼",
+     11,
+     "@p",
+     {
+      "de": "Kurze Pause (|) nach 그리고 – im Audio etwa 0,3 Sekunden mit einem Atemzug.",
+      "ko": "\"그리고\" 뒤에서 짧게 쉬어요 (|). 약 0.3초."
+     }
+    ],
+    [
+     "발음 변화",
+     12,
+     24,
+     {
+      "de": "덥지 → [덥찌]: wie 춥지 – nach ㅂ wird ㅈ gespannt (경음화).",
+      "ko": "\"춥지\"처럼 → [덥찌](경음화)."
+     }
+    ],
+    [
+     "강조",
+     12,
+     24,
+     {
+      "de": "Der zweite Teil des Gegensatzes: nicht heiß.",
+      "ko": "대조의 두 번째: \"덥지\" 않아요."
+     }
+    ],
+    [
+     "억양",
+     12,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "발음 변화",
+     13,
+     26,
+     {
+      "de": "ㄹ rutscht zu 은 (연음) → [겨우른].",
+      "ko": "ㄹ이 넘어가요(연음) → [겨우른]."
+     }
+    ],
+    [
+     "강조",
+     13,
+     27,
+     {
+      "de": "Neue Information: kalt (추워요).",
+      "ko": "새 정보: \"추워요\"."
+     }
+    ],
+    [
+     "소리",
+     13,
+     27,
+     {
+      "de": "추 mit ㅊ: mit Luftstoß. 워 = schnell von „u“ zu „o“.",
+      "ko": "\"추\"는 거센소리 ㅊ. \"워\"는 한 소리로."
+     }
+    ],
+    [
+     "억양",
+     13,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "강조",
+     14,
+     28,
+     {
+      "de": "Neue Information: Schnee (눈). 도 = auch: Es ist kalt, und es schneit AUCH.",
+      "ko": "새 정보: \"눈\". \"도\" = 또한."
+     }
+    ],
+    [
+     "소리",
+     14,
+     28,
+     {
+      "de": "눈 mit ㅜ: Lippen rund wie beim deutschen „u“. Nicht 는 (ㅡ, Lippen breit).",
+      "ko": "\"눈\"은 ㅜ(입술 둥글게). \"는\"이 아니에요."
+     }
+    ],
+    [
+     "억양",
+     14,
+     "@t",
+     {
+      "de": "Ende des Textes: Die Stimme fällt ↘.",
+      "ko": "글의 끝: 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "춥지 않아요 ↘ || 그리고 → | 덥지 않아요 ↘",
+      "ko": "춥지 않아요 ↘ || 그리고 → | 덥지 않아요 ↘"
+     },
+     {
+      "de": "Zwei Verneinungen mit -지 않아요: nicht kalt – und nicht heiß. Nach 그리고 eine kurze Pause.",
+      "ko": "\"-지 않아요\" 두 번: 춥지 않고 덥지도 않아요. \"그리고\" 뒤에서 짧게 쉬어요."
+     }
+    ],
+    [
+     {
+      "de": "[가으른] · [겨우른]",
+      "ko": "[가으른] · [겨우른]"
+     },
+     {
+      "de": "ㄹ rutscht zum Vokal und klingt wie ein weiches „r“ – genau wie im Unterricht notiert.",
+      "ko": "ㄹ이 모음으로 넘어가 [r]처럼 들려요."
+     }
+    ],
+    [
+     {
+      "de": "[춥찌] · [덥찌] · [아나요]",
+      "ko": "[춥찌] · [덥찌] · [아나요]"
+     },
+     {
+      "de": "Nach ㅂ wird ㅈ gespannt; im ㄶ von 않아요 hört man das ㅎ nicht.",
+      "ko": "ㅂ 뒤 경음화, \"않아요\"의 ㅎ 탈락."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "-지 않아요",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "nicht … (Verneinung)",
+      "ko": "부정"
+     },
+     "note": {
+      "de": "춥다 → 춥지 않아요 (nicht kalt). 덥다 → 덥지 않아요 (nicht heiß). Kürzere Form: 안 추워요, 안 더워요.",
+      "ko": "짧은 부정: 안 추워요, 안 더워요."
+     },
+     "s": 10
+    },
+    {
+     "de": "그리고",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "und (am Satzanfang)",
+      "ko": "앞 문장에 덧붙일 때"
+     },
+     "note": {
+      "de": "Verbindet zwei Sätze: 춥지 않아요. 그리고 덥지 않아요.",
+      "ko": "춥지 않아요. 그리고 덥지 않아요."
+     },
+     "s": 11
+    },
+    {
+     "de": "날씨가 맑아요",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Das Wetter ist klar und schön.",
+      "ko": "구름이 없고 화창하다"
+     },
+     "note": {
+      "de": "Kennst du aus Lektion 3: 날씨가 맑았어요 (Vergangenheit).",
+      "ko": "3과: 날씨가 맑았어요."
+     },
+     "s": 9
+    },
+    {
+     "de": "춥다 → 추워요",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "kalt sein → ist kalt (ㅂ-unregelmäßig)",
+      "ko": "ㅂ 불규칙"
+     },
+     "note": {
+      "de": "ㅂ wird zu 워: 춥다 → 추워요, 덥다 → 더워요. Vergangenheit: 추웠어요 (Lektion 3).",
+      "ko": "춥다 → 추워요 → 추웠어요."
+     },
+     "s": 13
+    },
+    {
+     "de": "눈(도) 내려요",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Es schneit (auch).",
+      "ko": "눈이 내리다"
+     },
+     "note": {
+      "de": "눈 = Schnee (aber auch: Auge!). 내리다 = fallen. Genauso: 눈이 와요. 도 = auch.",
+      "ko": "눈이 와요. \"도\" = 또한."
+     },
+     "s": 14
+    }
+   ],
+   "checks": [
+    {
+     "de": "가을은 [가으른] und 겨울은 [겨우른] mit weichem r.",
+     "ko": "[가으른], [겨우른]을 정확히 읽었다."
+    },
+    {
+     "de": "춥지 [춥찌] und 덥지 [덥찌] mit gespanntem ㅉ.",
+     "ko": "[춥찌], [덥찌]를 된소리로 읽었다."
+    },
+    {
+     "de": "않아요 klang wie [아나요] – ohne h.",
+     "ko": "\"않아요\"를 [아나요]로 읽었다."
+    },
+    {
+     "de": "Nach 그리고 eine kurze Pause; alle Sätze fallen am Ende ↘.",
+     "ko": "\"그리고\" 뒤에서 짧게 쉬고, 모든 문장 끝을 내렸다 ↘."
+    }
+   ]
+  }
+ ],
+ "fullChecks": [
+  {
+   "de": "Lange Pausen zwischen den Sätzen – kurze nur nach 한국은 und 그리고.",
+   "ko": "문장 사이에서 길게, \"한국은\"과 \"그리고\" 뒤에서만 짧게 쉬었다."
+  },
+  {
+   "de": "Alle Sätze enden fallend ↘.",
+   "ko": "모든 문장 끝을 내렸다 ↘."
+  },
+  {
+   "de": "[따뜨태요], [마니] und [아나요] waren richtig.",
+   "ko": "[따뜨태요], [마니], [아나요]를 정확히 읽었다."
+  },
+  {
+   "de": "Meine Aufnahme ist ungefähr so lang wie das Vorbild (etwa 19 Sekunden).",
+   "ko": "내 녹음 길이가 원어민과 비슷했다 (약 19초)."
+  }
+ ]
+}
