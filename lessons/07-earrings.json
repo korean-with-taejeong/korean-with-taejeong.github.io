@@ -1,0 +1,1150 @@
+{
+ "id": "07-earrings",
+ "num": {
+  "en": "Lesson 7",
+  "de": "Lektion 7",
+  "ko": "7과"
+ },
+ "title": {
+  "en": "Earrings as a gift",
+  "de": "Ohrringe als Geschenk",
+  "ko": "귀걸이 선물"
+ },
+ "level": "A2",
+ "xl": "de",
+ "voice": "Danbi · Minho",
+ "model": "eleven_v4",
+ "focus": {
+  "de": "-(으)려고 해요 · -아/어 보세요 · -고 싶지 않아요 · -(으)니까요",
+  "ko": "-(으)려고 해요 · -아/어 보세요 · -고 싶지 않아요 · -(으)니까요"
+ },
+ "audio": "audio/07-earrings.mp3",
+ "text": "귀걸이를 선물하려고 해요. 어디에서 살 수 있어요? 명동에 가 보세요. 명동은 너무 시끄러웠어요. 명동에 가고 싶지 않아요. 강남은 어때요? 강남에 귀걸이 가게가 많으니까요. 후안 씨에게서 들었어요. 아, 알겠어요. 고마워요.",
+ "words": [
+  {
+   "t": "귀걸이를",
+   "s": 0.0,
+   "e": 0.64,
+   "p": "귀거리를",
+   "tags": [
+    "연음"
+   ],
+   "r": "gwigeorireul"
+  },
+  {
+   "t": "선물하려고",
+   "s": 0.72,
+   "e": 1.28,
+   "r": "seonmulharyeogo"
+  },
+  {
+   "t": "해요.",
+   "s": 1.36,
+   "e": 1.74,
+   "r": "haeyo"
+  },
+  {
+   "t": "어디에서",
+   "s": 2.24,
+   "e": 2.72,
+   "r": "eodieseo",
+   "f": 1
+  },
+  {
+   "t": "살",
+   "s": 2.8,
+   "e": 2.96,
+   "r": "sal"
+  },
+  {
+   "t": "수",
+   "s": 3.0,
+   "e": 3.04,
+   "p": "쑤",
+   "tags": [
+    "경음화"
+   ],
+   "r": "ssu"
+  },
+  {
+   "t": "있어요?",
+   "s": 3.16,
+   "e": 3.58,
+   "p": "이써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "isseoyo"
+  },
+  {
+   "t": "명동에",
+   "s": 4.16,
+   "e": 4.64,
+   "r": "myeongdonge",
+   "f": 1
+  },
+  {
+   "t": "가",
+   "s": 4.72,
+   "e": 4.8,
+   "r": "ga"
+  },
+  {
+   "t": "보세요.",
+   "s": 4.84,
+   "e": 5.36,
+   "r": "boseyo"
+  },
+  {
+   "t": "명동은",
+   "s": 6.08,
+   "e": 6.72,
+   "r": "myeongdongeun"
+  },
+  {
+   "t": "너무",
+   "s": 6.88,
+   "e": 7.2,
+   "r": "neomu"
+  },
+  {
+   "t": "시끄러웠어요.",
+   "s": 7.28,
+   "e": 8.18,
+   "p": "시끄러워써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "sikkeureowosseoyo",
+   "f": 1
+  },
+  {
+   "t": "명동에",
+   "s": 8.8,
+   "e": 9.12,
+   "r": "myeongdonge"
+  },
+  {
+   "t": "가고",
+   "s": 9.2,
+   "e": 9.4,
+   "r": "gago"
+  },
+  {
+   "t": "싶지",
+   "s": 9.48,
+   "e": 9.68,
+   "p": "십찌",
+   "tags": [
+    "받침 대표음",
+    "경음화"
+   ],
+   "r": "sipjji"
+  },
+  {
+   "t": "않아요.",
+   "s": 9.76,
+   "e": 10.24,
+   "p": "아나요",
+   "tags": [
+    "ㅎ 탈락",
+    "연음"
+   ],
+   "r": "anayo"
+  },
+  {
+   "t": "강남은",
+   "s": 10.8,
+   "e": 11.2,
+   "p": "강나믄",
+   "tags": [
+    "연음"
+   ],
+   "r": "gangnameun",
+   "f": 1
+  },
+  {
+   "t": "어때요?",
+   "s": 11.28,
+   "e": 11.78,
+   "r": "eottaeyo"
+  },
+  {
+   "t": "강남에",
+   "s": 12.32,
+   "e": 12.8,
+   "p": "강나메",
+   "tags": [
+    "연음"
+   ],
+   "r": "gangname"
+  },
+  {
+   "t": "귀걸이",
+   "s": 12.92,
+   "e": 13.2,
+   "p": "귀거리",
+   "tags": [
+    "연음"
+   ],
+   "r": "gwigeori"
+  },
+  {
+   "t": "가게가",
+   "s": 13.28,
+   "e": 13.52,
+   "r": "gagega"
+  },
+  {
+   "t": "많으니까요.",
+   "s": 13.6,
+   "e": 14.38,
+   "p": "마느니까요",
+   "tags": [
+    "ㅎ 탈락",
+    "연음"
+   ],
+   "r": "maneunikkayo",
+   "f": 1
+  },
+  {
+   "t": "후안",
+   "s": 14.88,
+   "e": 15.04,
+   "r": "huan",
+   "f": 1
+  },
+  {
+   "t": "씨에게서",
+   "s": 15.12,
+   "e": 15.44,
+   "r": "ssiegeseo"
+  },
+  {
+   "t": "들었어요.",
+   "s": 15.52,
+   "e": 16.1,
+   "p": "드러써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "deureosseoyo"
+  },
+  {
+   "t": "아,",
+   "s": 16.64,
+   "e": 17.18,
+   "r": "a"
+  },
+  {
+   "t": "알겠어요.",
+   "s": 17.52,
+   "e": 18.22,
+   "p": "알게써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "algesseoyo"
+  },
+  {
+   "t": "고마워요.",
+   "s": 18.56,
+   "e": 19.18,
+   "r": "gomawoyo"
+  }
+ ],
+ "segs": [
+  {
+   "w": [
+    0,
+    2
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    0.0,
+    1.82
+   ]
+  },
+  {
+   "w": [
+    3,
+    6
+   ],
+   "tone": "↗",
+   "pause": "||",
+   "t": [
+    2.14,
+    3.66
+   ]
+  },
+  {
+   "w": [
+    7,
+    9
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    4.1,
+    5.6
+   ]
+  },
+  {
+   "w": [
+    10,
+    11
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    6.02,
+    7.26
+   ]
+  },
+  {
+   "w": [
+    12,
+    12
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    7.26,
+    8.3
+   ]
+  },
+  {
+   "w": [
+    13,
+    14
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    8.62,
+    9.48
+   ]
+  },
+  {
+   "w": [
+    15,
+    16
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    9.48,
+    10.34
+   ]
+  },
+  {
+   "w": [
+    17,
+    18
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    10.76,
+    11.9
+   ]
+  },
+  {
+   "w": [
+    19,
+    22
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    12.14,
+    14.48
+   ]
+  },
+  {
+   "w": [
+    23,
+    25
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    14.74,
+    16.2
+   ]
+  },
+  {
+   "w": [
+    26,
+    26
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    16.6,
+    17.25
+   ]
+  },
+  {
+   "w": [
+    27,
+    27
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    17.25,
+    18.3
+   ]
+  },
+  {
+   "w": [
+    28,
+    28
+   ],
+   "tone": "↘",
+   "pause": "",
+   "t": [
+    18.5,
+    19.3
+   ]
+  }
+ ],
+ "paras": [
+  {
+   "id": "a",
+   "key": "A",
+   "title": {
+    "de": "Wo kann ich Ohrringe kaufen?",
+    "ko": "어디에서 살 수 있어요?"
+   },
+   "segs": [
+    0,
+    2
+   ],
+   "chunks": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "tr": {
+    "de": "– Ich möchte Ohrringe verschenken. Wo kann ich welche kaufen? – Gehen Sie doch mal nach Myeongdong.",
+    "ko": "– Ich möchte Ohrringe verschenken. Wo kann ich welche kaufen? – Gehen Sie doch mal nach Myeongdong."
+   },
+   "items": [
+    [
+     "발음 변화",
+     0,
+     0,
+     {
+      "de": "ㄹ rutscht zu 이 (연음) → [귀거리를]. 귀 ist eine Silbe: schnell von „u“ zu „i“.",
+      "ko": "ㄹ이 넘어가요(연음) → [귀거리를]. \"귀\"는 한 소리로."
+     }
+    ],
+    [
+     "소리",
+     0,
+     1,
+     {
+      "de": "선물하려고: Das ㅎ nach ㄹ ist im Audio nur ein leichter Hauch.",
+      "ko": "ㄹ 뒤의 ㅎ이 약하게 들려요."
+     }
+    ],
+    [
+     "억양",
+     0,
+     "@t",
+     {
+      "de": "Aussage: Die Stimme fällt am Ende ↘.",
+      "ko": "평서문: 끝을 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     0,
+     "@p",
+     {
+      "de": "Lange Pause (||) vor der Frage – etwa 0,45 Sekunden.",
+      "ko": "질문 전에 길게 쉬어요 (||). 약 0.45초."
+     }
+    ],
+    [
+     "강조",
+     1,
+     3,
+     {
+      "de": "Das ist die Frage: WO (어디에서)? Koreanisch hat keine Wortbetonung – fett markiert nur neue Information.",
+      "ko": "질문의 핵심: \"어디에서\". 한국어에는 단어 강세가 없어서, 굵은 글씨는 새 정보만 표시해요."
+     }
+    ],
+    [
+     "발음 변화",
+     1,
+     5,
+     {
+      "de": "Nach -(으)ㄹ (살) wird ㅅ gespannt: 수 → [쑤] (경음화).",
+      "ko": "\"-(으)ㄹ\" 뒤의 ㅅ은 된소리 → [살 쑤](경음화)."
+     }
+    ],
+    [
+     "소리",
+     1,
+     5,
+     {
+      "de": "Das ㅜ in 수 ist im Audio fast stimmlos – nach [쑤] hört man nur einen Hauch, dann 있어요. Das ist keine Pause.",
+      "ko": "\"수\"의 ㅜ가 거의 소리 없이 지나가요. 쉬는 게 아니에요."
+     }
+    ],
+    [
+     "발음 변화",
+     1,
+     6,
+     {
+      "de": "ㅆ rutscht zu 어 (연음) → [이써요].",
+      "ko": "ㅆ이 넘어가요(연음) → [이써요]."
+     }
+    ],
+    [
+     "억양",
+     1,
+     "@t",
+     {
+      "de": "Frage mit Fragewort (어디에서 = wo). Im Audio ist 어디 hoch, dann fällt die Stimme, und bei 요 geht sie am Ende wieder hoch ↗.",
+      "ko": "의문사 질문. 음성에서는 \"어디\"가 높고, 내려갔다가 \"요\"에서 다시 올라가요 ↗."
+     }
+    ],
+    [
+     "강조",
+     2,
+     7,
+     {
+      "de": "Neue Information: Myeongdong (명동), ein bekanntes Einkaufsviertel in Seoul.",
+      "ko": "새 정보: \"명동\"."
+     }
+    ],
+    [
+     "억양",
+     2,
+     "@t",
+     {
+      "de": "Ein freundlicher Vorschlag mit -아/어 보세요: ruhig, am Ende fallend ↘.",
+      "ko": "\"-아/어 보세요\" 제안. 차분하게 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "귀걸이를 선물하려고 해요 ↘ || 어디에서 살 수 있어요 ↗",
+      "ko": "귀걸이를 선물하려고 해요 ↘ || 어디에서 살 수 있어요 ↗"
+     },
+     {
+      "de": "Erst sagen, was man vorhat (-(으)려고 해요), dann fragen. Bei dieser Frage geht die Stimme am Ende hoch.",
+      "ko": "먼저 계획(-(으)려고 해요), 그다음 질문. 이 질문은 끝을 올려요."
+     }
+    ],
+    [
+     {
+      "de": "명동에 가 보세요 ↘",
+      "ko": "명동에 가 보세요 ↘"
+     },
+     {
+      "de": "Ein höflicher Vorschlag: -아/어 보세요 = Versuchen Sie es mal mit …",
+      "ko": "\"-아/어 보세요\": 정중한 제안."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "-(으)려고 해요",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "Ich habe vor, … zu …",
+      "ko": "계획, 의도"
+     },
+     "note": {
+      "de": "선물하다 → 선물하려고 해요 (Ich möchte … schenken). 사다 → 사려고 해요.",
+      "ko": "선물하려고 해요, 사려고 해요."
+     },
+     "s": 0
+    },
+    {
+     "de": "-(으)ㄹ 수 있어요",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "kann …",
+      "ko": "가능"
+     },
+     "note": {
+      "de": "사다 → 살 수 있어요 (kann kaufen). Gegenteil: 살 수 없어요.",
+      "ko": "반대: 살 수 없어요."
+     },
+     "s": 1
+    },
+    {
+     "de": "어디에서",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "wo (beim Tun)",
+      "ko": "어떤 일을 하는 장소"
+     },
+     "note": {
+      "de": "에서 = der Ort, an dem man etwas tut: 어디에서 사요? Mit 있어요 nimmt man 에: 어디에 있어요?",
+      "ko": "동작의 장소는 \"에서\", 있다는 \"에\"."
+     },
+     "s": 1
+    },
+    {
+     "de": "-아/어 보세요",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "Versuchen Sie es mal … / Gehen Sie doch mal …",
+      "ko": "권유"
+     },
+     "note": {
+      "de": "가다 → 가 보세요. Ein höflicher Vorschlag. 해 보다 (ausprobieren) kennst du aus Lektion 4.",
+      "ko": "가 보세요, 해 보세요."
+     },
+     "s": 2
+    },
+    {
+     "de": "귀걸이 · 선물(하다)",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "Ohrring · Geschenk (schenken)",
+      "ko": "귀에 거는 장신구 · 남에게 주는 물건"
+     },
+     "note": {
+      "de": "귀 = Ohr, 걸이 = etwas zum Aufhängen → 귀걸이.",
+      "ko": "귀 + 걸이 = 귀걸이."
+     },
+     "s": 0
+    }
+   ],
+   "checks": [
+    {
+     "de": "귀걸이를 klang wie [귀거리를].",
+     "ko": "\"귀걸이를\"을 [귀거리를]로 읽었다."
+    },
+    {
+     "de": "Bei 어디에서 살 수 있어요? ging die Stimme am Ende hoch ↗.",
+     "ko": "\"어디에서 살 수 있어요?\" 끝을 올렸다 ↗."
+    },
+    {
+     "de": "살 수 mit gespanntem [쑤].",
+     "ko": "\"살 수\"를 [살 쑤]로 읽었다."
+    },
+    {
+     "de": "명동에 가 보세요 ruhig und fallend ↘.",
+     "ko": "\"명동에 가 보세요\"를 차분하게 내렸다 ↘."
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "key": "B",
+   "title": {
+    "de": "Myeongdong oder Gangnam?",
+    "ko": "명동? 강남?"
+   },
+   "segs": [
+    3,
+    12
+   ],
+   "chunks": [
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     10,
+     11,
+     12
+    ]
+   ],
+   "tr": {
+    "de": "– Myeongdong war mir zu laut. Ich möchte nicht nach Myeongdong. – Wie wäre es mit Gangnam? Dort gibt es viele Ohrring-Geschäfte. Das habe ich von Juan gehört. – Ach so, verstanden. Danke!",
+    "ko": "– Myeongdong war mir zu laut. Ich möchte nicht nach Myeongdong. – Wie wäre es mit Gangnam? Dort gibt es viele Ohrring-Geschäfte. Das habe ich von Juan gehört. – Ach so, verstanden. Danke!"
+   },
+   "items": [
+    [
+     "억양",
+     3,
+     "@t",
+     {
+      "de": "명동은 = über Myeongdong (schon bekannt). Bei 너무 (zu sehr) ist die Stimme hoch und kommt dann herunter →.",
+      "ko": "\"명동은\"은 이미 아는 주제. \"너무\"에서 높았다가 내려와요 →."
+     }
+    ],
+    [
+     "쉼",
+     3,
+     "@p",
+     {
+      "de": "Kurze Pause (|) nach 너무 – etwa 0,1 Sekunden. So klingt 너무 stärker.",
+      "ko": "\"너무\" 뒤에서 짧게 쉬어요 (|). 약 0.1초. \"너무\"가 강하게 들려요."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     12,
+     {
+      "de": "ㅆ rutscht zu 어 (연음) → [시끄러워써요]. 끄 mit gespanntem ㄲ: kein Luftstoß.",
+      "ko": "ㅆ이 넘어가요(연음) → [시끄러워써요]. \"끄\"는 된소리."
+     }
+    ],
+    [
+     "강조",
+     4,
+     12,
+     {
+      "de": "Neue Information: Es war (zu) laut.",
+      "ko": "새 정보: \"시끄러웠어요\"."
+     }
+    ],
+    [
+     "억양",
+     4,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     4,
+     "@p",
+     {
+      "de": "Lange Pause (||) – etwa 0,4 Sekunden.",
+      "ko": "길게 쉬어요 (||). 약 0.4초."
+     }
+    ],
+    [
+     "억양",
+     5,
+     "@t",
+     {
+      "de": "가고 – die Stimme ist hoch und geht weiter →.",
+      "ko": "\"가고\"는 높게, 이어서 →."
+     }
+    ],
+    [
+     "쉼",
+     5,
+     "@p",
+     {
+      "de": "Vor 싶지 atmet Danbi kurz (etwa 0,1 Sekunden). 가고 싶지 않아요 bleibt aber ein Ausdruck – ohne Pause ist es genauso richtig.",
+      "ko": "\"싶지\" 앞에서 잠깐 숨을 쉬어요 (약 0.1초). \"가고 싶지 않아요\"는 한 표현이라 쉬지 않고 말해도 돼요."
+     }
+    ],
+    [
+     "발음 변화",
+     6,
+     15,
+     {
+      "de": "싶지 → [십찌]: ㅍ am Silbenende klingt wie [ㅂ] (받침 대표음), danach wird ㅈ gespannt [ㅉ] (경음화).",
+      "ko": "받침 ㅍ은 [ㅂ](받침 대표음), 뒤의 ㅈ은 [ㅉ](경음화) → [십찌]."
+     }
+    ],
+    [
+     "발음 변화",
+     6,
+     16,
+     {
+      "de": "않아요 → [아나요]: ㅎ fällt weg (ㅎ 탈락), ㄴ rutscht weiter (연음) – wie in Lektion 6.",
+      "ko": "ㅎ 탈락 + 연음 → [아나요]."
+     }
+    ],
+    [
+     "억양",
+     6,
+     "@t",
+     {
+      "de": "Verneinung, Satzende ↘. Dann wechselt der Sprecher – lange Pause (||).",
+      "ko": "부정문, 끝을 내려요 ↘. 이어서 말하는 사람이 바뀌어요."
+     }
+    ],
+    [
+     "발음 변화",
+     7,
+     17,
+     {
+      "de": "ㅁ rutscht zu 은 (연음) → [강나믄].",
+      "ko": "ㅁ이 넘어가요(연음) → [강나믄]."
+     }
+    ],
+    [
+     "강조",
+     7,
+     17,
+     {
+      "de": "Gegensatz zu 명동은: Wie wäre es mit GANGNAM?",
+      "ko": "\"명동은\"과 대조: \"강남은\"."
+     }
+    ],
+    [
+     "억양",
+     7,
+     "@t",
+     {
+      "de": "Frage mit Fragewort (어때요? = Wie wäre es …?). Hier fällt Minhos Stimme am Ende ↘ – das ist bei Fragewort-Fragen normal.",
+      "ko": "의문사 질문 \"어때요?\". 음성에서는 끝이 내려가요 ↘. 의문사 질문에서는 자연스러워요."
+     }
+    ],
+    [
+     "발음 변화",
+     8,
+     19,
+     {
+      "de": "ㅁ rutscht zu 에 (연음) → [강나메].",
+      "ko": "ㅁ이 넘어가요(연음) → [강나메]."
+     }
+    ],
+    [
+     "발음 변화",
+     8,
+     20,
+     {
+      "de": "ㄹ rutscht zu 이 (연음) → [귀거리].",
+      "ko": "ㄹ이 넘어가요(연음) → [귀거리]."
+     }
+    ],
+    [
+     "발음 변화",
+     8,
+     22,
+     {
+      "de": "많으니까요 → [마느니까요]: ㅎ fällt weg (ㅎ 탈락), ㄴ rutscht weiter (연음).",
+      "ko": "ㅎ 탈락 + 연음 → [마느니까요]."
+     }
+    ],
+    [
+     "강조",
+     8,
+     22,
+     {
+      "de": "Der Grund: Es gibt VIELE Ohrring-Geschäfte.",
+      "ko": "이유: 가게가 \"많으니까요\"."
+     }
+    ],
+    [
+     "억양",
+     8,
+     "@t",
+     {
+      "de": "-(으)니까요 nennt am Satzende einen Grund. Die Stimme fällt ↘.",
+      "ko": "\"-(으)니까요\"는 이유. 끝을 내려요 ↘."
+     }
+    ],
+    [
+     "강조",
+     9,
+     23,
+     {
+      "de": "Neue Information: Die Info kommt von Juan (후안).",
+      "ko": "새 정보: \"후안 씨\"에게서 들었어요."
+     }
+    ],
+    [
+     "소리",
+     9,
+     23,
+     {
+      "de": "후안 = Juan. Das spanische J wird im Koreanischen zu ㅎ: 후-안, zwei Silben.",
+      "ko": "스페인어 J는 ㅎ으로: 후안."
+     }
+    ],
+    [
+     "발음 변화",
+     9,
+     25,
+     {
+      "de": "ㄹ und ㅆ rutschen weiter (연음) → [드러써요].",
+      "ko": "ㄹ과 ㅆ이 넘어가요(연음) → [드러써요]."
+     }
+    ],
+    [
+     "억양",
+     9,
+     "@t",
+     {
+      "de": "Satzende ↘. Dann wechselt der Sprecher – lange Pause (||).",
+      "ko": "끝을 내려요 ↘. 말하는 사람이 바뀌어요."
+     }
+    ],
+    [
+     "억양",
+     10,
+     "@t",
+     {
+      "de": "아 – „Ach so!“: kurz und auf gleicher Höhe →.",
+      "ko": "\"아\"는 짧게, 같은 높이로 →."
+     }
+    ],
+    [
+     "쉼",
+     10,
+     "@p",
+     {
+      "de": "Kurze Pause (|) nach 아 – etwa 0,15 Sekunden.",
+      "ko": "\"아\" 뒤에서 짧게 쉬어요 (|). 약 0.15초."
+     }
+    ],
+    [
+     "발음 변화",
+     11,
+     27,
+     {
+      "de": "ㅆ rutscht zu 어 (연음) → [알게써요].",
+      "ko": "ㅆ이 넘어가요(연음) → [알게써요]."
+     }
+    ],
+    [
+     "억양",
+     11,
+     "@t",
+     {
+      "de": "Bei 겠 geht die Stimme hoch, am Ende fällt sie ↘.",
+      "ko": "\"겠\"에서 올라갔다가 끝에서 내려요 ↘."
+     }
+    ],
+    [
+     "소리",
+     12,
+     28,
+     {
+      "de": "고마워요: 워 ist eine Silbe – schnell von „u“ zu „o“.",
+      "ko": "\"워\"는 한 소리로."
+     }
+    ],
+    [
+     "억양",
+     12,
+     "@t",
+     {
+      "de": "Ende des Gesprächs: Die Stimme fällt ↘.",
+      "ko": "대화의 끝: 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "명동은 너무 | 시끄러웠어요 ↘ ||",
+      "ko": "명동은 너무 | 시끄러웠어요 ↘ ||"
+     },
+     {
+      "de": "명동은 = über Myeongdong, das schon genannt wurde. Nach 너무 eine kleine Pause – das macht es stärker.",
+      "ko": "\"명동은\"은 이미 나온 주제. \"너무\" 뒤의 짧은 쉼이 뜻을 강하게 해요."
+     }
+    ],
+    [
+     {
+      "de": "강남은 어때요? ↘ || … 많으니까요 ↘",
+      "ko": "강남은 어때요? ↘ || … 많으니까요 ↘"
+     },
+     {
+      "de": "Ein neuer Vorschlag mit Grund: -(으)니까요 am Satzende = weil …",
+      "ko": "새 제안 + 이유: 문장 끝 \"-(으)니까요\"."
+     }
+    ],
+    [
+     {
+      "de": "[십찌] · [아나요] · [마느니까요]",
+      "ko": "[십찌] · [아나요] · [마느니까요]"
+     },
+     {
+      "de": "Gespanntes ㅉ nach ㅂ; in 않아요 und 많으니까요 fällt das ㅎ weg.",
+      "ko": "ㅂ 뒤 경음화, \"않아요\"·\"많으니까요\"의 ㅎ 탈락."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "-고 싶지 않아요",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "Ich möchte nicht …",
+      "ko": "하고 싶은 마음이 없다"
+     },
+     "note": {
+      "de": "가고 싶어요 (Ich möchte gehen) → 가고 싶지 않아요. -지 않아요 kennst du aus Lektion 6.",
+      "ko": "가고 싶어요 → 가고 싶지 않아요."
+     },
+     "s": 6
+    },
+    {
+     "de": "N은/는 어때요?",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Wie wäre es mit N?",
+      "ko": "다른 것을 제안할 때"
+     },
+     "note": {
+      "de": "Ein neuer Vorschlag: 강남은 어때요? Auch: 이거 어때요? (Wie finden Sie das?)",
+      "ko": "강남은 어때요? 이거 어때요?"
+     },
+     "s": 7
+    },
+    {
+     "de": "-(으)니까요",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "…, weil … (Grund am Satzende)",
+      "ko": "이유를 덧붙일 때"
+     },
+     "note": {
+      "de": "많다 → 많으니까요. Man sagt erst den Vorschlag, dann den Grund.",
+      "ko": "제안 뒤에 이유를 말해요."
+     },
+     "s": 8
+    },
+    {
+     "de": "N에게서 듣다",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "von N hören",
+      "ko": "누구에게서 들었는지"
+     },
+     "note": {
+      "de": "후안 씨에게서 들었어요 = Ich habe es von Juan gehört. 듣다 → 들었어요 (ㄷ wird zu ㄹ, unregelmäßig).",
+      "ko": "듣다 → 들었어요 (ㄷ 불규칙)."
+     },
+     "s": 9
+    },
+    {
+     "de": "시끄럽다 → 시끄러웠어요",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "laut sein → war laut (ㅂ-unregelmäßig)",
+      "ko": "ㅂ 불규칙"
+     },
+     "note": {
+      "de": "Wie 덥다 → 더워요 und 춥다 → 추워요 (Lektion 6).",
+      "ko": "덥다 → 더워요, 춥다 → 추워요."
+     },
+     "s": 4
+    },
+    {
+     "de": "아, 알겠어요 · 고마워요",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Ach so, verstanden · Danke",
+      "ko": "이해했다는 말 · 고맙다는 말"
+     },
+     "note": {
+      "de": "알겠어요 = Ich habe verstanden. 고마워요 = Danke (freundlich); noch höflicher: 감사합니다.",
+      "ko": "더 정중하게: 감사합니다."
+     },
+     "s": 11
+    }
+   ],
+   "checks": [
+    {
+     "de": "싶지 [십찌] und 않아요 [아나요] richtig.",
+     "ko": "[십찌], [아나요]를 정확히 읽었다."
+    },
+    {
+     "de": "강남은 [강나믄] und 강남에 [강나메] verbunden.",
+     "ko": "[강나믄], [강나메]를 이어 읽었다."
+    },
+    {
+     "de": "많으니까요 klang wie [마느니까요] – ohne h.",
+     "ko": "\"많으니까요\"를 [마느니까요]로 읽었다."
+    },
+    {
+     "de": "Nach 아 eine kurze Pause, dann 알겠어요. 고마워요. fallend ↘.",
+     "ko": "\"아\" 뒤에서 짧게 쉬고, \"알겠어요. 고마워요.\"를 내렸다 ↘."
+    }
+   ]
+  }
+ ],
+ "fullChecks": [
+  {
+   "de": "Ich habe beide Rollen gelesen.",
+   "ko": "두 역할을 다 읽었다."
+  },
+  {
+   "de": "Die Frage 어디에서 살 수 있어요? ging hoch ↗, die anderen Sätze fielen ↘.",
+   "ko": "\"어디에서 살 수 있어요?\"는 올리고, 나머지는 내렸다."
+  },
+  {
+   "de": "Zwischen den Rollen habe ich lang pausiert.",
+   "ko": "말하는 사람이 바뀔 때 길게 쉬었다."
+  },
+  {
+   "de": "Meine Aufnahme ist ungefähr so lang wie das Vorbild (etwa 19 Sekunden).",
+   "ko": "내 녹음 길이가 원어민과 비슷했다 (약 19초)."
+  }
+ ]
+}
