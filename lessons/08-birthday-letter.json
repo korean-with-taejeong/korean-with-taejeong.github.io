@@ -1,0 +1,1435 @@
+{
+ "id": "08-birthday-letter",
+ "num": {
+  "en": "Lesson 8",
+  "de": "Lektion 8",
+  "ko": "8과"
+ },
+ "title": {
+  "en": "A birthday letter",
+  "de": "Ein Geburtstagsbrief",
+  "ko": "생일 축하 편지"
+ },
+ "level": "A2",
+ "xl": "de",
+ "voice": "Danbi",
+ "model": "eleven_v4",
+ "timing": "forced-alignment",
+ "focus": {
+  "de": "별로 -지 않아요 · Briefformeln · [열라캐요] · [추카해요]",
+  "ko": "별로 -지 않아요 · 편지 인사말 · 유음화 · 격음화"
+ },
+ "audio": "audio/08-birthday-letter.mp3",
+ "text": "에바 씨에게 에바 씨, 생일을 정말 축하해요. 요즘 잘 지내요? 건강도 괜찮아요? 저도 한국 생활이 재미있어요. 친구들이 저를 많이 도와줘요. 그래서 별로 힘들지 않아요. 제가 에바 씨한테 선물을 보내요. 한국 사진이에요. 이번에는 서울 사진만 있어요. 어때요? 서울이 정말 예뻐요. 그럼 우리 또 연락해요. 안녕히 계세요. 리사 드림",
+ "words": [
+  {
+   "t": "에바",
+   "s": 0.08,
+   "e": 0.26,
+   "r": "eba"
+  },
+  {
+   "t": "씨에게",
+   "s": 0.38,
+   "e": 0.78,
+   "r": "ssiege"
+  },
+  {
+   "t": "에바",
+   "s": 1.44,
+   "e": 1.62,
+   "r": "eba"
+  },
+  {
+   "t": "씨,",
+   "s": 1.78,
+   "e": 1.88,
+   "r": "ssi"
+  },
+  {
+   "t": "생일을",
+   "s": 2.44,
+   "e": 2.78,
+   "p": "생이를",
+   "tags": [
+    "연음"
+   ],
+   "r": "saengireul"
+  },
+  {
+   "t": "정말",
+   "s": 2.92,
+   "e": 3.24,
+   "r": "jeongmal"
+  },
+  {
+   "t": "축하해요.",
+   "s": 3.36,
+   "e": 3.94,
+   "p": "추카해요",
+   "tags": [
+    "격음화"
+   ],
+   "r": "chukahaeyo",
+   "f": 1
+  },
+  {
+   "t": "요즘",
+   "s": 4.46,
+   "e": 4.76,
+   "r": "yojeum"
+  },
+  {
+   "t": "잘",
+   "s": 4.92,
+   "e": 4.98,
+   "r": "jal"
+  },
+  {
+   "t": "지내요?",
+   "s": 5.12,
+   "e": 5.46,
+   "r": "jinaeyo"
+  },
+  {
+   "t": "건강도",
+   "s": 6.04,
+   "e": 6.38,
+   "r": "geongangdo",
+   "f": 1
+  },
+  {
+   "t": "괜찮아요?",
+   "s": 6.52,
+   "e": 7.0,
+   "p": "괜차나요",
+   "tags": [
+    "ㅎ 탈락",
+    "연음"
+   ],
+   "r": "gwaenchanayo"
+  },
+  {
+   "t": "저도",
+   "s": 7.76,
+   "e": 7.96,
+   "r": "jeodo"
+  },
+  {
+   "t": "한국",
+   "s": 8.04,
+   "e": 8.26,
+   "r": "hanguk"
+  },
+  {
+   "t": "생활이",
+   "s": 8.38,
+   "e": 8.68,
+   "p": "생화리",
+   "tags": [
+    "연음"
+   ],
+   "r": "saenghwari"
+  },
+  {
+   "t": "재미있어요.",
+   "s": 8.82,
+   "e": 9.5,
+   "p": "재미이써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "jaemiisseoyo",
+   "f": 1
+  },
+  {
+   "t": "친구들이",
+   "s": 10.1,
+   "e": 10.56,
+   "p": "친구드리",
+   "tags": [
+    "연음"
+   ],
+   "r": "chingudeuri"
+  },
+  {
+   "t": "저를",
+   "s": 10.7,
+   "e": 10.88,
+   "r": "jeoreul"
+  },
+  {
+   "t": "많이",
+   "s": 11.04,
+   "e": 11.2,
+   "p": "마니",
+   "tags": [
+    "ㅎ 탈락",
+    "연음"
+   ],
+   "r": "mani"
+  },
+  {
+   "t": "도와줘요.",
+   "s": 11.28,
+   "e": 11.74,
+   "r": "dowajwoyo",
+   "f": 1
+  },
+  {
+   "t": "그래서",
+   "s": 12.28,
+   "e": 12.72,
+   "r": "geuraeseo"
+  },
+  {
+   "t": "별로",
+   "s": 12.84,
+   "e": 13.0,
+   "r": "byeollo",
+   "f": 1
+  },
+  {
+   "t": "힘들지",
+   "s": 13.1,
+   "e": 13.42,
+   "r": "himdeulji"
+  },
+  {
+   "t": "않아요.",
+   "s": 13.54,
+   "e": 13.9,
+   "p": "아나요",
+   "tags": [
+    "ㅎ 탈락",
+    "연음"
+   ],
+   "r": "anayo"
+  },
+  {
+   "t": "제가",
+   "s": 14.7,
+   "e": 15.0,
+   "r": "jega"
+  },
+  {
+   "t": "에바",
+   "s": 15.08,
+   "e": 15.26,
+   "r": "eba"
+  },
+  {
+   "t": "씨한테",
+   "s": 15.38,
+   "e": 15.74,
+   "r": "ssihante"
+  },
+  {
+   "t": "선물을",
+   "s": 15.84,
+   "e": 16.16,
+   "p": "선무를",
+   "tags": [
+    "연음"
+   ],
+   "r": "seonmureul",
+   "f": 1
+  },
+  {
+   "t": "보내요.",
+   "s": 16.28,
+   "e": 16.62,
+   "r": "bonaeyo"
+  },
+  {
+   "t": "한국",
+   "s": 17.18,
+   "e": 17.4,
+   "r": "hanguk"
+  },
+  {
+   "t": "사진이에요.",
+   "s": 17.5,
+   "e": 18.04,
+   "p": "사지니에요",
+   "tags": [
+    "연음"
+   ],
+   "r": "sajinieyo",
+   "f": 1
+  },
+  {
+   "t": "이번에는",
+   "s": 18.7,
+   "e": 19.28,
+   "p": "이버네는",
+   "tags": [
+    "연음"
+   ],
+   "r": "ibeoneneun"
+  },
+  {
+   "t": "서울",
+   "s": 19.38,
+   "e": 19.58,
+   "r": "seoul",
+   "f": 1
+  },
+  {
+   "t": "사진만",
+   "s": 19.66,
+   "e": 20.04,
+   "r": "sajinman"
+  },
+  {
+   "t": "있어요.",
+   "s": 20.19,
+   "e": 20.44,
+   "p": "이써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "isseoyo"
+  },
+  {
+   "t": "어때요?",
+   "s": 20.98,
+   "e": 21.4,
+   "r": "eottaeyo"
+  },
+  {
+   "t": "서울이",
+   "s": 21.94,
+   "e": 22.24,
+   "p": "서우리",
+   "tags": [
+    "연음"
+   ],
+   "r": "seouri"
+  },
+  {
+   "t": "정말",
+   "s": 22.4,
+   "e": 22.7,
+   "r": "jeongmal"
+  },
+  {
+   "t": "예뻐요.",
+   "s": 22.8,
+   "e": 23.28,
+   "r": "yeppeoyo",
+   "f": 1
+  },
+  {
+   "t": "그럼",
+   "s": 23.96,
+   "e": 24.26,
+   "r": "geureom"
+  },
+  {
+   "t": "우리",
+   "s": 24.38,
+   "e": 24.52,
+   "r": "uri"
+  },
+  {
+   "t": "또",
+   "s": 24.6,
+   "e": 24.66,
+   "r": "tto"
+  },
+  {
+   "t": "연락해요.",
+   "s": 24.8,
+   "e": 25.34,
+   "p": "열라캐요",
+   "tags": [
+    "유음화",
+    "격음화"
+   ],
+   "r": "yeollakaeyo"
+  },
+  {
+   "t": "안녕히",
+   "s": 25.8,
+   "e": 26.06,
+   "r": "annyeonghi"
+  },
+  {
+   "t": "계세요.",
+   "s": 26.16,
+   "e": 26.6,
+   "r": "gyeseyo"
+  },
+  {
+   "t": "리사",
+   "s": 27.02,
+   "e": 27.3,
+   "r": "risa"
+  },
+  {
+   "t": "드림",
+   "s": 27.38,
+   "e": 27.64,
+   "r": "deurim"
+  }
+ ],
+ "segs": [
+  {
+   "w": [
+    0,
+    1
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    0.0,
+    0.96
+   ]
+  },
+  {
+   "w": [
+    2,
+    3
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    1.36,
+    2.0
+   ]
+  },
+  {
+   "w": [
+    4,
+    6
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    2.3,
+    4.08
+   ]
+  },
+  {
+   "w": [
+    7,
+    9
+   ],
+   "tone": "↗",
+   "pause": "||",
+   "t": [
+    4.34,
+    5.56
+   ]
+  },
+  {
+   "w": [
+    10,
+    11
+   ],
+   "tone": "↗",
+   "pause": "||",
+   "t": [
+    5.88,
+    7.1
+   ]
+  },
+  {
+   "w": [
+    12,
+    15
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    7.64,
+    9.62
+   ]
+  },
+  {
+   "w": [
+    16,
+    19
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    9.94,
+    11.84
+   ]
+  },
+  {
+   "w": [
+    20,
+    23
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    12.2,
+    14.0
+   ]
+  },
+  {
+   "w": [
+    24,
+    28
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    14.6,
+    16.74
+   ]
+  },
+  {
+   "w": [
+    29,
+    30
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    17.06,
+    18.14
+   ]
+  },
+  {
+   "w": [
+    31,
+    33
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    18.58,
+    20.12
+   ]
+  },
+  {
+   "w": [
+    34,
+    34
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    20.12,
+    20.52
+   ]
+  },
+  {
+   "w": [
+    35,
+    35
+   ],
+   "tone": "↗",
+   "pause": "||",
+   "t": [
+    20.9,
+    21.5
+   ]
+  },
+  {
+   "w": [
+    36,
+    38
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    21.82,
+    23.4
+   ]
+  },
+  {
+   "w": [
+    39,
+    42
+   ],
+   "tone": "↗",
+   "pause": "||",
+   "t": [
+    23.86,
+    25.42
+   ]
+  },
+  {
+   "w": [
+    43,
+    44
+   ],
+   "tone": "↗",
+   "pause": "||",
+   "t": [
+    25.68,
+    26.7
+   ]
+  },
+  {
+   "w": [
+    45,
+    46
+   ],
+   "tone": "↘",
+   "pause": "",
+   "t": [
+    26.86,
+    27.8
+   ]
+  }
+ ],
+ "paras": [
+  {
+   "id": "a",
+   "key": "A",
+   "title": {
+    "de": "Glückwünsche und Neuigkeiten",
+    "ko": "축하와 요즘 생활"
+   },
+   "segs": [
+    0,
+    7
+   ],
+   "chunks": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "tr": {
+    "de": "Liebe Eva, alles Gute zum Geburtstag! Wie geht es dir in letzter Zeit? Bist du auch gesund? Mir macht das Leben in Korea auch Spaß. Meine Freunde helfen mir viel. Deshalb ist es nicht besonders schwer.",
+    "ko": "Liebe Eva, alles Gute zum Geburtstag! Wie geht es dir in letzter Zeit? Bist du auch gesund? Mir macht das Leben in Korea auch Spaß. Meine Freunde helfen mir viel. Deshalb ist es nicht besonders schwer."
+   },
+   "items": [
+    [
+     "억양",
+     0,
+     "@t",
+     {
+      "de": "Anrede am Anfang des Briefs: N 씨에게 (an N). Die Stimme fällt am Ende ↘ – wie bei einer Überschrift.",
+      "ko": "편지 첫머리 \"N 씨에게\". 제목처럼 끝을 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     0,
+     "@p",
+     {
+      "de": "Lange Pause (||) nach der Anrede – etwa 0,5 Sekunden.",
+      "ko": "길게 쉬어요 (||). 약 0.5초."
+     }
+    ],
+    [
+     "억양",
+     1,
+     "@t",
+     {
+      "de": "에바 씨, – hier ruft man die Person beim Namen. Im Audio fällt die Stimme am Ende ↘, dann kommt eine Pause.",
+      "ko": "이름을 부르는 말. 음성에서는 끝을 내리고 쉬어요 ↘."
+     }
+    ],
+    [
+     "발음 변화",
+     2,
+     4,
+     {
+      "de": "ㄹ rutscht zu 을 (연음) → [생이를].",
+      "ko": "ㄹ이 넘어가요(연음) → [생이를]."
+     }
+    ],
+    [
+     "발음 변화",
+     2,
+     6,
+     {
+      "de": "축하해요 → [추카해요]: ㄱ + ㅎ wird zu [ㅋ] mit Luftstoß (격음화). Im Audio hörst du nach einer kurzen Stille einen Hauch.",
+      "ko": "ㄱ+ㅎ → [ㅋ](격음화) → [추카해요]. 음성에서 잠깐 막혔다가 바람 소리가 나요."
+     }
+    ],
+    [
+     "강조",
+     2,
+     6,
+     {
+      "de": "Die Hauptbotschaft: Herzlichen Glückwunsch (축하해요)! Koreanisch hat keine Wortbetonung – fett markiert nur neue Information.",
+      "ko": "중심 내용: \"축하해요\". 한국어에는 단어 강세가 없어서, 굵은 글씨는 새 정보만 표시해요."
+     }
+    ],
+    [
+     "억양",
+     2,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "소리",
+     3,
+     8,
+     {
+      "de": "잘: ㄹ am Silbenende – die Zungenspitze berührt kurz den Gaumen, wie ein helles „l“.",
+      "ko": "받침 ㄹ은 혀끝을 입천장에 대요."
+     }
+    ],
+    [
+     "억양",
+     3,
+     "@t",
+     {
+      "de": "Ja/Nein-Frage (Geht es dir gut?): Die Stimme geht am Ende hoch ↗.",
+      "ko": "예/아니요 질문: 끝을 올려요 ↗."
+     }
+    ],
+    [
+     "강조",
+     4,
+     10,
+     {
+      "de": "Neue Frage mit 도 (auch): Und die GESUNDHEIT – auch gut?",
+      "ko": "새 질문: \"건강도\"."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     11,
+     {
+      "de": "괜찮아요 → [괜차나요]: Das ㅎ in ㄶ fällt weg (ㅎ 탈락), ㄴ rutscht weiter (연음).",
+      "ko": "ㅎ 탈락 + 연음 → [괜차나요]."
+     }
+    ],
+    [
+     "억양",
+     4,
+     "@t",
+     {
+      "de": "Wieder eine Ja/Nein-Frage: am Ende hoch ↗.",
+      "ko": "다시 예/아니요 질문: 끝을 올려요 ↗."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     14,
+     {
+      "de": "ㄹ rutscht zu 이 (연음) → [생화리].",
+      "ko": "ㄹ이 넘어가요(연음) → [생화리]."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     15,
+     {
+      "de": "ㅆ rutscht zu 어 (연음) → [재미이써요].",
+      "ko": "ㅆ이 넘어가요(연음) → [재미이써요]."
+     }
+    ],
+    [
+     "강조",
+     5,
+     15,
+     {
+      "de": "Neue Information: Das Leben in Korea macht Spaß.",
+      "ko": "새 정보: 한국 생활이 \"재미있어요\"."
+     }
+    ],
+    [
+     "억양",
+     5,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "발음 변화",
+     6,
+     16,
+     {
+      "de": "ㄹ rutscht zu 이 (연음) → [친구드리].",
+      "ko": "ㄹ이 넘어가요(연음) → [친구드리]."
+     }
+    ],
+    [
+     "발음 변화",
+     6,
+     18,
+     {
+      "de": "많이 → [마니] (ㅎ 탈락, 연음) – wie in Lektion 6.",
+      "ko": "ㅎ 탈락 + 연음 → [마니]."
+     }
+    ],
+    [
+     "강조",
+     6,
+     19,
+     {
+      "de": "Neue Information: Die Freunde helfen (도와줘요).",
+      "ko": "새 정보: \"도와줘요\"."
+     }
+    ],
+    [
+     "억양",
+     6,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "강조",
+     7,
+     21,
+     {
+      "de": "별로 … -지 않아요 = nicht besonders … Der Schwerpunkt liegt auf 별로.",
+      "ko": "\"별로 … -지 않아요\": 중심은 \"별로\"."
+     }
+    ],
+    [
+     "소리",
+     7,
+     22,
+     {
+      "de": "힘들지: 힘 beginnt mit ㅎ – ein leichter Hauch, wie das deutsche „h“.",
+      "ko": "\"힘\"은 ㅎ으로 시작해요. 가볍게 바람 소리."
+     }
+    ],
+    [
+     "발음 변화",
+     7,
+     23,
+     {
+      "de": "않아요 → [아나요] (ㅎ 탈락, 연음).",
+      "ko": "ㅎ 탈락 + 연음 → [아나요]."
+     }
+    ],
+    [
+     "억양",
+     7,
+     "@t",
+     {
+      "de": "Satzende ↘. Danach kommt der zweite Teil des Briefs.",
+      "ko": "문장 끝 ↘. 이어서 편지의 둘째 부분."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "에바 씨에게 ↘ || 에바 씨, ↘ ||",
+      "ko": "에바 씨에게 ↘ || 에바 씨, ↘ ||"
+     },
+     {
+      "de": "Ein Brief beginnt mit N 씨에게 (an N) und der Anrede mit dem Namen. Nach beiden eine lange Pause.",
+      "ko": "편지는 \"N 씨에게\"와 이름 부르기로 시작해요. 둘 다 뒤에서 길게 쉬어요."
+     }
+    ],
+    [
+     {
+      "de": "요즘 잘 지내요? ↗ || 건강도 괜찮아요? ↗",
+      "ko": "요즘 잘 지내요? ↗ || 건강도 괜찮아요? ↗"
+     },
+     {
+      "de": "Zwei Ja/Nein-Fragen: Die Stimme geht am Ende hoch.",
+      "ko": "예/아니요 질문 두 개: 끝을 올려요."
+     }
+    ],
+    [
+     {
+      "de": "그래서 별로 힘들지 않아요 ↘",
+      "ko": "그래서 별로 힘들지 않아요 ↘"
+     },
+     {
+      "de": "별로 + -지 않아요 = nicht besonders … Das ist die Folge: Die Freunde helfen, deshalb ist es nicht so schwer.",
+      "ko": "\"별로 -지 않아요\": 친구들이 도와줘서 별로 힘들지 않아요."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "N 씨에게 · N 드림",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "An N · Von N (Anfang und Ende eines Briefs)",
+      "ko": "편지의 받는 사람 · 보내는 사람"
+     },
+     "note": {
+      "de": "에게 = an (bei Personen). 드림 = höflich für „von“ unter einem Brief. Noch höflicher: N 올림.",
+      "ko": "\"드림\"은 보내는 사람 이름 뒤에. 더 높이면 \"올림\"."
+     },
+     "s": 0
+    },
+    {
+     "de": "생일을 축하해요",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Alles Gute zum Geburtstag!",
+      "ko": "생일 인사"
+     },
+     "note": {
+      "de": "생일 = Geburtstag, 축하하다 = gratulieren. Kurz: 생일 축하해요!",
+      "ko": "짧게: 생일 축하해요!"
+     },
+     "s": 2
+    },
+    {
+     "de": "요즘 잘 지내요?",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Wie geht es dir in letzter Zeit?",
+      "ko": "안부를 묻는 말"
+     },
+     "note": {
+      "de": "Wörtlich: Verbringst du die Tage gut? Antwort: 네, 잘 지내요.",
+      "ko": "대답: 네, 잘 지내요."
+     },
+     "s": 3
+    },
+    {
+     "de": "N이/가 저를 도와줘요",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "N hilft mir",
+      "ko": "누가 나를 돕다"
+     },
+     "note": {
+      "de": "돕다 → 도와줘요 (ㅂ-unregelmäßig: 도와 + 줘요).",
+      "ko": "돕다 → 도와줘요."
+     },
+     "s": 6
+    },
+    {
+     "de": "별로 -지 않아요",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "nicht besonders …",
+      "ko": "정도가 그리 크지 않다"
+     },
+     "note": {
+      "de": "별로 steht immer mit einer Verneinung: 별로 힘들지 않아요 = nicht besonders schwer. Auch: 별로 안 추워요.",
+      "ko": "\"별로\"는 부정과 함께: 별로 힘들지 않아요, 별로 안 추워요."
+     },
+     "s": 7
+    },
+    {
+     "de": "그래서",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "deshalb, darum",
+      "ko": "앞이 이유, 뒤가 결과"
+     },
+     "note": {
+      "de": "Grund → Folge: 친구들이 도와줘요. 그래서 힘들지 않아요.",
+      "ko": "친구들이 도와줘요. 그래서 힘들지 않아요."
+     },
+     "s": 7
+    }
+   ],
+   "checks": [
+    {
+     "de": "Nach 에바 씨에게 und nach 에바 씨, jeweils eine Pause.",
+     "ko": "\"에바 씨에게\", \"에바 씨,\" 뒤에서 쉬었다."
+    },
+    {
+     "de": "축하해요 klang wie [추카해요] – mit Hauch.",
+     "ko": "\"축하해요\"를 [추카해요]로 읽었다."
+    },
+    {
+     "de": "Bei 잘 지내요? und 괜찮아요? ging die Stimme hoch ↗.",
+     "ko": "두 질문 끝을 올렸다 ↗."
+    },
+    {
+     "de": "괜찮아요 [괜차나요], 많이 [마니], 않아요 [아나요] – ohne h.",
+     "ko": "[괜차나요], [마니], [아나요]를 ㅎ 없이 읽었다."
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "key": "B",
+   "title": {
+    "de": "Ein Geschenk und Abschied",
+    "ko": "선물과 끝인사"
+   },
+   "segs": [
+    8,
+    16
+   ],
+   "chunks": [
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     12
+    ],
+    [
+     13
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     14
+    ],
+    [
+     15,
+     16
+    ],
+    [
+     14,
+     15,
+     16
+    ]
+   ],
+   "tr": {
+    "de": "Ich schicke dir ein Geschenk: Fotos von Korea. Diesmal sind es nur Fotos von Seoul. Wie findest du sie? Seoul ist wirklich schön. Also, lass uns wieder voneinander hören. Mach’s gut! Viele Grüße, Lisa",
+    "ko": "Ich schicke dir ein Geschenk: Fotos von Korea. Diesmal sind es nur Fotos von Seoul. Wie findest du sie? Seoul ist wirklich schön. Also, lass uns wieder voneinander hören. Mach’s gut! Viele Grüße, Lisa"
+   },
+   "items": [
+    [
+     "발음 변화",
+     8,
+     27,
+     {
+      "de": "ㄹ rutscht zu 을 (연음) → [선무를].",
+      "ko": "ㄹ이 넘어가요(연음) → [선무를]."
+     }
+    ],
+    [
+     "강조",
+     8,
+     27,
+     {
+      "de": "Neue Information: ein Geschenk (선물).",
+      "ko": "새 정보: \"선물\"."
+     }
+    ],
+    [
+     "억양",
+     8,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "소리",
+     9,
+     30,
+     {
+      "de": "Nach ㄱ am Silbenende wird ㅅ oft gespannt: 한국 사진 → [한국 싸진] (Standardaussprache, wenn man es zusammen sagt). Im Audio ist das [ㅆ] nur schwach – beides ist in Ordnung.",
+      "ko": "받침 ㄱ 뒤의 ㅅ은 이어 말하면 된소리 [한국 싸진](표준 발음). 음성에서는 약하게 들려요. 둘 다 괜찮아요."
+     }
+    ],
+    [
+     "발음 변화",
+     9,
+     30,
+     {
+      "de": "ㄴ rutscht zu 이 (연음) → [사지니에요].",
+      "ko": "ㄴ이 넘어가요(연음) → [사지니에요]."
+     }
+    ],
+    [
+     "강조",
+     9,
+     30,
+     {
+      "de": "Neue Information: Das Geschenk sind Fotos (사진) von Korea.",
+      "ko": "새 정보: 선물은 \"사진\"."
+     }
+    ],
+    [
+     "억양",
+     9,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "발음 변화",
+     10,
+     31,
+     {
+      "de": "ㄴ rutscht zu 에 (연음) → [이버네는].",
+      "ko": "ㄴ이 넘어가요(연음) → [이버네는]."
+     }
+    ],
+    [
+     "강조",
+     10,
+     32,
+     {
+      "de": "Nur SEOUL: 만 (nur) begrenzt – diesmal nur Fotos von Seoul.",
+      "ko": "\"만\"으로 한정: 이번에는 \"서울\" 사진만."
+     }
+    ],
+    [
+     "억양",
+     10,
+     "@t",
+     {
+      "de": "Die Stimme bleibt oben →, der Satz geht weiter.",
+      "ko": "끝을 내리지 않고 이어요 →."
+     }
+    ],
+    [
+     "쉼",
+     10,
+     "@p",
+     {
+      "de": "Vor 있어요 atmet Danbi kurz (etwa 0,13 Sekunden). So hört man 사진만 (nur Fotos) deutlicher.",
+      "ko": "\"있어요\" 앞에서 잠깐 숨을 쉬어요 (약 0.13초). \"사진만\"이 또렷해져요."
+     }
+    ],
+    [
+     "발음 변화",
+     11,
+     34,
+     {
+      "de": "ㅆ rutscht zu 어 (연음) → [이써요].",
+      "ko": "ㅆ이 넘어가요(연음) → [이써요]."
+     }
+    ],
+    [
+     "억양",
+     11,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "소리",
+     12,
+     35,
+     {
+      "de": "때 mit gespanntem ㄸ: kurz anhalten, dann ohne Luftstoß.",
+      "ko": "\"때\"는 된소리 ㄸ."
+     }
+    ],
+    [
+     "억양",
+     12,
+     "@t",
+     {
+      "de": "어때요? (Wie findest du sie?) – eine Frage mit Fragewort. Im Audio geht die Stimme am Ende hoch ↗.",
+      "ko": "의문사 질문 \"어때요?\". 음성에서는 끝이 올라가요 ↗."
+     }
+    ],
+    [
+     "발음 변화",
+     13,
+     36,
+     {
+      "de": "ㄹ rutscht zu 이 (연음) → [서우리].",
+      "ko": "ㄹ이 넘어가요(연음) → [서우리]."
+     }
+    ],
+    [
+     "강조",
+     13,
+     38,
+     {
+      "de": "Neue Information: Seoul ist wirklich schön (예뻐요).",
+      "ko": "새 정보: \"예뻐요\"."
+     }
+    ],
+    [
+     "소리",
+     13,
+     38,
+     {
+      "de": "예뻐요: 뻐 mit gespanntem ㅃ – Lippen fest, kein Luftstoß. Im Audio hörst du davor eine kurze Stille.",
+      "ko": "\"뻐\"는 된소리 ㅃ. 앞에서 잠깐 막혀요."
+     }
+    ],
+    [
+     "억양",
+     13,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "소리",
+     14,
+     41,
+     {
+      "de": "또 mit gespanntem ㄸ: Die Zunge hält kurz an (im Audio etwa 0,08 Sekunden Stille), dann ohne Luftstoß. Das ist keine Pause.",
+      "ko": "\"또\"는 된소리 ㄸ. 혀가 잠깐 막혀요(약 0.08초). 쉬는 게 아니에요."
+     }
+    ],
+    [
+     "발음 변화",
+     14,
+     42,
+     {
+      "de": "연락해요 → [열라캐요]: ㄴ vor ㄹ wird zu [ㄹ] (유음화: 연락 → [열락]), und ㄱ + ㅎ wird zu [ㅋ] (격음화).",
+      "ko": "ㄴ+ㄹ → [ㄹㄹ](유음화: [열락]), ㄱ+ㅎ → [ㅋ](격음화) → [열라캐요]."
+     }
+    ],
+    [
+     "억양",
+     14,
+     "@t",
+     {
+      "de": "Ein freundlicher Vorschlag (Lass uns in Kontakt bleiben). Im Audio geht die Stimme bei 요 hoch ↗ – das klingt herzlich. Fallend ↘ ist auch richtig.",
+      "ko": "다정한 제안. 음성에서는 \"요\"에서 올라가요 ↗. 내려도 맞아요."
+     }
+    ],
+    [
+     "소리",
+     15,
+     43,
+     {
+      "de": "안녕히: Das ㅎ in 히 ist nur ein leichter Hauch.",
+      "ko": "\"히\"의 ㅎ은 살짝만."
+     }
+    ],
+    [
+     "소리",
+     15,
+     44,
+     {
+      "de": "계세요: 계 klingt oft wie [게] – beides ist Standard.",
+      "ko": "\"계\"는 [게]로도 발음해요. 둘 다 표준."
+     }
+    ],
+    [
+     "억양",
+     15,
+     "@t",
+     {
+      "de": "Freundlicher Abschied: Am Ende steigt die Stimme ↗ – typisch für einen herzlichen Ton.",
+      "ko": "다정한 인사: 끝을 올려요 ↗."
+     }
+    ],
+    [
+     "억양",
+     16,
+     "@t",
+     {
+      "de": "Unterschrift: 리사 드림 (von Lisa) – ruhig fallend ↘.",
+      "ko": "보내는 사람: 차분하게 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "이번에는 서울 사진만 | 있어요 ↘ || 어때요? ↗",
+      "ko": "이번에는 서울 사진만 | 있어요 ↘ || 어때요? ↗"
+     },
+     {
+      "de": "만 = nur. Eine kurze Atempause vor 있어요, dann die Frage 어때요? mit steigender Stimme.",
+      "ko": "\"만\" = 한정. \"있어요\" 앞에서 잠깐 쉬고, \"어때요?\"는 올려요."
+     }
+    ],
+    [
+     {
+      "de": "그럼 우리 또 연락해요 ↗ || 안녕히 계세요 ↗",
+      "ko": "그럼 우리 또 연락해요 ↗ || 안녕히 계세요 ↗"
+     },
+     {
+      "de": "Briefschluss: Vorschlag und Abschied. Im Audio enden beide herzlich mit steigender Stimme.",
+      "ko": "끝인사: 제안과 작별. 음성에서는 둘 다 다정하게 올려요."
+     }
+    ],
+    [
+     {
+      "de": "[열라캐요] · [추카해요]",
+      "ko": "[열라캐요] · [추카해요]"
+     },
+     {
+      "de": "ㄴ + ㄹ → [ㄹㄹ] (유음화); ㄱ + ㅎ → [ㅋ] (격음화).",
+      "ko": "ㄴ+ㄹ → [ㄹㄹ](유음화), ㄱ+ㅎ → [ㅋ](격음화)."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "N한테 · N에게",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "an / für N (bei Personen)",
+      "ko": "받는 사람"
+     },
+     "note": {
+      "de": "에바 씨한테 선물을 보내요. 한테 klingt gesprochen, 에게 eher geschrieben – im Brief stehen beide.",
+      "ko": "\"한테\"는 말, \"에게\"는 글에서 더 자주."
+     },
+     "s": 8
+    },
+    {
+     "de": "N만",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "nur N",
+      "ko": "한정"
+     },
+     "note": {
+      "de": "서울 사진만 있어요 = Es gibt nur Fotos von Seoul. 만 hängt direkt am Nomen.",
+      "ko": "서울 사진만 있어요."
+     },
+     "s": 10
+    },
+    {
+     "de": "어때요?",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Wie findest du es? / Wie ist es?",
+      "ko": "의견을 묻는 말"
+     },
+     "note": {
+      "de": "In Lektion 7: 강남은 어때요? (Wie wäre es mit …?) Hier: Wie gefallen dir die Fotos?",
+      "ko": "7과: 강남은 어때요?"
+     },
+     "s": 12
+    },
+    {
+     "de": "그럼 · 또 연락해요",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Also dann · Lass uns wieder voneinander hören",
+      "ko": "끝맺는 말 · 다시 연락하자"
+     },
+     "note": {
+      "de": "그럼 leitet den Schluss ein. 연락하다 = sich melden, Kontakt halten.",
+      "ko": "\"그럼\"으로 이야기를 끝맺어요."
+     },
+     "s": 14
+    },
+    {
+     "de": "안녕히 계세요",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Auf Wiedersehen (zu jemandem, der bleibt)",
+      "ko": "남아 있는 사람에게 하는 인사"
+     },
+     "note": {
+      "de": "Wer geht, sagt 안녕히 계세요. Zu jemandem, der geht: 안녕히 가세요. Am Briefende: 안녕히 계세요.",
+      "ko": "떠나는 사람에게는 \"안녕히 가세요\"."
+     },
+     "s": 15
+    }
+   ],
+   "checks": [
+    {
+     "de": "선물을 [선무를], 사진이에요 [사지니에요] und 서울이 [서우리] verbunden.",
+     "ko": "[선무를], [사지니에요], [서우리]를 이어 읽었다."
+    },
+    {
+     "de": "어때요? ging am Ende hoch ↗.",
+     "ko": "\"어때요?\" 끝을 올렸다 ↗."
+    },
+    {
+     "de": "연락해요 klang wie [열라캐요].",
+     "ko": "\"연락해요\"를 [열라캐요]로 읽었다."
+    },
+    {
+     "de": "또 und 예뻐요 mit gespannten Lauten (ㄸ, ㅃ).",
+     "ko": "\"또\", \"예뻐요\"를 된소리로 읽었다."
+    }
+   ]
+  }
+ ],
+ "fullChecks": [
+  {
+   "de": "Ich habe den ganzen Brief gelesen – von 에바 씨에게 bis 리사 드림.",
+   "ko": "\"에바 씨에게\"부터 \"리사 드림\"까지 다 읽었다."
+  },
+  {
+   "de": "Ja/Nein-Fragen und 어때요? ↗, Aussagen ↘.",
+   "ko": "질문은 올리고, 평서문은 내렸다."
+  },
+  {
+   "de": "[추카해요] und [열라캐요] waren richtig.",
+   "ko": "[추카해요], [열라캐요]를 정확히 읽었다."
+  },
+  {
+   "de": "Meine Aufnahme ist ungefähr so lang wie das Vorbild (etwa 28 Sekunden).",
+   "ko": "내 녹음 길이가 원어민과 비슷했다 (약 28초)."
+  }
+ ]
+}
