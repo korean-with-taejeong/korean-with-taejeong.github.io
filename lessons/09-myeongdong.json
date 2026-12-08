@@ -1,0 +1,919 @@
+{
+ "id": "09-myeongdong",
+ "num": {
+  "en": "Lesson 9",
+  "de": "Lektion 9",
+  "ko": "9과"
+ },
+ "title": {
+  "en": "Myeongdong",
+  "de": "Myeongdong",
+  "ko": "명동"
+ },
+ "level": "A2",
+ "xl": "de",
+ "voice": "Danbi",
+ "model": "eleven_v4",
+ "focus": {
+  "de": "-습니다/-ㅂ니다 · -아서 · -고 싶으면 · [ㅁ니다]",
+  "ko": "합니다체 · -아서 · -고 싶으면 · 비음화"
+ },
+ "audio": "audio/09-myeongdong.mp3",
+ "text": "명동은 가게가 많아서 복잡합니다. 명동은 밤에도 사람이 많습니다. 명동의 밤거리는 예쁩니다. 한국에서 쇼핑을 하고 싶으면 명동에 가 보세요.",
+ "words": [
+  {
+   "t": "명동은",
+   "s": 0.0,
+   "e": 0.48,
+   "r": "myeongdongeun"
+  },
+  {
+   "t": "가게가",
+   "s": 0.8,
+   "e": 1.28,
+   "r": "gagega"
+  },
+  {
+   "t": "많아서",
+   "s": 1.36,
+   "e": 1.76,
+   "p": "마나서",
+   "tags": [
+    "ㅎ 탈락",
+    "연음"
+   ],
+   "r": "manaseo"
+  },
+  {
+   "t": "복잡합니다.",
+   "s": 1.92,
+   "e": 2.56,
+   "p": "복짜팜니다",
+   "tags": [
+    "경음화",
+    "격음화",
+    "비음화"
+   ],
+   "r": "bokjjapamnida",
+   "f": 1
+  },
+  {
+   "t": "명동은",
+   "s": 3.36,
+   "e": 4.0,
+   "r": "myeongdongeun"
+  },
+  {
+   "t": "밤에도",
+   "s": 4.16,
+   "e": 4.48,
+   "p": "바메도",
+   "tags": [
+    "연음"
+   ],
+   "r": "bamedo",
+   "f": 1
+  },
+  {
+   "t": "사람이",
+   "s": 4.64,
+   "e": 4.96,
+   "p": "사라미",
+   "tags": [
+    "연음"
+   ],
+   "r": "sarami"
+  },
+  {
+   "t": "많습니다.",
+   "s": 5.04,
+   "e": 5.6,
+   "p": "만씀니다",
+   "tags": [
+    "경음화",
+    "비음화"
+   ],
+   "r": "mansseumnida"
+  },
+  {
+   "t": "명동의",
+   "s": 6.48,
+   "e": 6.8,
+   "p": "명동에",
+   "r": "myeongdonge"
+  },
+  {
+   "t": "밤거리는",
+   "s": 6.96,
+   "e": 7.52,
+   "p": "밤꺼리는",
+   "tags": [
+    "경음화"
+   ],
+   "r": "bamkkeorineun",
+   "f": 1
+  },
+  {
+   "t": "예쁩니다.",
+   "s": 7.68,
+   "e": 8.24,
+   "p": "예쁨니다",
+   "tags": [
+    "비음화"
+   ],
+   "r": "yeppeumnida",
+   "f": 1
+  },
+  {
+   "t": "한국에서",
+   "s": 8.96,
+   "e": 9.52,
+   "p": "한구게서",
+   "tags": [
+    "연음"
+   ],
+   "r": "hangugeseo"
+  },
+  {
+   "t": "쇼핑을",
+   "s": 9.6,
+   "e": 9.92,
+   "r": "syopingeul"
+  },
+  {
+   "t": "하고",
+   "s": 10.0,
+   "e": 10.16,
+   "r": "hago"
+  },
+  {
+   "t": "싶으면",
+   "s": 10.24,
+   "e": 10.72,
+   "p": "시프면",
+   "tags": [
+    "연음"
+   ],
+   "r": "sipeumyeon"
+  },
+  {
+   "t": "명동에",
+   "s": 10.96,
+   "e": 11.28,
+   "r": "myeongdonge",
+   "f": 1
+  },
+  {
+   "t": "가",
+   "s": 11.36,
+   "e": 11.4,
+   "r": "ga"
+  },
+  {
+   "t": "보세요.",
+   "s": 11.44,
+   "e": 11.88,
+   "r": "boseyo"
+  }
+ ],
+ "segs": [
+  {
+   "w": [
+    0,
+    2
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    0.0,
+    1.8
+   ]
+  },
+  {
+   "w": [
+    3,
+    3
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    1.8,
+    2.7
+   ]
+  },
+  {
+   "w": [
+    4,
+    5
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    3.22,
+    4.56
+   ]
+  },
+  {
+   "w": [
+    6,
+    7
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    4.56,
+    5.74
+   ]
+  },
+  {
+   "w": [
+    8,
+    9
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    6.28,
+    7.6
+   ]
+  },
+  {
+   "w": [
+    10,
+    10
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    7.6,
+    8.34
+   ]
+  },
+  {
+   "w": [
+    11,
+    14
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    8.84,
+    10.76
+   ]
+  },
+  {
+   "w": [
+    15,
+    17
+   ],
+   "tone": "↘",
+   "pause": "",
+   "t": [
+    10.76,
+    12.0
+   ]
+  }
+ ],
+ "paras": [
+  {
+   "id": "a",
+   "key": "A",
+   "title": {
+    "de": "Viele Geschäfte",
+    "ko": "가게가 많아요"
+   },
+   "segs": [
+    0,
+    1
+   ],
+   "chunks": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "tr": {
+    "de": "In Myeongdong gibt es viele Geschäfte, deshalb ist es sehr voll.",
+    "ko": "In Myeongdong gibt es viele Geschäfte, deshalb ist es sehr voll."
+   },
+   "items": [
+    [
+     "발음 변화",
+     0,
+     2,
+     {
+      "de": "많아서 → [마나서]: Das ㅎ in ㄶ hört man vor einem Vokal nicht (ㅎ 탈락), ㄴ rutscht weiter (연음).",
+      "ko": "ㄶ의 ㅎ은 소리 나지 않고(ㅎ 탈락), ㄴ이 넘어가요(연음) → [마나서]."
+     }
+    ],
+    [
+     "억양",
+     0,
+     "@t",
+     {
+      "de": "-아서 nennt den Grund (weil es viele Geschäfte gibt). Die Stimme bleibt oben →.",
+      "ko": "\"-아서\"는 이유. 끝을 높게 유지 →."
+     }
+    ],
+    [
+     "쉼",
+     0,
+     "@p",
+     {
+      "de": "Kurze Pause (|) nach 많아서 – etwa 0,1 Sekunden, dann kommt die Folge.",
+      "ko": "\"많아서\" 뒤에서 짧게 쉬어요 (|). 약 0.1초."
+     }
+    ],
+    [
+     "발음 변화",
+     1,
+     3,
+     {
+      "de": "복잡합니다 → [복짜팜니다]: Nach ㄱ wird ㅈ gespannt [ㅉ] (경음화); ㅂ + ㅎ wird zu [ㅍ] mit Luftstoß (격음화); ㅂ vor ㄴ wird zu [ㅁ] (비음화).",
+      "ko": "ㄱ 뒤 ㅈ → [ㅉ](경음화), ㅂ+ㅎ → [ㅍ](격음화), ㅂ+ㄴ → [ㅁ](비음화) → [복짜팜니다]."
+     }
+    ],
+    [
+     "강조",
+     1,
+     3,
+     {
+      "de": "Neue Information: Es ist voll und unruhig (복잡합니다). Koreanisch hat keine Wortbetonung – fett markiert nur neue Information.",
+      "ko": "새 정보: \"복잡합니다\". 한국어에는 단어 강세가 없어서, 굵은 글씨는 새 정보만 표시해요."
+     }
+    ],
+    [
+     "소리",
+     1,
+     3,
+     {
+      "de": "-ㅂ니다 klingt immer [-ㅁ니다]: Die Lippen bleiben geschlossen, die Luft geht durch die Nase.",
+      "ko": "\"-ㅂ니다\"는 언제나 [-ㅁ니다]. 입술을 닫고 코로 소리 내요."
+     }
+    ],
+    [
+     "억양",
+     1,
+     "@t",
+     {
+      "de": "Aussage in der höflichen Form -습니다/-ㅂ니다 (합니다체): Am Ende fällt die Stimme ↘.",
+      "ko": "합니다체 평서문: 끝을 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "명동은 가게가 많아서 → | 복잡합니다 ↘",
+      "ko": "명동은 가게가 많아서 → | 복잡합니다 ↘"
+     },
+     {
+      "de": "Grund (-아서) → kurze Pause → Folge. So hört man, was zusammengehört.",
+      "ko": "이유(-아서) → 짧은 쉼 → 결과."
+     }
+    ],
+    [
+     {
+      "de": "[복짜팜니다]",
+      "ko": "[복짜팜니다]"
+     },
+     {
+      "de": "Drei Regeln in einem Wort: gespannter Laut, Behauchung und Nasalierung.",
+      "ko": "한 단어에 경음화, 격음화, 비음화."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "-습니다 / -ㅂ니다",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "höfliche, formelle Aussageform (합니다체)",
+      "ko": "격식체 평서문"
+     },
+     "note": {
+      "de": "Nach Konsonant -습니다 (많습니다), nach Vokal -ㅂ니다 (예쁩니다, 복잡합니다). Im Gespräch meist die 해요-Form: 많아요, 예뻐요, 복잡해요.",
+      "ko": "받침 있으면 -습니다, 없으면 -ㅂ니다. 대화에서는 보통 해요체."
+     },
+     "s": 1
+    },
+    {
+     "de": "A/V-아서/어서 (Grund)",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "weil …, deshalb …",
+      "ko": "이유"
+     },
+     "note": {
+      "de": "가게가 많아서 복잡합니다 = Weil es viele Geschäfte gibt, ist es voll. 많다 → 많아서.",
+      "ko": "많다 → 많아서."
+     },
+     "s": 0
+    },
+    {
+     "de": "복잡하다",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "voll, unruhig; kompliziert",
+      "ko": "사람·물건이 많아 어수선하다"
+     },
+     "note": {
+      "de": "Bei Orten: viele Menschen und Geschäfte. Gegenteil: 한산하다 (ruhig, leer).",
+      "ko": "반대: 한산하다."
+     },
+     "s": 1
+    }
+   ],
+   "checks": [
+    {
+     "de": "많아서 klang wie [마나서] – ohne h –, dann eine kurze Pause.",
+     "ko": "\"많아서\"를 [마나서]로 읽고 짧게 쉬었다."
+    },
+    {
+     "de": "복잡합니다 klang wie [복짜팜니다].",
+     "ko": "\"복잡합니다\"를 [복짜팜니다]로 읽었다."
+    },
+    {
+     "de": "-ㅂ니다 mit [ㅁ]: Lippen zu, Luft durch die Nase.",
+     "ko": "\"-ㅂ니다\"를 [ㅁ니다]로 읽었다."
+    },
+    {
+     "de": "Am Satzende fiel die Stimme ↘.",
+     "ko": "문장 끝을 내렸다 ↘."
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "key": "B",
+   "title": {
+    "de": "Myeongdong bei Nacht",
+    "ko": "밤의 명동"
+   },
+   "segs": [
+    2,
+    5
+   ],
+   "chunks": [
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "tr": {
+    "de": "In Myeongdong sind auch nachts viele Menschen. Die Straßen von Myeongdong sind bei Nacht schön.",
+    "ko": "In Myeongdong sind auch nachts viele Menschen. Die Straßen von Myeongdong sind bei Nacht schön."
+   },
+   "items": [
+    [
+     "발음 변화",
+     2,
+     5,
+     {
+      "de": "ㅁ rutscht zu 에 (연음) → [바메도].",
+      "ko": "ㅁ이 넘어가요(연음) → [바메도]."
+     }
+    ],
+    [
+     "강조",
+     2,
+     5,
+     {
+      "de": "Neue Information: AUCH nachts (밤에도) – 도 = auch.",
+      "ko": "새 정보: 밤\"에도\"."
+     }
+    ],
+    [
+     "억양",
+     2,
+     "@t",
+     {
+      "de": "Ohne Pause weiter →.",
+      "ko": "쉬지 않고 이어요 →."
+     }
+    ],
+    [
+     "발음 변화",
+     3,
+     6,
+     {
+      "de": "ㅁ rutscht zu 이 (연음) → [사라미].",
+      "ko": "ㅁ이 넘어가요(연음) → [사라미]."
+     }
+    ],
+    [
+     "발음 변화",
+     3,
+     7,
+     {
+      "de": "많습니다 → [만씀니다]: ㅎ + ㅅ wird zu gespanntem [ㅆ], und ㅂ vor ㄴ wird zu [ㅁ] (비음화).",
+      "ko": "ㅎ+ㅅ → [ㅆ], ㅂ+ㄴ → [ㅁ](비음화) → [만씀니다]."
+     }
+    ],
+    [
+     "억양",
+     3,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     3,
+     "@p",
+     {
+      "de": "Lange Pause (||) – etwa 0,7 Sekunden.",
+      "ko": "길게 쉬어요 (||). 약 0.7초."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     8,
+     {
+      "de": "명동의: Das 의 als Partikel („von“) darf man [에] sprechen – im Audio klingt es [명동에].",
+      "ko": "조사 \"의\"는 [에]로도 발음해요. 음성은 [명동에]."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     9,
+     {
+      "de": "밤거리 = 밤 (Nacht) + 거리 (Straße). In diesem Wort wird ㄱ gespannt: [밤꺼리] (경음화). Im Audio hörst du vor 꺼 eine kurze Stille.",
+      "ko": "밤 + 거리 → [밤꺼리](경음화). \"꺼\" 앞이 잠깐 막혀요."
+     }
+    ],
+    [
+     "강조",
+     4,
+     9,
+     {
+      "de": "Neue Information: die Straßen bei Nacht (밤거리).",
+      "ko": "새 정보: \"밤거리\"."
+     }
+    ],
+    [
+     "억양",
+     4,
+     "@t",
+     {
+      "de": "Kein Satzende: weiter →.",
+      "ko": "문장 끝이 아니에요 →."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     10,
+     {
+      "de": "예쁩니다 → [예쁨니다] (비음화). 쁘 mit gespanntem ㅃ: Lippen fest, kein Luftstoß.",
+      "ko": "[예쁨니다](비음화). \"쁘\"는 된소리."
+     }
+    ],
+    [
+     "강조",
+     5,
+     10,
+     {
+      "de": "Neue Information: schön (예쁩니다).",
+      "ko": "새 정보: \"예쁩니다\"."
+     }
+    ],
+    [
+     "억양",
+     5,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "명동은 밤에도 → 사람이 많습니다 ↘ ||",
+      "ko": "명동은 밤에도 → 사람이 많습니다 ↘ ||"
+     },
+     {
+      "de": "도 = auch: auch nachts. Am Satzende fällt die Stimme, dann eine lange Pause.",
+      "ko": "\"도\" = 밤에도. 끝을 내리고 길게 쉬어요."
+     }
+    ],
+    [
+     {
+      "de": "명동의 밤거리는 → 예쁩니다 ↘",
+      "ko": "명동의 밤거리는 → 예쁩니다 ↘"
+     },
+     {
+      "de": "[명동에] und [밤꺼리] – so spricht man es natürlich.",
+      "ko": "[명동에], [밤꺼리]: 자연스러운 발음."
+     }
+    ],
+    [
+     {
+      "de": "-습니다 · -ㅂ니다",
+      "ko": "-습니다 · -ㅂ니다"
+     },
+     {
+      "de": "Die formelle Form für Texte, Nachrichten und Vorträge. Im Gespräch sagt man meist -아요/어요: 많아요, 예뻐요.",
+      "ko": "글, 뉴스, 발표의 말투. 대화에서는 보통 해요체."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "N에도",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "auch (zu einer Zeit / an einem Ort)",
+      "ko": "때·장소 + 도"
+     },
+     "note": {
+      "de": "밤에도 = auch nachts. 에 (Zeit) + 도 (auch).",
+      "ko": "밤에도 = 밤에 + 도."
+     },
+     "s": 2
+    },
+    {
+     "de": "N의 N",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "N von N (Zugehörigkeit)",
+      "ko": "소유·소속"
+     },
+     "note": {
+      "de": "명동의 밤거리 = die Straßen von Myeongdong bei Nacht. 의 spricht man oft [에].",
+      "ko": "\"의\"는 [에]로도 발음."
+     },
+     "s": 4
+    },
+    {
+     "de": "밤거리",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "Straßen bei Nacht",
+      "ko": "밤의 거리"
+     },
+     "note": {
+      "de": "밤 (Nacht) + 거리 (Straße) → [밤꺼리].",
+      "ko": "밤 + 거리 → [밤꺼리]."
+     },
+     "s": 4
+    }
+   ],
+   "checks": [
+    {
+     "de": "밤에도 [바메도] und 사람이 [사라미] verbunden.",
+     "ko": "[바메도], [사라미]를 이어 읽었다."
+    },
+    {
+     "de": "많습니다 [만씀니다] und 예쁩니다 [예쁨니다] richtig.",
+     "ko": "[만씀니다], [예쁨니다]를 정확히 읽었다."
+    },
+    {
+     "de": "밤거리는 mit gespanntem [꺼].",
+     "ko": "\"밤거리는\"을 [밤꺼리는]으로 읽었다."
+    },
+    {
+     "de": "Beide Sätze fielen am Ende ↘.",
+     "ko": "두 문장 모두 끝을 내렸다 ↘."
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "key": "C",
+   "title": {
+    "de": "Ein Tipp zum Einkaufen",
+    "ko": "쇼핑하려면"
+   },
+   "segs": [
+    6,
+    7
+   ],
+   "chunks": [
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "tr": {
+    "de": "Wenn Sie in Korea einkaufen möchten, gehen Sie doch mal nach Myeongdong.",
+    "ko": "Wenn Sie in Korea einkaufen möchten, gehen Sie doch mal nach Myeongdong."
+   },
+   "items": [
+    [
+     "발음 변화",
+     6,
+     11,
+     {
+      "de": "ㄱ rutscht zu 에 (연음) → [한구게서].",
+      "ko": "ㄱ이 넘어가요(연음) → [한구게서]."
+     }
+    ],
+    [
+     "소리",
+     6,
+     12,
+     {
+      "de": "쇼핑 (Shopping): 쇼 schnell wie „scho“, 핑 mit ㅍ (Luftstoß), ㅇ am Ende = „ng“.",
+      "ko": "\"핑\"은 거센소리 ㅍ, 받침 ㅇ은 [ng]."
+     }
+    ],
+    [
+     "발음 변화",
+     6,
+     14,
+     {
+      "de": "ㅍ rutscht zu 으 (연음) → [시프면]. Im Audio gibt es bei ㅍ einen kurzen Stopp – das ist keine Pause.",
+      "ko": "ㅍ이 넘어가요(연음) → [시프면]. ㅍ에서 잠깐 막히지만 쉬는 게 아니에요."
+     }
+    ],
+    [
+     "억양",
+     6,
+     "@t",
+     {
+      "de": "-(으)면 (wenn …): Die Stimme bleibt oben →, der Satz geht weiter.",
+      "ko": "\"-(으)면\": 높게 유지하고 이어요 →."
+     }
+    ],
+    [
+     "쉼",
+     6,
+     "@p",
+     {
+      "de": "Kurze Pause (|) nach 싶으면 – etwa 0,14 Sekunden.",
+      "ko": "\"싶으면\" 뒤에서 짧게 쉬어요 (|). 약 0.14초."
+     }
+    ],
+    [
+     "강조",
+     7,
+     15,
+     {
+      "de": "Der Rat: nach MYEONGDONG.",
+      "ko": "조언: \"명동에\"."
+     }
+    ],
+    [
+     "억양",
+     7,
+     "@t",
+     {
+      "de": "Höflicher Rat mit -아/어 보세요 (wie in Lektion 7). Am Ende hebt sich die Stimme nur ein kleines bisschen – insgesamt fällt sie ↘.",
+      "ko": "\"-아/어 보세요\" 권유(7과처럼). 끝이 살짝 올라가지만 전체적으로 내려가요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "한국에서 쇼핑을 하고 싶으면 → | 명동에 가 보세요 ↘",
+      "ko": "한국에서 쇼핑을 하고 싶으면 → | 명동에 가 보세요 ↘"
+     },
+     {
+      "de": "Bedingung (-(으)면) → kurze Pause → Rat (-아/어 보세요).",
+      "ko": "조건(-(으)면) → 짧은 쉼 → 권유(-아/어 보세요)."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "-고 싶으면",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "wenn du … möchtest",
+      "ko": "하고 싶은 일 + 조건"
+     },
+     "note": {
+      "de": "-고 싶다 (möchten) + -(으)면 (wenn): 쇼핑을 하고 싶으면 … = Wenn du shoppen möchtest, …",
+      "ko": "-고 싶다 + -(으)면."
+     },
+     "s": 6
+    },
+    {
+     "de": "-아/어 보세요",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "Versuchen Sie es mal … / Gehen Sie doch mal …",
+      "ko": "권유"
+     },
+     "note": {
+      "de": "Wie in Lektion 7: 명동에 가 보세요. Ein freundlicher Rat.",
+      "ko": "7과: 명동에 가 보세요."
+     },
+     "s": 7
+    },
+    {
+     "de": "쇼핑(을) 하다",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "einkaufen, shoppen",
+      "ko": "물건을 사러 다니다"
+     },
+     "note": {
+      "de": "쇼핑 = Shopping. Auch zusammen: 쇼핑하다.",
+      "ko": "쇼핑하다."
+     },
+     "s": 6
+    }
+   ],
+   "checks": [
+    {
+     "de": "한국에서 [한구게서] und 싶으면 [시프면] verbunden.",
+     "ko": "[한구게서], [시프면]을 이어 읽었다."
+    },
+    {
+     "de": "Nach 싶으면 eine kurze Pause.",
+     "ko": "\"싶으면\" 뒤에서 짧게 쉬었다."
+    },
+    {
+     "de": "명동에 가 보세요 ruhig, am Ende fallend.",
+     "ko": "\"명동에 가 보세요\"를 차분하게 내렸다."
+    },
+    {
+     "de": "Ich kann den Satz selbst umbauen, z. B.: 한국 음식을 먹고 싶으면 … 가 보세요.",
+     "ko": "\"-고 싶으면 … 가 보세요\"로 새 문장을 만들 수 있다."
+    }
+   ]
+  }
+ ],
+ "fullChecks": [
+  {
+   "de": "Alle Sätze in der 합니다-Form mit [ㅁ니다].",
+   "ko": "모든 문장을 [ㅁ니다]로 읽었다."
+  },
+  {
+   "de": "Kurze Pausen nur nach 많아서 und 싶으면.",
+   "ko": "\"많아서\", \"싶으면\" 뒤에서만 짧게 쉬었다."
+  },
+  {
+   "de": "[복짜팜니다], [만씀니다] und [밤꺼리] richtig.",
+   "ko": "[복짜팜니다], [만씀니다], [밤꺼리]를 정확히 읽었다."
+  },
+  {
+   "de": "Meine Aufnahme ist ungefähr so lang wie das Vorbild (etwa 12 Sekunden).",
+   "ko": "내 녹음 길이가 원어민과 비슷했다 (약 12초)."
+  }
+ ]
+}
