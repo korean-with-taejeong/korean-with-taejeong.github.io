@@ -1,0 +1,1207 @@
+{
+ "id": "10-truongs-room",
+ "num": {
+  "en": "Lesson 10",
+  "de": "Lektion 10",
+  "ko": "10과"
+ },
+ "title": {
+  "en": "Truong’s room",
+  "de": "Truongs Zimmer",
+  "ko": "쯔엉 씨의 방"
+ },
+ "level": "A1",
+ "xl": "de",
+ "voice": "Danbi",
+ "model": "eleven_v4",
+ "focus": {
+  "de": "Ortswörter 위에 · 앞에 · 사이에 · 왼쪽에 · 에 ↔ 에서 · [커비]",
+  "ko": "위치 말 · 에/에서 · 합니다체 · [커비]"
+ },
+ "audio": "audio/10-truongs-room.mp3",
+ "text": "여기는 쯔엉 씨 방입니다. 방에 책상이 있습니다. 쯔엉 씨는 여기에서 공부를 합니다. 책상 위에 컴퓨터, 공책, 연필, 컵이 있습니다. 컴퓨터 앞에 공책과 연필이 있습니다. 공책은 연필과 컵 사이에 있습니다. 책상 왼쪽에 가방이 있습니다.",
+ "words": [
+  {
+   "t": "여기는",
+   "s": 0.0,
+   "e": 0.64,
+   "r": "yeogineun"
+  },
+  {
+   "t": "쯔엉",
+   "s": 0.72,
+   "e": 0.96,
+   "r": "jjeueong"
+  },
+  {
+   "t": "씨",
+   "s": 1.04,
+   "e": 1.12,
+   "r": "ssi"
+  },
+  {
+   "t": "방입니다.",
+   "s": 1.2,
+   "e": 1.76,
+   "p": "방임니다",
+   "tags": [
+    "비음화"
+   ],
+   "r": "bangimnida"
+  },
+  {
+   "t": "방에",
+   "s": 2.48,
+   "e": 2.8,
+   "r": "bange"
+  },
+  {
+   "t": "책상이",
+   "s": 2.88,
+   "e": 3.28,
+   "p": "책쌍이",
+   "tags": [
+    "경음화"
+   ],
+   "r": "chaekssangi",
+   "f": 1
+  },
+  {
+   "t": "있습니다.",
+   "s": 3.36,
+   "e": 3.84,
+   "p": "읻씀니다",
+   "tags": [
+    "받침 대표음",
+    "경음화",
+    "비음화"
+   ],
+   "r": "itsseumnida"
+  },
+  {
+   "t": "쯔엉",
+   "s": 4.48,
+   "e": 4.72,
+   "r": "jjeueong"
+  },
+  {
+   "t": "씨는",
+   "s": 4.8,
+   "e": 5.2,
+   "r": "ssineun"
+  },
+  {
+   "t": "여기에서",
+   "s": 5.28,
+   "e": 5.84,
+   "r": "yeogieseo"
+  },
+  {
+   "t": "공부를",
+   "s": 6.0,
+   "e": 6.32,
+   "r": "gongbureul",
+   "f": 1
+  },
+  {
+   "t": "합니다.",
+   "s": 6.52,
+   "e": 6.72,
+   "p": "함니다",
+   "tags": [
+    "비음화"
+   ],
+   "r": "hamnida"
+  },
+  {
+   "t": "책상",
+   "s": 7.6,
+   "e": 7.84,
+   "p": "책쌍",
+   "tags": [
+    "경음화"
+   ],
+   "r": "chaekssang"
+  },
+  {
+   "t": "위에",
+   "s": 7.92,
+   "e": 8.32,
+   "r": "wie",
+   "f": 1
+  },
+  {
+   "t": "컴퓨터,",
+   "s": 8.48,
+   "e": 9.04,
+   "r": "keompyuteo"
+  },
+  {
+   "t": "공책,",
+   "s": 9.52,
+   "e": 9.92,
+   "r": "gongchaek"
+  },
+  {
+   "t": "연필,",
+   "s": 10.4,
+   "e": 10.8,
+   "r": "yeonpil"
+  },
+  {
+   "t": "컵이",
+   "s": 11.2,
+   "e": 11.32,
+   "p": "커비",
+   "tags": [
+    "연음"
+   ],
+   "r": "keobi"
+  },
+  {
+   "t": "있습니다.",
+   "s": 11.36,
+   "e": 11.84,
+   "p": "읻씀니다",
+   "tags": [
+    "받침 대표음",
+    "경음화",
+    "비음화"
+   ],
+   "r": "itsseumnida"
+  },
+  {
+   "t": "컴퓨터",
+   "s": 12.64,
+   "e": 13.08,
+   "r": "keompyuteo"
+  },
+  {
+   "t": "앞에",
+   "s": 13.2,
+   "e": 13.6,
+   "p": "아페",
+   "tags": [
+    "연음"
+   ],
+   "r": "ape",
+   "f": 1
+  },
+  {
+   "t": "공책과",
+   "s": 13.76,
+   "e": 14.4,
+   "p": "공책꽈",
+   "tags": [
+    "경음화"
+   ],
+   "r": "gongchaekkwa"
+  },
+  {
+   "t": "연필이",
+   "s": 14.56,
+   "e": 14.88,
+   "p": "연피리",
+   "tags": [
+    "연음"
+   ],
+   "r": "yeonpiri"
+  },
+  {
+   "t": "있습니다.",
+   "s": 15.07,
+   "e": 15.44,
+   "p": "읻씀니다",
+   "tags": [
+    "받침 대표음",
+    "경음화",
+    "비음화"
+   ],
+   "r": "itsseumnida"
+  },
+  {
+   "t": "공책은",
+   "s": 16.16,
+   "e": 16.75,
+   "p": "공채근",
+   "tags": [
+    "연음"
+   ],
+   "r": "gongchaegeun"
+  },
+  {
+   "t": "연필과",
+   "s": 17.04,
+   "e": 17.6,
+   "r": "yeonpilgwa"
+  },
+  {
+   "t": "컵",
+   "s": 17.68,
+   "e": 17.84,
+   "r": "keop"
+  },
+  {
+   "t": "사이에",
+   "s": 17.92,
+   "e": 18.2,
+   "p": "싸이에",
+   "tags": [
+    "경음화"
+   ],
+   "r": "ssaie",
+   "f": 1
+  },
+  {
+   "t": "있습니다.",
+   "s": 18.24,
+   "e": 18.72,
+   "p": "읻씀니다",
+   "tags": [
+    "받침 대표음",
+    "경음화",
+    "비음화"
+   ],
+   "r": "itsseumnida"
+  },
+  {
+   "t": "책상",
+   "s": 19.6,
+   "e": 19.92,
+   "p": "책쌍",
+   "tags": [
+    "경음화"
+   ],
+   "r": "chaekssang"
+  },
+  {
+   "t": "왼쪽에",
+   "s": 20.08,
+   "e": 20.64,
+   "p": "왼쪼게",
+   "tags": [
+    "연음"
+   ],
+   "r": "oenjjoge",
+   "f": 1
+  },
+  {
+   "t": "가방이",
+   "s": 20.8,
+   "e": 21.12,
+   "r": "gabangi",
+   "f": 1
+  },
+  {
+   "t": "있습니다.",
+   "s": 21.31,
+   "e": 21.68,
+   "p": "읻씀니다",
+   "tags": [
+    "받침 대표음",
+    "경음화",
+    "비음화"
+   ],
+   "r": "itsseumnida"
+  }
+ ],
+ "segs": [
+  {
+   "w": [
+    0,
+    3
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    0.0,
+    1.84
+   ]
+  },
+  {
+   "w": [
+    4,
+    6
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    2.3,
+    3.92
+   ]
+  },
+  {
+   "w": [
+    7,
+    8
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    4.4,
+    5.24
+   ]
+  },
+  {
+   "w": [
+    9,
+    11
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    5.24,
+    6.84
+   ]
+  },
+  {
+   "w": [
+    12,
+    13
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    7.44,
+    8.31
+   ]
+  },
+  {
+   "w": [
+    14,
+    14
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    8.31,
+    9.22
+   ]
+  },
+  {
+   "w": [
+    15,
+    15
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    9.22,
+    10.06
+   ]
+  },
+  {
+   "w": [
+    16,
+    16
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    10.06,
+    10.92
+   ]
+  },
+  {
+   "w": [
+    17,
+    18
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    10.92,
+    11.98
+   ]
+  },
+  {
+   "w": [
+    19,
+    20
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    12.5,
+    13.58
+   ]
+  },
+  {
+   "w": [
+    21,
+    23
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    13.58,
+    15.52
+   ]
+  },
+  {
+   "w": [
+    24,
+    24
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    16.0,
+    16.8
+   ]
+  },
+  {
+   "w": [
+    25,
+    28
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    16.8,
+    18.84
+   ]
+  },
+  {
+   "w": [
+    29,
+    32
+   ],
+   "tone": "↘",
+   "pause": "",
+   "t": [
+    19.46,
+    21.84
+   ]
+  }
+ ],
+ "paras": [
+  {
+   "id": "a",
+   "key": "A",
+   "title": {
+    "de": "Truongs Zimmer",
+    "ko": "쯔엉 씨의 방"
+   },
+   "segs": [
+    0,
+    3
+   ],
+   "chunks": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "tr": {
+    "de": "Hier ist Truongs Zimmer. Im Zimmer steht ein Schreibtisch. Truong lernt hier.",
+    "ko": "Hier ist Truongs Zimmer. Im Zimmer steht ein Schreibtisch. Truong lernt hier."
+   },
+   "items": [
+    [
+     "소리",
+     0,
+     1,
+     {
+      "de": "쯔엉 (Trương, ein vietnamesischer Name): 쯔 mit gespanntem ㅉ und ㅡ (Lippen breit, nicht rund), 엉 mit „ng“ am Ende.",
+      "ko": "쯔엉: \"쯔\"는 된소리 ㅉ과 ㅡ, \"엉\"은 받침 ㅇ."
+     }
+    ],
+    [
+     "발음 변화",
+     0,
+     3,
+     {
+      "de": "방입니다 → [방임니다]: ㅂ vor ㄴ wird zu [ㅁ] (비음화).",
+      "ko": "ㅂ+ㄴ → [ㅁ](비음화) → [방임니다]."
+     }
+    ],
+    [
+     "억양",
+     0,
+     "@t",
+     {
+      "de": "Aussage in der 합니다-Form: Die Stimme fällt am Ende ↘.",
+      "ko": "합니다체 평서문: 끝을 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     0,
+     "@p",
+     {
+      "de": "Lange Pause (||) zwischen den Sätzen – etwa 0,6 Sekunden.",
+      "ko": "문장 사이에서 길게 쉬어요 (||). 약 0.6초."
+     }
+    ],
+    [
+     "발음 변화",
+     1,
+     5,
+     {
+      "de": "책상 → [책쌍]: Nach ㄱ wird ㅅ gespannt (경음화) – wie in Lektion 2.",
+      "ko": "ㄱ 뒤 ㅅ → [ㅆ](경음화) → [책쌍이]."
+     }
+    ],
+    [
+     "강조",
+     1,
+     5,
+     {
+      "de": "Neue Information: ein Schreibtisch (책상). Koreanisch hat keine Wortbetonung – fett markiert nur neue Information.",
+      "ko": "새 정보: \"책상\". 한국어에는 단어 강세가 없어서, 굵은 글씨는 새 정보만 표시해요."
+     }
+    ],
+    [
+     "발음 변화",
+     1,
+     6,
+     {
+      "de": "있습니다 → [읻씀니다]: ㅆ vor ㅅ klingt wie [ㄷ] (받침 대표음), ㅅ wird gespannt [ㅆ] (경음화), und ㅂ vor ㄴ wird [ㅁ] (비음화).",
+      "ko": "받침 ㅆ → [ㄷ], ㅅ → [ㅆ], ㅂ+ㄴ → [ㅁ] → [읻씀니다]."
+     }
+    ],
+    [
+     "억양",
+     1,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "억양",
+     2,
+     "@t",
+     {
+      "de": "쯔엉 씨는 – das Thema. Die Stimme geht hoch und kommt etwas herunter, ohne Pause →.",
+      "ko": "주제 \"쯔엉 씨는\". 쉬지 않고 이어요 →."
+     }
+    ],
+    [
+     "강조",
+     3,
+     10,
+     {
+      "de": "Neue Information: Hier lernt er (공부를 합니다).",
+      "ko": "새 정보: \"공부를\" 합니다."
+     }
+    ],
+    [
+     "발음 변화",
+     3,
+     11,
+     {
+      "de": "합니다 → [함니다] (비음화).",
+      "ko": "[함니다](비음화)."
+     }
+    ],
+    [
+     "억양",
+     3,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "여기는 쯔엉 씨 방입니다 ↘ ||",
+      "ko": "여기는 쯔엉 씨 방입니다 ↘ ||"
+     },
+     {
+      "de": "Ein Satz pro Information: Wessen Zimmer? Was steht dort? Was macht Truong dort? Dazwischen lange Pausen.",
+      "ko": "한 문장에 정보 하나. 문장 사이에서 길게 쉬어요."
+     }
+    ],
+    [
+     {
+      "de": "방에 책상이 있습니다 · 여기에서 공부를 합니다",
+      "ko": "방에 책상이 있습니다 · 여기에서 공부를 합니다"
+     },
+     {
+      "de": "에 + 있다 (wo etwas ist) ↔ 에서 + Tätigkeit (wo man etwas tut).",
+      "ko": "\"에\" + 있다 ↔ \"에서\" + 동작."
+     }
+    ],
+    [
+     {
+      "de": "[방임니다] · [읻씀니다] · [함니다]",
+      "ko": "[방임니다] · [읻씀니다] · [함니다]"
+     },
+     {
+      "de": "Die 합니다-Form wie in Lektion 9: -ㅂ니다 klingt [ㅁ니다].",
+      "ko": "9과처럼 \"-ㅂ니다\"는 [ㅁ니다]."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "N(의) N",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "N’s N (Besitz)",
+      "ko": "소유"
+     },
+     "note": {
+      "de": "쯔엉 씨(의) 방 = Truongs Zimmer. Beim Sprechen lässt man 의 oft weg. Wenn man es sagt, klingt es meist [에] (Lektion 9: 명동의 [명동에]).",
+      "ko": "말할 때는 \"의\"를 자주 빼요: 쯔엉 씨(의) 방."
+     },
+     "s": 0
+    },
+    {
+     "de": "N에 N이/가 있습니다",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "In/Auf N ist / gibt es N.",
+      "ko": "장소 + 있다"
+     },
+     "note": {
+      "de": "방에 책상이 있습니다 = Im Zimmer steht ein Schreibtisch. 해요-Form: 있어요 (Lektion 2).",
+      "ko": "해요체: 있어요."
+     },
+     "s": 1
+    },
+    {
+     "de": "N에서 (+ Tätigkeit)",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "in/an N – wo man etwas tut",
+      "ko": "동작을 하는 장소"
+     },
+     "note": {
+      "de": "여기에서 공부를 합니다 = Hier lernt er. Mit 있다 nimmt man 에, mit einer Tätigkeit 에서.",
+      "ko": "있다 → \"에\", 동작 → \"에서\"."
+     },
+     "s": 3
+    },
+    {
+     "de": "공부(를) 하다",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "lernen",
+      "ko": "배우고 익히다"
+     },
+     "note": {
+      "de": "합니다-Form: 공부를 합니다. 해요-Form: 공부해요.",
+      "ko": "공부해요."
+     },
+     "s": 3
+    },
+    {
+     "de": "여기 · 거기 · 저기",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "hier · da (bei dir) · dort",
+      "ko": "가까운 곳 · 듣는 사람 쪽 · 먼 곳"
+     },
+     "note": {
+      "de": "여기는 쯔엉 씨 방입니다 = Hier ist Truongs Zimmer.",
+      "ko": "여기는 … 입니다."
+     },
+     "s": 0
+    }
+   ],
+   "checks": [
+    {
+     "de": "방입니다 [방임니다], 있습니다 [읻씀니다] und 합니다 [함니다] mit [ㅁ].",
+     "ko": "[방임니다], [읻씀니다], [함니다]를 정확히 읽었다."
+    },
+    {
+     "de": "책상이 [책쌍이] mit gespanntem ㅆ.",
+     "ko": "\"책상이\"를 [책쌍이]로 읽었다."
+    },
+    {
+     "de": "쯔엉 mit gespanntem ㅉ und ㅡ.",
+     "ko": "\"쯔엉\"을 된소리 ㅉ으로 읽었다."
+    },
+    {
+     "de": "Jeder Satz fiel am Ende ↘, mit Pausen dazwischen.",
+     "ko": "문장마다 끝을 내리고 쉬었다 ↘."
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "key": "B",
+   "title": {
+    "de": "Was liegt wo?",
+    "ko": "어디에 있어요?"
+   },
+   "segs": [
+    4,
+    13
+   ],
+   "chunks": [
+    [
+     4
+    ],
+    [
+     5,
+     6,
+     7
+    ],
+    [
+     8
+    ],
+    [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     13
+    ]
+   ],
+   "tr": {
+    "de": "Auf dem Schreibtisch sind ein Computer, ein Heft, ein Bleistift und eine Tasse. Vor dem Computer liegen das Heft und der Bleistift. Das Heft liegt zwischen dem Bleistift und der Tasse. Links vom Schreibtisch steht eine Tasche.",
+    "ko": "Auf dem Schreibtisch sind ein Computer, ein Heft, ein Bleistift und eine Tasse. Vor dem Computer liegen das Heft und der Bleistift. Das Heft liegt zwischen dem Bleistift und der Tasse. Links vom Schreibtisch steht eine Tasche."
+   },
+   "items": [
+    [
+     "발음 변화",
+     4,
+     12,
+     {
+      "de": "책상 → [책쌍] (경음화).",
+      "ko": "[책쌍](경음화)."
+     }
+    ],
+    [
+     "강조",
+     4,
+     13,
+     {
+      "de": "Wo? AUF dem Schreibtisch (위에).",
+      "ko": "어디에? 책상 \"위에\"."
+     }
+    ],
+    [
+     "억양",
+     4,
+     "@t",
+     {
+      "de": "Ohne Pause weiter zur Aufzählung →.",
+      "ko": "쉬지 않고 나열로 →."
+     }
+    ],
+    [
+     "소리",
+     5,
+     14,
+     {
+      "de": "컴퓨터: 컴 mit ㅋ und 터 mit ㅌ – beide mit Luftstoß. Vor 터 hörst du eine kurze Stille (Verschluss für ㅌ).",
+      "ko": "\"컴\"의 ㅋ, \"터\"의 ㅌ은 거센소리. \"터\" 앞이 잠깐 막혀요."
+     }
+    ],
+    [
+     "억양",
+     5,
+     "@t",
+     {
+      "de": "Aufzählung: Bei jedem Komma geht die Stimme hoch → …",
+      "ko": "나열: 쉼표마다 올려요 → …"
+     }
+    ],
+    [
+     "쉼",
+     5,
+     "@p",
+     {
+      "de": "… und Danbi macht eine kurze Pause (|) – hier etwa 0,2 Sekunden. In Lektion 6 gab es bei den Kommas fast keine Pause – beides ist natürlich.",
+      "ko": "… 그리고 짧게 쉬어요 (|). 약 0.2초. 6과에서는 거의 안 쉬었어요. 둘 다 자연스러워요."
+     }
+    ],
+    [
+     "소리",
+     6,
+     15,
+     {
+      "de": "공책: 책 mit ㅊ (Luftstoß). Das ㄱ am Ende nicht „explodieren“ lassen.",
+      "ko": "\"책\"은 거센소리 ㅊ. 받침 ㄱ은 터뜨리지 않아요."
+     }
+    ],
+    [
+     "쉼",
+     6,
+     "@p",
+     {
+      "de": "Kurze Pause (|) – etwa 0,3 Sekunden.",
+      "ko": "짧게 쉬어요 (|). 약 0.3초."
+     }
+    ],
+    [
+     "소리",
+     7,
+     16,
+     {
+      "de": "연필: 필 mit ㅍ (Luftstoß), ㄹ am Ende hell wie „l“.",
+      "ko": "\"필\"은 거센소리 ㅍ, 받침 ㄹ은 [l]."
+     }
+    ],
+    [
+     "쉼",
+     7,
+     "@p",
+     {
+      "de": "Kurze Pause (|) – etwa 0,25 Sekunden.",
+      "ko": "짧게 쉬어요 (|). 약 0.25초."
+     }
+    ],
+    [
+     "발음 변화",
+     8,
+     17,
+     {
+      "de": "컵이 → [커비]: ㅂ rutscht zu 이 (연음) und klingt zwischen Vokalen weich wie „b“.",
+      "ko": "ㅂ이 넘어가요(연음) → [커비]."
+     }
+    ],
+    [
+     "억양",
+     8,
+     "@t",
+     {
+      "de": "Erst jetzt ist der Satz zu Ende ↘.",
+      "ko": "여기서 문장이 끝나요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     8,
+     "@p",
+     {
+      "de": "Lange Pause (||).",
+      "ko": "길게 쉬어요 (||)."
+     }
+    ],
+    [
+     "발음 변화",
+     9,
+     20,
+     {
+      "de": "앞에 → [아페]: ㅍ rutscht zu 에 (연음).",
+      "ko": "ㅍ이 넘어가요(연음) → [아페]."
+     }
+    ],
+    [
+     "강조",
+     9,
+     20,
+     {
+      "de": "Wo? VOR dem Computer (앞에).",
+      "ko": "어디에? 컴퓨터 \"앞에\"."
+     }
+    ],
+    [
+     "억양",
+     9,
+     "@t",
+     {
+      "de": "Ohne Pause weiter →.",
+      "ko": "쉬지 않고 이어요 →."
+     }
+    ],
+    [
+     "발음 변화",
+     10,
+     21,
+     {
+      "de": "공책과 → [공책꽈]: Nach ㄱ wird ㄱ gespannt (경음화). Im Audio hörst du vor 꽈 eine kurze Stille.",
+      "ko": "ㄱ 뒤 ㄱ → [ㄲ](경음화) → [공책꽈]."
+     }
+    ],
+    [
+     "발음 변화",
+     10,
+     22,
+     {
+      "de": "ㄹ rutscht zu 이 (연음) → [연피리].",
+      "ko": "ㄹ이 넘어가요(연음) → [연피리]."
+     }
+    ],
+    [
+     "억양",
+     10,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "발음 변화",
+     11,
+     24,
+     {
+      "de": "ㄱ rutscht zu 은 (연음) → [공채근].",
+      "ko": "ㄱ이 넘어가요(연음) → [공채근]."
+     }
+    ],
+    [
+     "억양",
+     11,
+     "@t",
+     {
+      "de": "공책은 – das Thema (das Heft kennen wir schon). Die Stimme geht hoch →.",
+      "ko": "주제 \"공책은\". 올려서 이어요 →."
+     }
+    ],
+    [
+     "쉼",
+     11,
+     "@p",
+     {
+      "de": "Kurze Pause (|) nach 공책은 – etwa 0,1 Sekunden.",
+      "ko": "\"공책은\" 뒤에서 짧게 쉬어요 (|). 약 0.1초."
+     }
+    ],
+    [
+     "발음 변화",
+     12,
+     27,
+     {
+      "de": "컵 사이에 → [컵 싸이에]: Nach ㅂ wird ㅅ gespannt (경음화). Im Audio hörst du ein langes, scharfes [ㅆ].",
+      "ko": "ㅂ 뒤 ㅅ → [ㅆ](경음화) → [컵 싸이에]. 음성에서 [ㅆ]이 길고 또렷해요."
+     }
+    ],
+    [
+     "강조",
+     12,
+     27,
+     {
+      "de": "Wo? ZWISCHEN dem Bleistift und der Tasse (사이에).",
+      "ko": "어디에? 연필과 컵 \"사이에\"."
+     }
+    ],
+    [
+     "억양",
+     12,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "발음 변화",
+     13,
+     30,
+     {
+      "de": "왼쪽에 → [왼쪼게]: ㄱ rutscht zu 에 (연음). 쪽 mit gespanntem ㅉ.",
+      "ko": "ㄱ이 넘어가요(연음) → [왼쪼게]. \"쪽\"은 된소리."
+     }
+    ],
+    [
+     "강조",
+     13,
+     30,
+     {
+      "de": "Wo? LINKS vom Schreibtisch (왼쪽에) – und was steht dort? Eine Tasche (가방).",
+      "ko": "어디에? 책상 \"왼쪽에\". 무엇이? \"가방\"."
+     }
+    ],
+    [
+     "억양",
+     13,
+     "@t",
+     {
+      "de": "Ende des Textes: Die Stimme fällt ↘.",
+      "ko": "글의 끝: 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "책상 위에 → 컴퓨터, → | 공책, → | 연필, → | 컵이 있습니다 ↘",
+      "ko": "책상 위에 → 컴퓨터, → | 공책, → | 연필, → | 컵이 있습니다 ↘"
+     },
+     {
+      "de": "Aufzählung: Bei jedem Komma geht die Stimme hoch, mit kurzer Pause. Erst am Satzende fällt sie.",
+      "ko": "나열: 쉼표마다 올리고 짧게 쉬어요. 문장 끝에서만 내려요."
+     }
+    ],
+    [
+     {
+      "de": "앞에 · 사이에 · 왼쪽에",
+      "ko": "앞에 · 사이에 · 왼쪽에"
+     },
+     {
+      "de": "Ortswörter stehen NACH dem Nomen: 컴퓨터 앞에 = vor dem Computer.",
+      "ko": "위치 말은 명사 뒤에: 컴퓨터 앞에."
+     }
+    ],
+    [
+     {
+      "de": "[커비] · [공책꽈] · [컵 싸이에]",
+      "ko": "[커비] · [공책꽈] · [컵 싸이에]"
+     },
+     {
+      "de": "Bindung und gespannte Laute.",
+      "ko": "연음과 경음화."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "N 위에 · 앞에 · 뒤에",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "auf · vor · hinter N",
+      "ko": "위치"
+     },
+     "note": {
+      "de": "Ortswort nach dem Nomen + 에: 책상 위에, 컴퓨터 앞에. 뒤에 = hinter, 아래에 / 밑에 = unter, 옆에 = neben (Lektion 2).",
+      "ko": "책상 위에, 컴퓨터 앞에, 뒤에, 아래에, 옆에."
+     },
+     "s": 4
+    },
+    {
+     "de": "N과/와 N 사이에",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "zwischen N und N",
+      "ko": "두 물건의 가운데"
+     },
+     "note": {
+      "de": "연필과 컵 사이에 = zwischen dem Bleistift und der Tasse.",
+      "ko": "연필과 컵 사이에."
+     },
+     "s": 12
+    },
+    {
+     "de": "왼쪽 · 오른쪽",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "links · rechts",
+      "ko": "방향"
+     },
+     "note": {
+      "de": "책상 왼쪽에 = links vom Schreibtisch. 오른쪽에 = rechts. 쪽 = Seite.",
+      "ko": "책상 왼쪽에, 오른쪽에."
+     },
+     "s": 13
+    },
+    {
+     "de": "N과/와",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "und (zwischen Nomen, eher geschrieben)",
+      "ko": "명사를 이어요"
+     },
+     "note": {
+      "de": "Nach Konsonant 과 (공책과 연필), nach Vokal 와 (의자와 책상). Gesprochen meist 하고 (Lektion 2).",
+      "ko": "받침 있으면 과, 없으면 와. 말할 때는 \"하고\"."
+     },
+     "s": 10
+    },
+    {
+     "de": "컴퓨터 · 공책 · 연필 · 컵 · 가방",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "Computer · Heft · Bleistift · Tasse · Tasche",
+      "ko": "책상 위의 물건"
+     },
+     "note": {
+      "de": "컵 kommt vom englischen „cup“.",
+      "ko": "컵 = cup."
+     },
+     "s": 8
+    }
+   ],
+   "checks": [
+    {
+     "de": "Aufzählung: Bei 컴퓨터, 공책, 연필 blieb die Stimme oben, mit kurzen Pausen.",
+     "ko": "나열할 때 쉼표마다 올리고 짧게 쉬었다."
+    },
+    {
+     "de": "컵이 klang wie [커비].",
+     "ko": "\"컵이\"를 [커비]로 읽었다."
+    },
+    {
+     "de": "앞에 [아페], 공책은 [공채근] und 왼쪽에 [왼쪼게] habe ich verbunden.",
+     "ko": "[아페], [공채근], [왼쪼게]를 이어 읽었다."
+    },
+    {
+     "de": "Ich kann sagen, wo die Dinge sind: 위에, 앞에, 사이에, 왼쪽에.",
+     "ko": "위에, 앞에, 사이에, 왼쪽에로 위치를 말할 수 있다."
+    }
+   ]
+  }
+ ],
+ "fullChecks": [
+  {
+   "de": "Alle -ㅂ니다/-습니다 mit [ㅁ니다].",
+   "ko": "모든 \"-ㅂ니다/-습니다\"를 [ㅁ니다]로 읽었다."
+  },
+  {
+   "de": "Kurze Pausen bei der Aufzählung und nach 공책은.",
+   "ko": "나열과 \"공책은\" 뒤에서 짧게 쉬었다."
+  },
+  {
+   "de": "[커비], [공책꽈] und [컵 싸이에] richtig.",
+   "ko": "[커비], [공책꽈], [컵 싸이에]를 정확히 읽었다."
+  },
+  {
+   "de": "Meine Aufnahme ist ungefähr so lang wie das Vorbild (etwa 22 Sekunden).",
+   "ko": "내 녹음 길이가 원어민과 비슷했다 (약 22초)."
+  }
+ ]
+}
