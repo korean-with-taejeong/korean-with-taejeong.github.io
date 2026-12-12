@@ -1,0 +1,600 @@
+{
+ "id": "11-where-game",
+ "kind": "game",
+ "num": {
+  "en": "Game",
+  "de": "Spiel",
+  "ko": "게임"
+ },
+ "title": {
+  "en": "Where is it?",
+  "de": "Wo ist es?",
+  "ko": "어디에 있어요?"
+ },
+ "level": "A1–A2",
+ "xl": "de",
+ "voice": "Danbi",
+ "model": "eleven_v4",
+ "focus": {
+  "de": "Ortswörter 위 · 아래/밑 · 앞 · 뒤 · 옆 · 안 · 사이 · 왼쪽 · 오른쪽 + Dinge",
+  "ko": "위치 말 + 사물 어휘"
+ },
+ "pos": [
+  {
+   "id": "up",
+   "ko": "위",
+   "r": "wi",
+   "de": "oben · auf · über",
+   "ko_e": "위에",
+   "pron": "",
+   "r_e": "wie"
+  },
+  {
+   "id": "down",
+   "ko": "아래",
+   "r": "arae",
+   "de": "unten · unter",
+   "ko_e": "아래에",
+   "pron": "",
+   "r_e": "araee"
+  },
+  {
+   "id": "under",
+   "ko": "밑",
+   "r": "mit",
+   "de": "unter · direkt darunter",
+   "ko_e": "밑에",
+   "pron": "[미테]",
+   "r_e": "mite"
+  },
+  {
+   "id": "front",
+   "ko": "앞",
+   "r": "ap",
+   "de": "vor · vorne",
+   "ko_e": "앞에",
+   "pron": "[아페]",
+   "r_e": "ape"
+  },
+  {
+   "id": "back",
+   "ko": "뒤",
+   "r": "dwi",
+   "de": "hinter · hinten",
+   "ko_e": "뒤에",
+   "pron": "",
+   "r_e": "dwie"
+  },
+  {
+   "id": "side",
+   "ko": "옆",
+   "r": "yeop",
+   "de": "neben",
+   "ko_e": "옆에",
+   "pron": "[여페]",
+   "r_e": "yeope"
+  },
+  {
+   "id": "in",
+   "ko": "안",
+   "r": "an",
+   "de": "in · drin · innen",
+   "ko_e": "안에",
+   "pron": "[아네]",
+   "r_e": "ane"
+  },
+  {
+   "id": "between",
+   "ko": "사이",
+   "r": "sai",
+   "de": "zwischen",
+   "ko_e": "사이에",
+   "pron": "",
+   "r_e": "saie"
+  },
+  {
+   "id": "left",
+   "ko": "왼쪽",
+   "r": "oenjjok",
+   "de": "links",
+   "ko_e": "왼쪽에",
+   "pron": "[왼쪼게]",
+   "r_e": "oenjjoge"
+  },
+  {
+   "id": "right",
+   "ko": "오른쪽",
+   "r": "oreunjjok",
+   "de": "rechts",
+   "ko_e": "오른쪽에",
+   "pron": "[오른쪼게]",
+   "r_e": "oreunjjoge"
+  }
+ ],
+ "objs": {
+  "book": {
+   "ko": "책",
+   "r": "chaek",
+   "rp": "chaegi",
+   "de": "das Buch",
+   "sub": "책이"
+  },
+  "cup": {
+   "ko": "컵",
+   "r": "keop",
+   "rp": "keobi",
+   "de": "die Tasse",
+   "sub": "컵이"
+  },
+  "ball": {
+   "ko": "공",
+   "r": "gong",
+   "rp": "gongi",
+   "de": "der Ball",
+   "sub": "공이"
+  },
+  "bag": {
+   "ko": "가방",
+   "r": "gabang",
+   "rp": "gabangi",
+   "de": "die Tasche",
+   "sub": "가방이"
+  },
+  "apple": {
+   "ko": "사과",
+   "r": "sagwa",
+   "rp": "sagwaga",
+   "de": "der Apfel",
+   "sub": "사과가"
+  },
+  "hat": {
+   "ko": "모자",
+   "r": "moja",
+   "rp": "mojaga",
+   "de": "die Mütze",
+   "sub": "모자가"
+  },
+  "cat": {
+   "ko": "고양이",
+   "r": "goyangi",
+   "rp": "goyangiga",
+   "de": "die Katze",
+   "sub": "고양이가"
+  },
+  "clock": {
+   "ko": "시계",
+   "r": "sigye",
+   "rp": "sigyega",
+   "de": "die Uhr",
+   "sub": "시계가"
+  },
+  "glasses": {
+   "ko": "안경",
+   "r": "angyeong",
+   "rp": "angyeongi",
+   "de": "die Brille",
+   "sub": "안경이"
+  },
+  "key": {
+   "ko": "열쇠",
+   "r": "yeolsoe",
+   "rp": "yeolsoega",
+   "de": "der Schlüssel",
+   "sub": "열쇠가"
+  },
+  "phone": {
+   "ko": "휴대폰",
+   "r": "hyudaepon",
+   "rp": "hyudaeponi",
+   "de": "das Handy",
+   "sub": "휴대폰이"
+  },
+  "umbrella": {
+   "ko": "우산",
+   "r": "usan",
+   "rp": "usani",
+   "de": "der Regenschirm",
+   "sub": "우산이"
+  }
+ },
+ "refs": {
+  "box": {
+   "ko": "상자",
+   "r": "sangja",
+   "de": "die Kiste"
+  },
+  "table": {
+   "ko": "책상",
+   "r": "chaeksang",
+   "de": "der Tisch"
+  },
+  "chair": {
+   "ko": "의자",
+   "r": "uija",
+   "de": "der Stuhl"
+  }
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "rel": "up",
+   "pos": "up",
+   "refs": [
+    "table"
+   ],
+   "obj": "book",
+   "side": null,
+   "ko": "책상 위에 책이 있어요.",
+   "r": "chaeksang wie chaegi isseoyo",
+   "obj_ko": "책이",
+   "ref_ko": "책상"
+  },
+  {
+   "id": "s02",
+   "rel": "up",
+   "pos": "up",
+   "refs": [
+    "chair"
+   ],
+   "obj": "cat",
+   "side": null,
+   "ko": "의자 위에 고양이가 있어요.",
+   "r": "uija wie goyangiga isseoyo",
+   "obj_ko": "고양이가",
+   "ref_ko": "의자"
+  },
+  {
+   "id": "s03",
+   "rel": "up",
+   "pos": "up",
+   "refs": [
+    "table"
+   ],
+   "obj": "apple",
+   "side": null,
+   "ko": "책상 위에 사과가 있어요.",
+   "r": "chaeksang wie sagwaga isseoyo",
+   "obj_ko": "사과가",
+   "ref_ko": "책상"
+  },
+  {
+   "id": "s04",
+   "rel": "down",
+   "pos": "down",
+   "refs": [
+    "table"
+   ],
+   "obj": "cat",
+   "side": null,
+   "ko": "책상 아래에 고양이가 있어요.",
+   "r": "chaeksang araee goyangiga isseoyo",
+   "obj_ko": "고양이가",
+   "ref_ko": "책상"
+  },
+  {
+   "id": "s05",
+   "rel": "down",
+   "pos": "down",
+   "refs": [
+    "chair"
+   ],
+   "obj": "ball",
+   "side": null,
+   "ko": "의자 아래에 공이 있어요.",
+   "r": "uija araee gongi isseoyo",
+   "obj_ko": "공이",
+   "ref_ko": "의자"
+  },
+  {
+   "id": "s06",
+   "rel": "down",
+   "pos": "under",
+   "refs": [
+    "table"
+   ],
+   "obj": "bag",
+   "side": null,
+   "ko": "책상 밑에 가방이 있어요.",
+   "r": "chaeksang mite gabangi isseoyo",
+   "obj_ko": "가방이",
+   "ref_ko": "책상"
+  },
+  {
+   "id": "s07",
+   "rel": "front",
+   "pos": "front",
+   "refs": [
+    "box"
+   ],
+   "obj": "cat",
+   "side": null,
+   "ko": "상자 앞에 고양이가 있어요.",
+   "r": "sangja ape goyangiga isseoyo",
+   "obj_ko": "고양이가",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s08",
+   "rel": "front",
+   "pos": "front",
+   "refs": [
+    "box"
+   ],
+   "obj": "ball",
+   "side": null,
+   "ko": "상자 앞에 공이 있어요.",
+   "r": "sangja ape gongi isseoyo",
+   "obj_ko": "공이",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s09",
+   "rel": "front",
+   "pos": "front",
+   "refs": [
+    "box"
+   ],
+   "obj": "hat",
+   "side": null,
+   "ko": "상자 앞에 모자가 있어요.",
+   "r": "sangja ape mojaga isseoyo",
+   "obj_ko": "모자가",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s10",
+   "rel": "back",
+   "pos": "back",
+   "refs": [
+    "box"
+   ],
+   "obj": "umbrella",
+   "side": null,
+   "ko": "상자 뒤에 우산이 있어요.",
+   "r": "sangja dwie usani isseoyo",
+   "obj_ko": "우산이",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s11",
+   "rel": "back",
+   "pos": "back",
+   "refs": [
+    "box"
+   ],
+   "obj": "bag",
+   "side": null,
+   "ko": "상자 뒤에 가방이 있어요.",
+   "r": "sangja dwie gabangi isseoyo",
+   "obj_ko": "가방이",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s12",
+   "rel": "back",
+   "pos": "back",
+   "refs": [
+    "box"
+   ],
+   "obj": "clock",
+   "side": null,
+   "ko": "상자 뒤에 시계가 있어요.",
+   "r": "sangja dwie sigyega isseoyo",
+   "obj_ko": "시계가",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s13",
+   "rel": "side",
+   "pos": "side",
+   "refs": [
+    "box"
+   ],
+   "obj": "ball",
+   "side": "R",
+   "ko": "상자 옆에 공이 있어요.",
+   "r": "sangja yeope gongi isseoyo",
+   "obj_ko": "공이",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s14",
+   "rel": "side",
+   "pos": "side",
+   "refs": [
+    "table"
+   ],
+   "obj": "cat",
+   "side": "L",
+   "ko": "책상 옆에 고양이가 있어요.",
+   "r": "chaeksang yeope goyangiga isseoyo",
+   "obj_ko": "고양이가",
+   "ref_ko": "책상"
+  },
+  {
+   "id": "s15",
+   "rel": "side",
+   "pos": "side",
+   "refs": [
+    "chair"
+   ],
+   "obj": "bag",
+   "side": "R",
+   "ko": "의자 옆에 가방이 있어요.",
+   "r": "uija yeope gabangi isseoyo",
+   "obj_ko": "가방이",
+   "ref_ko": "의자"
+  },
+  {
+   "id": "s16",
+   "rel": "in",
+   "pos": "in",
+   "refs": [
+    "box"
+   ],
+   "obj": "cat",
+   "side": null,
+   "ko": "상자 안에 고양이가 있어요.",
+   "r": "sangja ane goyangiga isseoyo",
+   "obj_ko": "고양이가",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s17",
+   "rel": "in",
+   "pos": "in",
+   "refs": [
+    "box"
+   ],
+   "obj": "ball",
+   "side": null,
+   "ko": "상자 안에 공이 있어요.",
+   "r": "sangja ane gongi isseoyo",
+   "obj_ko": "공이",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s18",
+   "rel": "in",
+   "pos": "in",
+   "refs": [
+    "box"
+   ],
+   "obj": "apple",
+   "side": null,
+   "ko": "상자 안에 사과가 있어요.",
+   "r": "sangja ane sagwaga isseoyo",
+   "obj_ko": "사과가",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s19",
+   "rel": "between",
+   "pos": "between",
+   "refs": [
+    "box",
+    "chair"
+   ],
+   "obj": "ball",
+   "side": null,
+   "ko": "상자와 의자 사이에 공이 있어요.",
+   "r": "sangjawa uija saie gongi isseoyo",
+   "obj_ko": "공이",
+   "ref_ko": "상자와 의자"
+  },
+  {
+   "id": "s20",
+   "rel": "between",
+   "pos": "between",
+   "refs": [
+    "chair",
+    "box"
+   ],
+   "obj": "cat",
+   "side": null,
+   "ko": "의자와 상자 사이에 고양이가 있어요.",
+   "r": "uijawa sangja saie goyangiga isseoyo",
+   "obj_ko": "고양이가",
+   "ref_ko": "의자와 상자"
+  },
+  {
+   "id": "s21",
+   "rel": "between",
+   "pos": "between",
+   "refs": [
+    "box",
+    "chair"
+   ],
+   "obj": "phone",
+   "side": null,
+   "ko": "상자와 의자 사이에 휴대폰이 있어요.",
+   "r": "sangjawa uija saie hyudaeponi isseoyo",
+   "obj_ko": "휴대폰이",
+   "ref_ko": "상자와 의자"
+  },
+  {
+   "id": "s22",
+   "rel": "left",
+   "pos": "left",
+   "refs": [
+    "box"
+   ],
+   "obj": "cat",
+   "side": "L",
+   "ko": "상자 왼쪽에 고양이가 있어요.",
+   "r": "sangja oenjjoge goyangiga isseoyo",
+   "obj_ko": "고양이가",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s23",
+   "rel": "left",
+   "pos": "left",
+   "refs": [
+    "table"
+   ],
+   "obj": "ball",
+   "side": "L",
+   "ko": "책상 왼쪽에 공이 있어요.",
+   "r": "chaeksang oenjjoge gongi isseoyo",
+   "obj_ko": "공이",
+   "ref_ko": "책상"
+  },
+  {
+   "id": "s24",
+   "rel": "left",
+   "pos": "left",
+   "refs": [
+    "chair"
+   ],
+   "obj": "hat",
+   "side": "L",
+   "ko": "의자 왼쪽에 모자가 있어요.",
+   "r": "uija oenjjoge mojaga isseoyo",
+   "obj_ko": "모자가",
+   "ref_ko": "의자"
+  },
+  {
+   "id": "s25",
+   "rel": "right",
+   "pos": "right",
+   "refs": [
+    "box"
+   ],
+   "obj": "bag",
+   "side": "R",
+   "ko": "상자 오른쪽에 가방이 있어요.",
+   "r": "sangja oreunjjoge gabangi isseoyo",
+   "obj_ko": "가방이",
+   "ref_ko": "상자"
+  },
+  {
+   "id": "s26",
+   "rel": "right",
+   "pos": "right",
+   "refs": [
+    "table"
+   ],
+   "obj": "umbrella",
+   "side": "R",
+   "ko": "책상 오른쪽에 우산이 있어요.",
+   "r": "chaeksang oreunjjoge usani isseoyo",
+   "obj_ko": "우산이",
+   "ref_ko": "책상"
+  },
+  {
+   "id": "s27",
+   "rel": "right",
+   "pos": "right",
+   "refs": [
+    "chair"
+   ],
+   "obj": "clock",
+   "side": "R",
+   "ko": "의자 오른쪽에 시계가 있어요.",
+   "r": "uija oreunjjoge sigyega isseoyo",
+   "obj_ko": "시계가",
+   "ref_ko": "의자"
+  }
+ ]
+}
