@@ -1,0 +1,799 @@
+{
+ "id": "13-picnic",
+ "num": {
+  "en": "Lesson 13",
+  "de": "Lektion 13",
+  "ko": "13과"
+ },
+ "title": {
+  "en": "Picnic",
+  "de": "Ausflug",
+  "ko": "소풍"
+ },
+ "level": "A2",
+ "xl": "de",
+ "voice": "Danbi",
+ "model": "eleven_v4",
+ "focus": {
+  "de": "N 밑에 [미테] ↔ 같이 [가치] · 이야기를 하다 · 놀다 · -아서 · -고",
+  "ko": "밑에 [미테] ↔ 같이 [가치] · 이야기를 하다 · 놀다 · -아서 · -고"
+ },
+ "audio": "audio/13-picnic.mp3",
+ "text": "나는 반 친구들하고 같이 공원에 소풍을 갔습니다. 우리는 큰 나무 밑에 앉아서 이야기를 하고 놀았습니다.",
+ "words": [
+  {
+   "t": "나는",
+   "s": 0.0,
+   "e": 0.48,
+   "r": "naneun"
+  },
+  {
+   "t": "반",
+   "s": 0.72,
+   "e": 0.88,
+   "r": "ban"
+  },
+  {
+   "t": "친구들하고",
+   "s": 0.96,
+   "e": 1.64,
+   "r": "chingudeulhago"
+  },
+  {
+   "t": "같이",
+   "s": 1.66,
+   "e": 2.24,
+   "p": "가치",
+   "tags": [
+    "구개음화"
+   ],
+   "r": "gachi"
+  },
+  {
+   "t": "공원에",
+   "s": 2.4,
+   "e": 2.72,
+   "p": "공워네",
+   "tags": [
+    "연음"
+   ],
+   "r": "gongwone"
+  },
+  {
+   "t": "소풍을",
+   "s": 2.8,
+   "e": 3.12,
+   "r": "sopungeul",
+   "f": 1
+  },
+  {
+   "t": "갔습니다.",
+   "s": 3.2,
+   "e": 3.76,
+   "p": "갇씀니다",
+   "tags": [
+    "받침 대표음",
+    "경음화",
+    "비음화"
+   ],
+   "r": "gatsseumnida"
+  },
+  {
+   "t": "우리는",
+   "s": 4.4,
+   "e": 4.96,
+   "r": "urineun"
+  },
+  {
+   "t": "큰",
+   "s": 5.04,
+   "e": 5.28,
+   "r": "keun"
+  },
+  {
+   "t": "나무",
+   "s": 5.36,
+   "e": 5.52,
+   "r": "namu"
+  },
+  {
+   "t": "밑에",
+   "s": 5.68,
+   "e": 5.84,
+   "p": "미테",
+   "tags": [
+    "연음"
+   ],
+   "r": "mite",
+   "f": 1
+  },
+  {
+   "t": "앉아서",
+   "s": 5.96,
+   "e": 6.42,
+   "p": "안자서",
+   "tags": [
+    "연음"
+   ],
+   "r": "anjaseo"
+  },
+  {
+   "t": "이야기를",
+   "s": 6.56,
+   "e": 7.04,
+   "r": "iyagireul",
+   "f": 1
+  },
+  {
+   "t": "하고",
+   "s": 7.12,
+   "e": 7.44,
+   "r": "hago"
+  },
+  {
+   "t": "놀았습니다.",
+   "s": 7.52,
+   "e": 8.16,
+   "p": "노랃씀니다",
+   "tags": [
+    "연음",
+    "받침 대표음",
+    "경음화",
+    "비음화"
+   ],
+   "r": "noratsseumnida"
+  }
+ ],
+ "segs": [
+  {
+   "w": [
+    0,
+    0
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    0.0,
+    0.6
+   ]
+  },
+  {
+   "w": [
+    1,
+    3
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    0.6,
+    2.22
+   ]
+  },
+  {
+   "w": [
+    4,
+    6
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    2.22,
+    3.86
+   ]
+  },
+  {
+   "w": [
+    7,
+    7
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    4.36,
+    4.93
+   ]
+  },
+  {
+   "w": [
+    8,
+    11
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    4.93,
+    6.47
+   ]
+  },
+  {
+   "w": [
+    12,
+    13
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    6.47,
+    7.47
+   ]
+  },
+  {
+   "w": [
+    14,
+    14
+   ],
+   "tone": "↘",
+   "pause": "",
+   "t": [
+    7.47,
+    8.32
+   ]
+  }
+ ],
+ "paras": [
+  {
+   "id": "a",
+   "key": "A",
+   "title": {
+    "de": "Ausflug mit der Klasse",
+    "ko": "반 친구들하고 소풍"
+   },
+   "segs": [
+    0,
+    2
+   ],
+   "chunks": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "tr": {
+    "de": "Ich habe mit meinen Klassenkameraden zusammen einen Ausflug in den Park gemacht.",
+    "ko": "Ich habe mit meinen Klassenkameraden zusammen einen Ausflug in den Park gemacht."
+   },
+   "items": [
+    [
+     "억양",
+     0,
+     "@t",
+     {
+      "de": "나는 – das Thema („ich“). Die Stimme geht hoch und kommt am Ende etwas herunter; dann geht es weiter →. Vor 반 ist es ganz kurz still – das sind die geschlossenen Lippen für ㅂ, keine richtige Pause.",
+      "ko": "주제 \"나는\". 올렸다가 조금 내리고 이어요 →. \"반\" 앞의 짧은 조용함은 ㅂ을 위해 입술을 닫은 것이라 쉼이 아니에요."
+     }
+    ],
+    [
+     "소리",
+     1,
+     2,
+     {
+      "de": "친구들하고: Danbi spricht das ㅎ hier fast nicht – es klingt beinahe wie „친구드라고“. Das ist beim schnellen Sprechen normal. Ein deutliches 하고 ist auch richtig (Standard).",
+      "ko": "여기서는 ㅎ이 거의 안 들려 \"친구드라고\"처럼 들려요. 빨리 말할 때 자연스러워요. 또렷한 \"하고\"도 맞아요(표준 발음)."
+     }
+    ],
+    [
+     "발음 변화",
+     1,
+     3,
+     {
+      "de": "같이 → [가치]: ㅌ vor 이 wird zu [ㅊ] (구개음화). Im Audio: kurzer Verschluss, dann ein deutliches „tsch“. Vergleiche Teil B: 밑에 [미테] – dort bleibt ㅌ, weil 에 folgt.",
+      "ko": "ㅌ + 이 → [치](구개음화) → [가치]. B의 \"밑에\" [미테]와 비교: \"에\" 앞에서는 ㅌ 그대로."
+     }
+    ],
+    [
+     "억양",
+     1,
+     "@t",
+     {
+      "de": "같이 – am Ende geht die Stimme hoch, ohne Pause weiter →.",
+      "ko": "\"같이\" 끝을 올리고 쉬지 않고 이어요 →."
+     }
+    ],
+    [
+     "발음 변화",
+     2,
+     4,
+     {
+      "de": "공원에 → [공워네]: ㄴ rutscht zu 에 (연음).",
+      "ko": "ㄴ이 넘어가요(연음) → [공워네]."
+     }
+    ],
+    [
+     "강조",
+     2,
+     5,
+     {
+      "de": "Neue Information: ein Ausflug (소풍). Koreanisch hat keine Wortbetonung – fett markiert ist nur die neue Information. Danbis Stimme ist hier am höchsten.",
+      "ko": "새 정보: \"소풍\". 한국어에는 단어 강세가 없어서, 굵은 글씨는 새 정보만 표시해요. 여기서 음이 가장 높아요."
+     }
+    ],
+    [
+     "소리",
+     2,
+     5,
+     {
+      "de": "소풍: 소 mit ㅗ – Lippen rund (nicht ㅓ). 풍 mit ㅍ – mit Luftstoß. ㅇ am Ende = „ng“, nicht „n“.",
+      "ko": "\"소\"는 ㅗ(ㅓ 아님), \"풍\"은 거센소리 ㅍ, 받침 ㅇ."
+     }
+    ],
+    [
+     "발음 변화",
+     2,
+     6,
+     {
+      "de": "갔습니다 → [갇씀니다]: ㅆ vor ㅅ klingt wie [ㄷ] (받침 대표음), ㅅ wird gespannt [ㅆ] (경음화) – im Audio ein langes, scharfes [ss] –, und ㅂ vor ㄴ wird [ㅁ] (비음화).",
+      "ko": "받침 ㅆ → [ㄷ], ㅅ → [ㅆ], ㅂ+ㄴ → [ㅁ] → [갇씀니다]."
+     }
+    ],
+    [
+     "억양",
+     2,
+     "@t",
+     {
+      "de": "Satzende in der 합니다-Form: Die Stimme fällt ↘.",
+      "ko": "합니다체 평서문: 끝을 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     2,
+     "@p",
+     {
+      "de": "Lange Pause (||) zwischen den Sätzen – etwa 0,6 Sekunden.",
+      "ko": "문장 사이에서 길게 쉬어요 (||). 약 0.6초."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "나는 → 반 친구들하고 같이 → 공원에 소풍을 갔습니다 ↘ ||",
+      "ko": "나는 → 반 친구들하고 같이 → 공원에 소풍을 갔습니다 ↘ ||"
+     },
+     {
+      "de": "Ein langer Satz ohne Pause: wer → mit wem → wohin → was. Erst am Ende fällt die Stimme.",
+      "ko": "쉬지 않고 한 번에: 누가 → 누구하고 → 어디에 → 무엇을. 끝에서만 내려요."
+     }
+    ],
+    [
+     {
+      "de": "같이 [가치]",
+      "ko": "같이 [가치]"
+     },
+     {
+      "de": "Geschrieben ㅌ, gesprochen ㅊ: ㅌ + 이 → [치] (구개음화).",
+      "ko": "쓰기는 ㅌ, 말하기는 ㅊ: ㅌ + 이 → [치]."
+     }
+    ],
+    [
+     {
+      "de": "[공워네] · [갇씀니다]",
+      "ko": "[공워네] · [갇씀니다]"
+     },
+     {
+      "de": "Bindung und die 습니다-Form mit [ㅁ니다] – wie in Lektion 9 und 10.",
+      "ko": "연음, 그리고 9·10과처럼 [ㅁ니다]."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "N하고 같이",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "zusammen mit N",
+      "ko": "누구와 함께"
+     },
+     "note": {
+      "de": "하고 = mit (gesprochen), 같이 = zusammen. 반 친구들하고 같이 = zusammen mit meinen Klassenkameraden. Genauso: N과/와 같이 (geschrieben), N이랑 같이 (unter Freunden). Aussprache: 같이 [가치].",
+      "ko": "같은 뜻: N과/와 같이, N(이)랑 같이. [가치]."
+     },
+     "s": 1
+    },
+    {
+     "de": "반 친구",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "Klassenkamerad(in)",
+      "ko": "같은 반 친구"
+     },
+     "note": {
+      "de": "반 = Klasse (eine Gruppe von Schülern). 반 친구들 = Klassenkameraden (들 = Plural). 우리 반 = unsere Klasse.",
+      "ko": "반 친구들, 우리 반."
+     },
+     "s": 1
+    },
+    {
+     "de": "N에 소풍을 가다",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "einen Ausflug nach/in N machen",
+      "ko": "소풍을 가다"
+     },
+     "note": {
+      "de": "소풍 = Ausflug mit Essen im Freien, typisch für Schulklassen in Korea. 공원에 소풍을 갔습니다 = Wir haben einen Ausflug in den Park gemacht. 해요-Form: 소풍을 갔어요.",
+      "ko": "공원에 소풍을 갔습니다 = 소풍을 갔어요."
+     },
+     "s": 2
+    },
+    {
+     "de": "-았/었습니다",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "Vergangenheit in der 합니다-Form",
+      "ko": "합니다체 과거"
+     },
+     "note": {
+      "de": "가다 → 갔습니다, 놀다 → 놀았습니다. Im Gespräch (해요-Form): 갔어요, 놀았어요 (Lektion 3). Aussprache: [갇씀니다], [노랃씀니다].",
+      "ko": "갔습니다 = 갔어요, 놀았습니다 = 놀았어요."
+     },
+     "s": 2
+    },
+    {
+     "de": "나는 · 우리는",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "ich · wir",
+      "ko": "나 · 우리"
+     },
+     "note": {
+      "de": "나 = ich – in einem Aufsatz oder Tagebuch und unter Freunden. Höflich zu anderen: 저 (저는 소풍을 갔어요). 우리 = wir.",
+      "ko": "글·친구 사이: 나. 높일 때: 저. 우리."
+     },
+     "s": 0
+    }
+   ],
+   "checks": [
+    {
+     "de": "같이 klang wie [가치] – mit „tsch“.",
+     "ko": "\"같이\"를 [가치]로 읽었다."
+    },
+    {
+     "de": "공원에 [공워네] und 갔습니다 [갇씀니다] richtig.",
+     "ko": "[공워네], [갇씀니다]를 정확히 읽었다."
+    },
+    {
+     "de": "소풍: ㅗ mit runden Lippen, ㅍ mit Luftstoß, ㅇ = „ng“.",
+     "ko": "\"소풍\"을 ㅗ, 거센소리 ㅍ, 받침 ㅇ으로 읽었다."
+    },
+    {
+     "de": "Den ganzen Satz ohne Pause gesprochen, am Ende ↘.",
+     "ko": "쉬지 않고 한 번에 읽고 끝을 내렸다 ↘."
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "key": "B",
+   "title": {
+    "de": "Unter dem Baum",
+    "ko": "나무 밑에서"
+   },
+   "segs": [
+    3,
+    6
+   ],
+   "chunks": [
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "tr": {
+    "de": "Wir haben uns unter einen großen Baum gesetzt, uns unterhalten und eine schöne Zeit gehabt.",
+    "ko": "Wir haben uns unter einen großen Baum gesetzt, uns unterhalten und eine schöne Zeit gehabt."
+   },
+   "items": [
+    [
+     "억양",
+     3,
+     "@t",
+     {
+      "de": "우리는 – neues Thema „wir“. Die Stimme steigt bis zum Ende und geht ohne Pause weiter →.",
+      "ko": "새 주제 \"우리는\". 끝까지 올리고 쉬지 않고 이어요 →."
+     }
+    ],
+    [
+     "소리",
+     4,
+     8,
+     {
+      "de": "큰: ㅋ mit Luftstoß, ㅡ mit breiten Lippen (nicht ㅜ).",
+      "ko": "\"큰\"은 거센소리 ㅋ, ㅡ(ㅜ 아님)."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     10,
+     {
+      "de": "밑에 → [미테]: ㅌ rutscht zu 에 (연음) und bleibt ㅌ. Nur vor 이 wird ㅌ zu ㅊ: 밑이 [미치], 같이 [가치] (구개음화). Im Audio nach dem Verschluss nur ein kurzer Hauch – kein „tsch“.",
+      "ko": "ㅌ이 넘어가요(연음) → [미테]. \"이\" 앞에서만 [ㅊ]: 밑이 [미치], 같이 [가치]."
+     }
+    ],
+    [
+     "강조",
+     4,
+     10,
+     {
+      "de": "Neue Information: Wo? UNTER dem Baum (밑에).",
+      "ko": "새 정보: 어디에? 나무 \"밑에\"."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     11,
+     {
+      "de": "앉아서 → [안자서]: Von ㄵ rutscht ㅈ zum Vokal (연음), ㄴ bleibt.",
+      "ko": "ㄵ의 ㅈ이 넘어가요(연음) → [안자서]."
+     }
+    ],
+    [
+     "억양",
+     4,
+     "@t",
+     {
+      "de": "-아서 verbindet: erst hinsetzen, dann dort reden. Der Satz geht weiter →.",
+      "ko": "\"-아서\"로 이어요: 앉아서 → 이야기를 하고. 계속 →."
+     }
+    ],
+    [
+     "쉼",
+     4,
+     "@p",
+     {
+      "de": "Kurze Pause (|) nach 앉아서 – etwa 0,1 Sekunden.",
+      "ko": "\"앉아서\" 뒤에서 짧게 쉬어요 (|). 약 0.1초."
+     }
+    ],
+    [
+     "강조",
+     5,
+     12,
+     {
+      "de": "Neue Information: Was haben sie gemacht? Sie haben sich unterhalten (이야기를).",
+      "ko": "새 정보: 무엇을 했어요? \"이야기를\" 했어요."
+     }
+    ],
+    [
+     "소리",
+     5,
+     13,
+     {
+      "de": "하고: Hier hörst du das ㅎ – ein leichter Hauch (anders als in 친구들하고 in Teil A).",
+      "ko": "여기서는 ㅎ이 살짝 들려요 (A의 \"친구들하고\"와 달라요)."
+     }
+    ],
+    [
+     "억양",
+     5,
+     "@t",
+     {
+      "de": "-고 verbindet zwei Dinge (reden und Spaß haben): ohne Pause weiter →.",
+      "ko": "\"-고\"로 이어요. 쉬지 않고 →."
+     }
+    ],
+    [
+     "발음 변화",
+     6,
+     14,
+     {
+      "de": "놀았습니다 → [노랃씀니다]: ㄹ rutscht zu 아 (연음), ㅆ vor ㅅ klingt [ㄷ] (받침 대표음), ㅅ wird gespannt [ㅆ] (경음화), ㅂ vor ㄴ wird [ㅁ] (비음화).",
+      "ko": "ㄹ이 넘어가고(연음), 받침 ㅆ → [ㄷ], ㅅ → [ㅆ], ㅂ+ㄴ → [ㅁ] → [노랃씀니다]."
+     }
+    ],
+    [
+     "억양",
+     6,
+     "@t",
+     {
+      "de": "Ende des Textes: Die Stimme fällt ↘.",
+      "ko": "글의 끝: 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "우리는 → 큰 나무 밑에 앉아서 → | 이야기를 하고 → 놀았습니다 ↘",
+      "ko": "우리는 → 큰 나무 밑에 앉아서 → | 이야기를 하고 → 놀았습니다 ↘"
+     },
+     {
+      "de": "-아서 = erst …, dann (dort) …; -고 = und. Nur nach 앉아서 eine kurze Pause, erst am Ende fällt die Stimme.",
+      "ko": "\"-아서\" = 앉은 다음 거기에서, \"-고\" = 그리고. \"앉아서\" 뒤에서만 짧게 쉬고, 끝에서 내려요."
+     }
+    ],
+    [
+     {
+      "de": "밑에 [미테] ↔ 같이 [가치]",
+      "ko": "밑에 [미테] ↔ 같이 [가치]"
+     },
+     {
+      "de": "ㅌ wird nur vor 이 zu ㅊ. Vor 에 bleibt ㅌ.",
+      "ko": "ㅌ은 \"이\" 앞에서만 [ㅊ]. \"에\" 앞에서는 그대로."
+     }
+    ],
+    [
+     {
+      "de": "[안자서] · [노랃씀니다]",
+      "ko": "[안자서] · [노랃씀니다]"
+     },
+     {
+      "de": "Bindung: Der Endkonsonant rutscht zum nächsten Vokal.",
+      "ko": "연음: 받침이 다음 모음으로 넘어가요."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "★ N 밑에",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "unter N",
+      "ko": "어떤 것의 아래쪽"
+     },
+     "note": {
+      "de": "밑 = die Unterseite, direkt darunter. 나무 밑에 = unter dem Baum, 책상 밑에 = unter dem Tisch. Ähnlich: 아래에 (unterhalb, weiter unten) – oft geht beides. Aussprache: [미테] – ㅌ bleibt vor 에; nur 밑이 wird [미치].",
+      "ko": "나무 밑에, 책상 밑에. 비슷한 말: 아래에. [미테], 밑이 [미치]."
+     },
+     "s": 4
+    },
+    {
+     "de": "★ 이야기(를) 하다",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "sich unterhalten, reden, erzählen",
+      "ko": "말을 주고받다"
+     },
+     "note": {
+      "de": "이야기 = Gespräch, Geschichte. 이야기를 하다 = 이야기하다. Im Gespräch oft kurz: 얘기하다. 친구하고 이야기를 했어요 = Ich habe mit einem Freund geredet.",
+      "ko": "이야기를 하다 = 이야기하다 = 얘기하다."
+     },
+     "s": 5
+    },
+    {
+     "de": "★ 놀다",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "spielen, Spaß haben, Zeit miteinander verbringen",
+      "ko": "재미있게 시간을 보내다"
+     },
+     "note": {
+      "de": "Nicht nur Kinder „spielen“: Auch Erwachsene sagen 놀다 für Freizeit mit anderen – 친구들하고 놀았어요 = Ich habe Zeit mit Freunden verbracht. Achtung: Sport und Instrumente „spielt“ man mit anderen Verben: 축구를 해요, 피아노를 쳐요. Vergangenheit: 놀았습니다 [노랃씀니다] / 놀았어요.",
+      "ko": "어른도 써요: 친구들하고 놀았어요. 운동·악기는 \"놀다\"가 아니라 축구를 해요, 피아노를 쳐요."
+     },
+     "s": 6
+    },
+    {
+     "de": "-아서/어서",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "und dann (erst A, dann B – B baut auf A auf)",
+      "ko": "앞의 일 다음에 이어서"
+     },
+     "note": {
+      "de": "앉아서 이야기를 했습니다 = Wir setzten uns und redeten (dort, im Sitzen). Genauso: 가서 (hingehen und dort …), 만나서 (sich treffen und …). Die Vergangenheit steht nur am Satzende: 앉아서 …했습니다 (nicht 앉았어서).",
+      "ko": "앉아서 이야기를 했습니다. 과거는 문장 끝에만."
+     },
+     "s": 4
+    },
+    {
+     "de": "-고",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "und (zwei Dinge nebeneinander)",
+      "ko": "그리고"
+     },
+     "note": {
+      "de": "이야기를 하고 놀았습니다 = Wir haben geredet und Spaß gehabt. Unterschied: -아서 = das Zweite baut auf dem Ersten auf (hinsetzen → dort reden); -고 = einfach „und“.",
+      "ko": "\"-아서\"는 앞의 일에 이어서, \"-고\"는 그냥 \"그리고\"."
+     },
+     "s": 5
+    }
+   ],
+   "checks": [
+    {
+     "de": "밑에 klang wie [미테] – nicht [미체] oder [미치].",
+     "ko": "\"밑에\"를 [미테]로 읽었다."
+    },
+    {
+     "de": "앉아서 [안자서] verbunden, danach eine kurze Pause.",
+     "ko": "[안자서]로 읽고 짧게 쉬었다."
+    },
+    {
+     "de": "놀았습니다 [노랃씀니다], am Ende ↘.",
+     "ko": "[노랃씀니다]로 읽고 끝을 내렸다 ↘."
+    },
+    {
+     "de": "Ich kann 밑에, 이야기를 하다 und 놀다 in eigenen Sätzen benutzen.",
+     "ko": "\"밑에\", \"이야기를 하다\", \"놀다\"로 문장을 만들 수 있다."
+    }
+   ]
+  }
+ ],
+ "fullChecks": [
+  {
+   "de": "Ich habe beide Sätze gelesen, mit einer langen Pause dazwischen.",
+   "ko": "두 문장을 읽고 사이에서 길게 쉬었다."
+  },
+  {
+   "de": "같이 [가치] und 밑에 [미테] klar unterschieden.",
+   "ko": "[가치]와 [미테]를 구별해서 읽었다."
+  },
+  {
+   "de": "Beide -습니다 mit [ㅁ니다]: [갇씀니다], [노랃씀니다].",
+   "ko": "[갇씀니다], [노랃씀니다]를 정확히 읽었다."
+  },
+  {
+   "de": "Meine Aufnahme ist ungefähr so lang wie das Vorbild (etwa 8 Sekunden).",
+   "ko": "내 녹음 길이가 원어민과 비슷했다 (약 8초)."
+  }
+ ]
+}
