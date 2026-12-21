@@ -1,0 +1,1657 @@
+{
+ "id": "15-cows-and-tigers",
+ "num": {
+  "en": "Lesson 15",
+  "ko": "15과"
+ },
+ "title": {
+  "en": "Cows and tigers",
+  "ko": "소와 호랑이"
+ },
+ "level": "B1",
+ "voice": "Danbi",
+ "model": "eleven_v4",
+ "focus": {
+  "en": "농사를 짓다 · 귀하게 여기다 · 관련된 · -(으)면서도 · N을 N으로 여기다 · [옌날리야기] · [일코] · [외양깐]",
+  "ko": "농사를 짓다 · 귀하게 여기다 · 관련된 · -(으)면서도 · N을 N으로 여기다 · [옌날리야기] · [일코] · [외양깐]"
+ },
+ "audio": "audio/15-cows-and-tigers.mp3",
+ "text": "한국은 이전에는 농사를 주로 지었어요. 그래서 농사에 큰 도움을 주는 소를 귀하게 여겼어요. 속담이나 옛날이야기에 소와 관련된 것이 많아요. ‘소 잃고 외양간 고친다’, ‘소처럼 일한다’가 소와 관련된 속담이에요. 한국 사람들은 호랑이를 무서워하면서도 신성한 존재로 여겼어요. 그래서 호랑이를 ‘산신’이라고 하여 수호신처럼 생각했어요.",
+ "words": [
+  {
+   "t": "한국은",
+   "s": 0.02,
+   "e": 0.74,
+   "p": "한구근",
+   "tags": [
+    "연음"
+   ],
+   "r": "hangugeun"
+  },
+  {
+   "t": "이전에는",
+   "s": 0.78,
+   "e": 1.46,
+   "p": "이저네는",
+   "tags": [
+    "연음"
+   ],
+   "r": "ijeoneneun"
+  },
+  {
+   "t": "농사를",
+   "s": 1.47,
+   "e": 2.02,
+   "r": "nongsareul",
+   "f": 1
+  },
+  {
+   "t": "주로",
+   "s": 2.06,
+   "e": 2.3,
+   "r": "juro"
+  },
+  {
+   "t": "지었어요.",
+   "s": 2.34,
+   "e": 2.92,
+   "p": "지어써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "jieosseoyo"
+  },
+  {
+   "t": "그래서",
+   "s": 3.44,
+   "e": 4.0,
+   "r": "geuraeseo"
+  },
+  {
+   "t": "농사에",
+   "s": 4.08,
+   "e": 4.52,
+   "r": "nongsae"
+  },
+  {
+   "t": "큰",
+   "s": 4.54,
+   "e": 4.88,
+   "r": "keun"
+  },
+  {
+   "t": "도움을",
+   "s": 4.96,
+   "e": 5.28,
+   "p": "도우믈",
+   "tags": [
+    "연음"
+   ],
+   "r": "doumeul"
+  },
+  {
+   "t": "주는",
+   "s": 5.36,
+   "e": 5.6,
+   "r": "juneun"
+  },
+  {
+   "t": "소를",
+   "s": 5.68,
+   "e": 5.95,
+   "r": "soreul",
+   "f": 1
+  },
+  {
+   "t": "귀하게",
+   "s": 6.03,
+   "e": 6.56,
+   "r": "gwihage",
+   "f": 1
+  },
+  {
+   "t": "여겼어요.",
+   "s": 6.64,
+   "e": 7.12,
+   "p": "여겨써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "yeogyeosseoyo"
+  },
+  {
+   "t": "속담이나",
+   "s": 7.82,
+   "e": 8.67,
+   "p": "속따미나",
+   "tags": [
+    "경음화",
+    "연음"
+   ],
+   "r": "sokttamina",
+   "f": 1
+  },
+  {
+   "t": "옛날이야기에",
+   "s": 8.83,
+   "e": 9.72,
+   "p": "옌날리야기에",
+   "tags": [
+    "비음화",
+    "ㄴ 첨가",
+    "유음화"
+   ],
+   "r": "yennalliyagie",
+   "f": 1
+  },
+  {
+   "t": "소와",
+   "s": 9.88,
+   "e": 10.27,
+   "r": "sowa"
+  },
+  {
+   "t": "관련된",
+   "s": 10.43,
+   "e": 10.75,
+   "p": "괄련된",
+   "tags": [
+    "유음화"
+   ],
+   "r": "gwallyeondoen"
+  },
+  {
+   "t": "것이",
+   "s": 10.83,
+   "e": 11.07,
+   "p": "거시",
+   "tags": [
+    "연음"
+   ],
+   "r": "geosi"
+  },
+  {
+   "t": "많아요.",
+   "s": 11.15,
+   "e": 11.63,
+   "p": "마나요",
+   "tags": [
+    "ㅎ 탈락"
+   ],
+   "r": "manayo"
+  },
+  {
+   "t": "‘소",
+   "s": 12.36,
+   "e": 12.58,
+   "r": "so"
+  },
+  {
+   "t": "잃고",
+   "s": 12.59,
+   "e": 13.06,
+   "p": "일코",
+   "tags": [
+    "격음화"
+   ],
+   "r": "ilko"
+  },
+  {
+   "t": "외양간",
+   "s": 13.15,
+   "e": 13.62,
+   "p": "외양깐",
+   "tags": [
+    "경음화"
+   ],
+   "r": "oeyangkkan"
+  },
+  {
+   "t": "고친다’,",
+   "s": 13.71,
+   "e": 14.18,
+   "r": "gochinda"
+  },
+  {
+   "t": "‘소처럼",
+   "s": 14.7,
+   "e": 15.22,
+   "r": "socheoreom"
+  },
+  {
+   "t": "일한다’가",
+   "s": 15.31,
+   "e": 16.06,
+   "r": "ilhandaga"
+  },
+  {
+   "t": "소와",
+   "s": 16.22,
+   "e": 16.58,
+   "r": "sowa"
+  },
+  {
+   "t": "관련된",
+   "s": 16.67,
+   "e": 16.98,
+   "p": "괄련된",
+   "tags": [
+    "유음화"
+   ],
+   "r": "gwallyeondoen"
+  },
+  {
+   "t": "속담이에요.",
+   "s": 17.1,
+   "e": 17.72,
+   "p": "속따미에요",
+   "tags": [
+    "경음화",
+    "연음"
+   ],
+   "r": "sokttamieyo"
+  },
+  {
+   "t": "한국",
+   "s": 18.55,
+   "e": 18.82,
+   "r": "hanguk"
+  },
+  {
+   "t": "사람들은",
+   "s": 18.9,
+   "e": 19.59,
+   "p": "사람드른",
+   "tags": [
+    "연음"
+   ],
+   "r": "saramdeureun"
+  },
+  {
+   "t": "호랑이를",
+   "s": 19.59,
+   "e": 20.1,
+   "r": "horangireul"
+  },
+  {
+   "t": "무서워하면서도",
+   "s": 20.18,
+   "e": 21.22,
+   "r": "museowohamyeonseodo",
+   "f": 1
+  },
+  {
+   "t": "신성한",
+   "s": 21.3,
+   "e": 21.86,
+   "r": "sinseonghan",
+   "f": 1
+  },
+  {
+   "t": "존재로",
+   "s": 21.95,
+   "e": 22.3,
+   "r": "jonjaero"
+  },
+  {
+   "t": "여겼어요.",
+   "s": 22.4,
+   "e": 22.9,
+   "p": "여겨써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "yeogyeosseoyo"
+  },
+  {
+   "t": "그래서",
+   "s": 23.45,
+   "e": 23.94,
+   "r": "geuraeseo"
+  },
+  {
+   "t": "호랑이를",
+   "s": 23.98,
+   "e": 24.54,
+   "r": "horangireul"
+  },
+  {
+   "t": "‘산신’이라고",
+   "s": 24.82,
+   "e": 25.77,
+   "p": "산시니라고",
+   "tags": [
+    "연음"
+   ],
+   "r": "sansinirago",
+   "f": 1
+  },
+  {
+   "t": "하여",
+   "s": 25.78,
+   "e": 26.12,
+   "r": "hayeo"
+  },
+  {
+   "t": "수호신처럼",
+   "s": 26.27,
+   "e": 27.06,
+   "r": "suhosincheoreom",
+   "f": 1
+  },
+  {
+   "t": "생각했어요.",
+   "s": 27.14,
+   "e": 27.76,
+   "p": "생가캐써요",
+   "tags": [
+    "격음화",
+    "연음"
+   ],
+   "r": "saenggakaesseoyo"
+  }
+ ],
+ "segs": [
+  {
+   "w": [
+    0,
+    1
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    0.0,
+    1.47
+   ]
+  },
+  {
+   "w": [
+    2,
+    4
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    1.47,
+    3.04
+   ]
+  },
+  {
+   "w": [
+    5,
+    5
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    3.36,
+    3.99
+   ]
+  },
+  {
+   "w": [
+    6,
+    10
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    3.99,
+    6.0
+   ]
+  },
+  {
+   "w": [
+    11,
+    12
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    6.0,
+    7.22
+   ]
+  },
+  {
+   "w": [
+    13,
+    14
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    7.74,
+    9.83
+   ]
+  },
+  {
+   "w": [
+    15,
+    18
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    9.83,
+    11.76
+   ]
+  },
+  {
+   "w": [
+    19,
+    22
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    12.24,
+    14.3
+   ]
+  },
+  {
+   "w": [
+    23,
+    24
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    14.58,
+    16.15
+   ]
+  },
+  {
+   "w": [
+    25,
+    27
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    16.15,
+    17.82
+   ]
+  },
+  {
+   "w": [
+    28,
+    29
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    18.42,
+    19.59
+   ]
+  },
+  {
+   "w": [
+    30,
+    31
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    19.59,
+    21.29
+   ]
+  },
+  {
+   "w": [
+    32,
+    34
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    21.29,
+    23.02
+   ]
+  },
+  {
+   "w": [
+    35,
+    36
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    23.32,
+    24.68
+   ]
+  },
+  {
+   "w": [
+    37,
+    38
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    24.68,
+    26.22
+   ]
+  },
+  {
+   "w": [
+    39,
+    40
+   ],
+   "tone": "↘",
+   "pause": "",
+   "t": [
+    26.22,
+    27.94
+   ]
+  }
+ ],
+ "paras": [
+  {
+   "id": "a",
+   "key": "A",
+   "title": {
+    "en": "Why cows were precious",
+    "ko": "소를 귀하게 여긴 이유"
+   },
+   "segs": [
+    0,
+    4
+   ],
+   "chunks": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ],
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   "tr": {
+    "en": "In the past, Korea mostly lived from farming. So people treasured the cow, which was a great help with the farm work.",
+    "ko": "In the past, Korea mostly lived from farming. So people treasured the cow, which was a great help with the farm work."
+   },
+   "items": [
+    [
+     "발음 변화",
+     0,
+     0,
+     {
+      "en": "한국은 → [한구근]: the final ㄱ moves to the next syllable (연음).",
+      "ko": "ㄱ이 넘어가요(연음) → [한구근]."
+     }
+    ],
+    [
+     "발음 변화",
+     0,
+     1,
+     {
+      "en": "이전에는 → [이저네는]: ㄴ moves on to 에 (연음).",
+      "ko": "ㄴ이 넘어가요(연음) → [이저네는]."
+     }
+    ],
+    [
+     "억양",
+     0,
+     "@t",
+     {
+      "en": "한국은 (topic) and 이전에는 (time): the voice goes up and carries on →, no pause.",
+      "ko": "주제와 때: 올려서 쉬지 않고 이어요 →."
+     }
+    ],
+    [
+     "강조",
+     1,
+     2,
+     {
+      "en": "New information: farming (농사). Korean has no word stress – bold only marks new information or contrast.",
+      "ko": "새 정보: \"농사\". 한국어에는 단어 강세가 없어서, 굵은 글씨는 새 정보와 대조만 표시해요."
+     }
+    ],
+    [
+     "발음 변화",
+     1,
+     4,
+     {
+      "en": "지었어요 → [지어써요]: ㅆ moves on to 어 (연음).",
+      "ko": "ㅆ이 넘어가요(연음) → [지어써요]."
+     }
+    ],
+    [
+     "억양",
+     1,
+     "@t",
+     {
+      "en": "Statement: the voice falls at the end ↘.",
+      "ko": "평서문: 끝을 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     1,
+     "@p",
+     {
+      "en": "Long pause (||) between the sentences – about 0.5 seconds.",
+      "ko": "문장 사이에서 길게 쉬어요 (||). 약 0.5초."
+     }
+    ],
+    [
+     "억양",
+     2,
+     "@t",
+     {
+      "en": "그래서 (so) links back to the last sentence: level voice, no pause →.",
+      "ko": "\"그래서\": 평평하게, 쉬지 않고 →."
+     }
+    ],
+    [
+     "소리",
+     3,
+     7,
+     {
+      "en": "큰: aspirated ㅋ – a strong puff of air (not 근). ㅡ with spread lips, not ㅜ.",
+      "ko": "\"큰\"은 거센소리 ㅋ(근 아님), ㅡ(ㅜ 아님)."
+     }
+    ],
+    [
+     "발음 변화",
+     3,
+     8,
+     {
+      "en": "도움을 → [도우믈]: ㅁ moves on to 을 (연음).",
+      "ko": "ㅁ이 넘어가요(연음) → [도우믈]."
+     }
+    ],
+    [
+     "강조",
+     3,
+     10,
+     {
+      "en": "New topic: the cow (소).",
+      "ko": "새 주제: \"소\"."
+     }
+    ],
+    [
+     "억양",
+     3,
+     "@t",
+     {
+      "en": "농사에 큰 도움을 주는 describes 소 – say it in one breath; the voice rises high on 소를 →. The short silence before 귀하게 is just the closure for ㄱ, not a real pause.",
+      "ko": "\"농사에 큰 도움을 주는\"이 \"소\"를 꾸며요. 한 번에, \"소를\"에서 높이 올려요 →. \"귀하게\" 앞의 짧은 조용함은 ㄱ을 위해 막은 것이에요."
+     }
+    ],
+    [
+     "강조",
+     4,
+     11,
+     {
+      "en": "The key point: they treasured it (귀하게).",
+      "ko": "핵심: \"귀하게\" 여겼어요."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     12,
+     {
+      "en": "여겼어요 → [여겨써요]: ㅆ moves on to 어 (연음).",
+      "ko": "ㅆ이 넘어가요(연음) → [여겨써요]."
+     }
+    ],
+    [
+     "억양",
+     4,
+     "@t",
+     {
+      "en": "Statement: the voice falls ↘.",
+      "ko": "평서문: 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     4,
+     "@p",
+     {
+      "en": "Long pause (||) – about 0.7 seconds.",
+      "ko": "길게 쉬어요 (||). 약 0.7초."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "en": "한국은 이전에는 → 농사를 주로 지었어요 ↘ ||",
+      "ko": "한국은 이전에는 → 농사를 주로 지었어요 ↘ ||"
+     },
+     {
+      "en": "Topic and time first, then the new information (농사). Only the end falls.",
+      "ko": "주제와 때 먼저, 그다음 새 정보. 끝만 내려요."
+     }
+    ],
+    [
+     {
+      "en": "(농사에 큰 도움을 주는) 소를 → 귀하게 여겼어요 ↘",
+      "ko": "(농사에 큰 도움을 주는) 소를 → 귀하게 여겼어요 ↘"
+     },
+     {
+      "en": "In Korean the description comes BEFORE the noun: “the giving-great-help-with-farming cow”.",
+      "ko": "꾸미는 말이 명사 앞에 와요."
+     }
+    ],
+    [
+     {
+      "en": "[한구근] · [이저네는] · [도우믈] · [여겨써요]",
+      "ko": "[한구근] · [이저네는] · [도우믈] · [여겨써요]"
+     },
+     {
+      "en": "Linking (연음): a final consonant moves to the next vowel.",
+      "ko": "연음: 받침이 다음 모음으로 넘어가요."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "★ 이전에는",
+     "tag": {
+      "en": "Vocabulary",
+      "ko": "어휘"
+     },
+     "mean": {
+      "en": "before, in earlier times",
+      "ko": "지금보다 앞의 때에는"
+     },
+     "note": {
+      "en": "이전 = before (that time); 는 adds a contrast with now. Similar: 예전에는, 옛날에는. Pronounced [이저네는].",
+      "ko": "비슷한 말: 예전에는, 옛날에는. [이저네는]."
+     },
+     "s": 0
+    },
+    {
+     "de": "★ 농사(를) 짓다",
+     "tag": {
+      "en": "Expression",
+      "ko": "표현"
+     },
+     "mean": {
+      "en": "to farm, to grow crops",
+      "ko": "논밭에서 곡식이나 채소를 기르다"
+     },
+     "note": {
+      "en": "농사 = farming. It goes with 짓다 (to make/build): 농사를 짓다. 짓다 is ㅅ-irregular – ㅅ drops before a vowel: 짓다 → 지어요 → 지었어요 [지어써요]. Same verb: 집을 짓다 (build a house), 밥을 짓다 (cook rice), 이름을 짓다 (choose a name).",
+      "ko": "짓다 → 지어요 → 지었어요 (ㅅ 불규칙). 집을 짓다, 밥을 짓다, 이름을 짓다."
+     },
+     "s": 1
+    },
+    {
+     "de": "★ 주로",
+     "tag": {
+      "en": "Vocabulary",
+      "ko": "어휘"
+     },
+     "mean": {
+      "en": "mainly, mostly",
+      "ko": "대부분, 보통"
+     },
+     "note": {
+      "en": "주로 농사를 지었어요 = they mostly farmed. Everyday use: 주말에는 주로 집에 있어요 (At weekends I’m mostly at home).",
+      "ko": "주말에는 주로 집에 있어요."
+     },
+     "s": 1
+    },
+    {
+     "de": "★ (큰 도움을 주는) 소",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "the cow that is a great help – a describing phrase before the noun",
+      "ko": "명사를 꾸미는 말 (-는)"
+     },
+     "note": {
+      "en": "Verb + -는 turns a whole phrase into a description that stands before the noun: 농사에 큰 도움을 주는 소 = the cow that helps a lot with farming. Compare: 제가 좋아하는 음식 (the food I like). N에 도움을 주다 = to help with N; 도움이 되다 = to be helpful.",
+      "ko": "동사 + -는 + 명사: 큰 도움을 주는 소, 제가 좋아하는 음식."
+     },
+     "s": 3
+    },
+    {
+     "de": "★ N을/를 귀하게 여기다",
+     "tag": {
+      "en": "Expression",
+      "ko": "표현"
+     },
+     "mean": {
+      "en": "to treasure N, to value N highly",
+      "ko": "아주 소중하게 생각하다"
+     },
+     "note": {
+      "en": "귀하다 = precious, rare; 여기다 = to regard, consider. Adjective + -게 여기다 = to regard as …: 소를 귀하게 여겼어요 (they valued cows). Very close: 소중하게 여기다. In part C: N을/를 N(으)로 여기다.",
+      "ko": "귀하다 + -게 여기다. 비슷한 말: 소중하게 여기다."
+     },
+     "s": 4
+    },
+    {
+     "de": "그래서",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "so, therefore (at the start of a sentence)",
+      "ko": "앞 문장이 이유"
+     },
+     "note": {
+      "en": "The sentence before gives the reason: 농사를 지었어요. 그래서 소를 귀하게 여겼어요. Used again in part C.",
+      "ko": "앞 문장이 이유, 뒤 문장이 결과."
+     },
+     "s": 2
+    }
+   ],
+   "checks": [
+    {
+     "en": "한국은 [한구근], 이전에는 [이저네는] and 지었어요 [지어써요] linked.",
+     "ko": "[한구근], [이저네는], [지어써요]를 이어 읽었다."
+    },
+    {
+     "en": "큰 with a strong puff of air (ㅋ) – not 근.",
+     "ko": "\"큰\"을 거센소리 ㅋ으로 읽었다."
+    },
+    {
+     "en": "농사에 큰 도움을 주는 소를 in one breath, rising on 소를 →.",
+     "ko": "\"농사에 큰 도움을 주는 소를\"을 한 번에 읽고 올렸다 →."
+    },
+    {
+     "en": "I can use 농사를 짓다 → 지었어요 and 귀하게 여기다.",
+     "ko": "\"농사를 짓다 → 지었어요\", \"귀하게 여기다\"를 쓸 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "key": "B",
+   "title": {
+    "en": "Cows in proverbs",
+    "ko": "소와 관련된 속담"
+   },
+   "segs": [
+    5,
+    9
+   ],
+   "chunks": [
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     7,
+     8,
+     9
+    ]
+   ],
+   "tr": {
+    "en": "There are many proverbs and old tales about cows. “Fix the cowshed after losing the cow” and “work like an ox” are proverbs about cows.",
+    "ko": "There are many proverbs and old tales about cows. “Fix the cowshed after losing the cow” and “work like an ox” are proverbs about cows."
+   },
+   "items": [
+    [
+     "발음 변화",
+     5,
+     13,
+     {
+      "en": "속담이나 → [속따미나]: after ㄱ, ㄷ becomes tense [ㄸ] (경음화), and ㅁ moves on to 이 (연음).",
+      "ko": "ㄱ 뒤 ㄷ → [ㄸ](경음화), ㅁ이 넘어가요(연음) → [속따미나]."
+     }
+    ],
+    [
+     "강조",
+     5,
+     13,
+     {
+      "en": "New information: proverbs (속담) …",
+      "ko": "새 정보: \"속담\" …"
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     14,
+     {
+      "en": "옛날이야기에 → [옌날리야기에]: ㅅ sounds [ㄷ] and becomes [ㄴ] before ㄴ (비음화); an [ㄴ] is added before 이 (ㄴ 첨가) and turns into [ㄹ] after ㄹ (유음화). So it’s 날리 with a long ㄹ – not 나리.",
+      "ko": "[옌](비음화) + ㄴ 첨가 → [ㄹ](유음화) → [옌날리야기에]. \"나리\"가 아니라 \"날리\"."
+     }
+    ],
+    [
+     "강조",
+     5,
+     14,
+     {
+      "en": "… and old tales (옛날이야기).",
+      "ko": "… \"옛날이야기\"."
+     }
+    ],
+    [
+     "억양",
+     5,
+     "@t",
+     {
+      "en": "The voice rises on 이야기에 and goes on →.",
+      "ko": "\"이야기에\"에서 올리고 이어요 →."
+     }
+    ],
+    [
+     "쉼",
+     5,
+     "@p",
+     {
+      "en": "Short pause (|) – about 0.15 seconds.",
+      "ko": "짧게 쉬어요 (|). 약 0.15초."
+     }
+    ],
+    [
+     "소리",
+     6,
+     15,
+     {
+      "en": "소 (cow): plain ㅅ – a soft [s]. Not tense ㅆ.",
+      "ko": "\"소\"는 예사소리 ㅅ(ㅆ 아님)."
+     }
+    ],
+    [
+     "발음 변화",
+     6,
+     16,
+     {
+      "en": "관련된 → [괄련된]: ㄴ next to ㄹ becomes [ㄹ] (유음화) – a long l-sound.",
+      "ko": "ㄴ+ㄹ → [ㄹㄹ](유음화) → [괄련된]."
+     }
+    ],
+    [
+     "발음 변화",
+     6,
+     17,
+     {
+      "en": "것이 → [거시]: ㅅ moves on to 이 (연음).",
+      "ko": "ㅅ이 넘어가요(연음) → [거시]."
+     }
+    ],
+    [
+     "발음 변화",
+     6,
+     18,
+     {
+      "en": "많아요 → [마나요]: the ㅎ of ㄶ is silent before a vowel (ㅎ 탈락), and ㄴ moves on.",
+      "ko": "ㄶ의 ㅎ은 소리 나지 않아요(ㅎ 탈락) → [마나요]."
+     }
+    ],
+    [
+     "억양",
+     6,
+     "@t",
+     {
+      "en": "Statement: the voice falls ↘.",
+      "ko": "평서문: 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     6,
+     "@p",
+     {
+      "en": "Long pause (||) – about 0.7 seconds.",
+      "ko": "길게 쉬어요 (||). 약 0.7초."
+     }
+    ],
+    [
+     "발음 변화",
+     7,
+     20,
+     {
+      "en": "잃고 → [일코]: ㅎ (from ㅀ) + ㄱ = [ㅋ] (격음화). In the audio: a short closure, then a puff of air.",
+      "ko": "ㅀ의 ㅎ + ㄱ → [ㅋ](격음화) → [일코]."
+     }
+    ],
+    [
+     "발음 변화",
+     7,
+     21,
+     {
+      "en": "외양간 → [외양깐]: 간 (“room, shed”) in compounds is tense [깐] (경음화) – like 마구간 [마구깐]. 외 may sound [외] or [웨].",
+      "ko": "합성어의 \"간\" → [깐](경음화). 마구간 [마구깐]처럼."
+     }
+    ],
+    [
+     "억양",
+     7,
+     "@t",
+     {
+      "en": "Each proverb is a little sentence of its own (-ㄴ다 plain form): the voice falls at 고친다 ↘.",
+      "ko": "속담 하나가 한 문장: \"고친다\"에서 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     7,
+     "@p",
+     {
+      "en": "Long pause (||) – about 0.5 seconds, as long as between sentences.",
+      "ko": "문장 사이만큼 길게 쉬어요 (||). 약 0.5초."
+     }
+    ],
+    [
+     "소리",
+     8,
+     24,
+     {
+      "en": "일한다: Danbi almost drops the ㅎ – it sounds nearly like 이란다. That’s normal in fast speech; a clear 일한다 is also right (standard).",
+      "ko": "여기서는 ㅎ이 거의 안 들려 \"이란다\"처럼 들려요. 또렷한 \"일한다\"도 맞아요(표준 발음)."
+     }
+    ],
+    [
+     "억양",
+     8,
+     "@t",
+     {
+      "en": "’가: both proverbs together are the subject – the voice rises on 가 →.",
+      "ko": "두 속담이 주어: \"가\"에서 올려요 →."
+     }
+    ],
+    [
+     "쉼",
+     8,
+     "@p",
+     {
+      "en": "Short pause (|) after 가 – about 0.15 seconds.",
+      "ko": "\"가\" 뒤에서 짧게 쉬어요 (|). 약 0.15초."
+     }
+    ],
+    [
+     "발음 변화",
+     9,
+     26,
+     {
+      "en": "관련된 → [괄련된] (유음화).",
+      "ko": "[괄련된](유음화)."
+     }
+    ],
+    [
+     "발음 변화",
+     9,
+     27,
+     {
+      "en": "속담이에요 → [속따미에요] (경음화, 연음).",
+      "ko": "[속따미에요](경음화, 연음)."
+     }
+    ],
+    [
+     "억양",
+     9,
+     "@t",
+     {
+      "en": "Statement: the voice falls ↘.",
+      "ko": "평서문: 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     9,
+     "@p",
+     {
+      "en": "Long pause (||) – about 0.8 seconds.",
+      "ko": "길게 쉬어요 (||). 약 0.8초."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "en": "속담이나 옛날이야기에 → | 소와 관련된 것이 많아요 ↘",
+      "ko": "속담이나 옛날이야기에 → | 소와 관련된 것이 많아요 ↘"
+     },
+     {
+      "en": "Where? (in proverbs or old tales) – short pause – what? (many things about cows).",
+      "ko": "어디에? → 짧게 쉼 → 무엇이?"
+     }
+    ],
+    [
+     {
+      "en": "‘소 잃고 외양간 고친다’ ↘ || ‘소처럼 일한다’가 → |",
+      "ko": "‘소 잃고 외양간 고친다’ ↘ || ‘소처럼 일한다’가 → |"
+     },
+     {
+      "en": "Two proverbs, each said like its own sentence, then 가 joins them to the rest.",
+      "ko": "속담 두 개를 각각 문장처럼, \"가\"로 이어요."
+     }
+    ],
+    [
+     {
+      "en": "[옌날리야기] · [괄련된] · [일코] · [외양깐] · [마나요]",
+      "ko": "[옌날리야기] · [괄련된] · [일코] · [외양깐] · [마나요]"
+     },
+     {
+      "en": "Many sound changes in this part – practise them one by one with the chunks.",
+      "ko": "발음 변화가 많아요. 덩어리로 하나씩 연습해요."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "★ 속담",
+     "tag": {
+      "en": "Vocabulary",
+      "ko": "어휘"
+     },
+     "mean": {
+      "en": "proverb, saying",
+      "ko": "예부터 전해 오는 짧은 말"
+     },
+     "note": {
+      "en": "속담이나 옛날이야기 = proverbs or old tales. N(이)나 = or (after a consonant 이나, after a vowel 나). Pronounced [속땀].",
+      "ko": "N(이)나 = 또는. [속땀]."
+     },
+     "s": 5
+    },
+    {
+     "de": "★ N와/과 관련된 N",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "N related to N, about N",
+      "ko": "어떤 것과 이어져 있는"
+     },
+     "note": {
+      "en": "관련되다 = to be related; 관련된 + noun: 소와 관련된 것 (things about cows), 소와 관련된 속담 (proverbs about cows). Also: 일과 관련된 책 (a book about work). Pronounced [괄련된].",
+      "ko": "소와 관련된 것, 일과 관련된 책. [괄련된]."
+     },
+     "s": 6
+    },
+    {
+     "de": "★ 소 잃고 외양간 고친다",
+     "tag": {
+      "en": "Expression",
+      "ko": "표현"
+     },
+     "mean": {
+      "en": "fix the cowshed after losing the cow",
+      "ko": "일이 잘못된 뒤에 손을 써도 소용없다"
+     },
+     "note": {
+      "en": "Acting too late – after the damage is done (like “locking the stable door after the horse has bolted”). 잃다 = to lose, 외양간 = cowshed, 고치다 = to repair. Pronounced [소 일코 외양깐 고친다].",
+      "ko": "잃다, 외양간, 고치다. [일코], [외양깐]."
+     },
+     "s": 7
+    },
+    {
+     "de": "★ 소처럼 일한다",
+     "tag": {
+      "en": "Expression",
+      "ko": "표현"
+     },
+     "mean": {
+      "en": "to work like an ox – very hard, without complaining",
+      "ko": "쉬지 않고 열심히 일하다"
+     },
+     "note": {
+      "en": "N처럼 = like N: 소처럼 일해요, 아이처럼 웃어요 (laugh like a child). Also used in part C: 수호신처럼.",
+      "ko": "N처럼: 소처럼, 아이처럼, 수호신처럼."
+     },
+     "s": 8
+    },
+    {
+     "de": "-ㄴ다/는다 (plain form)",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "the plain present form – used in proverbs, books and diaries",
+      "ko": "해라체 현재"
+     },
+     "note": {
+      "en": "고친다 = 고쳐요, 일한다 = 일해요. Proverbs are always quoted in this form. After a consonant: -는다 (먹는다).",
+      "ko": "고친다 = 고쳐요, 일한다 = 일해요, 먹는다."
+     },
+     "s": 7
+    }
+   ],
+   "checks": [
+    {
+     "en": "옛날이야기 [옌날리야기] with a long ㄹ, and 관련된 [괄련된].",
+     "ko": "[옌날리야기], [괄련된]을 길게 ㄹ로 읽었다."
+    },
+    {
+     "en": "잃고 [일코] with a puff of air, 외양간 [외양깐] with tense ㄲ.",
+     "ko": "[일코], [외양깐]을 정확히 읽었다."
+    },
+    {
+     "en": "많아요 [마나요] – no ㅎ.",
+     "ko": "\"많아요\"를 [마나요]로 읽었다."
+    },
+    {
+     "en": "I can explain both proverbs in my own words.",
+     "ko": "두 속담의 뜻을 설명할 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "key": "C",
+   "title": {
+    "en": "The tiger: feared and sacred",
+    "ko": "호랑이: 무섭지만 신성한"
+   },
+   "segs": [
+    10,
+    15
+   ],
+   "chunks": [
+    [
+     10
+    ],
+    [
+     11
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     12
+    ],
+    [
+     10,
+     11,
+     12
+    ],
+    [
+     13
+    ],
+    [
+     14
+    ],
+    [
+     15
+    ],
+    [
+     13,
+     14,
+     15
+    ]
+   ],
+   "tr": {
+    "en": "Koreans were afraid of the tiger, yet they also saw it as a sacred being. So they called the tiger “sansin” (mountain god) and thought of it as a guardian spirit.",
+    "ko": "Koreans were afraid of the tiger, yet they also saw it as a sacred being. So they called the tiger “sansin” (mountain god) and thought of it as a guardian spirit."
+   },
+   "items": [
+    [
+     "발음 변화",
+     10,
+     29,
+     {
+      "en": "사람들은 → [사람드른]: ㄹ moves on to 은 (연음).",
+      "ko": "ㄹ이 넘어가요(연음) → [사람드른]."
+     }
+    ],
+    [
+     "억양",
+     10,
+     "@t",
+     {
+      "en": "New topic 한국 사람들은: the voice goes up and on →.",
+      "ko": "새 주제: 올려서 이어요 →."
+     }
+    ],
+    [
+     "강조",
+     11,
+     31,
+     {
+      "en": "Contrast, part 1: they feared it (무서워하면서도) …",
+      "ko": "대조 1: \"무서워하면서도\" …"
+     }
+    ],
+    [
+     "억양",
+     11,
+     "@t",
+     {
+      "en": "-면서도 links the two contrasting ideas: the voice rises high on 도 →. The tiny silence after it (under 0.1 s) is not marked as a pause.",
+      "ko": "\"-면서도\"에서 높이 올리고 이어요 →. 뒤의 아주 짧은 조용함(0.1초 미만)은 쉼으로 표시하지 않아요."
+     }
+    ],
+    [
+     "강조",
+     12,
+     32,
+     {
+      "en": "Contrast, part 2: … and yet sacred (신성한).",
+      "ko": "대조 2: … \"신성한\"."
+     }
+    ],
+    [
+     "발음 변화",
+     12,
+     34,
+     {
+      "en": "여겼어요 → [여겨써요] (연음).",
+      "ko": "[여겨써요](연음)."
+     }
+    ],
+    [
+     "억양",
+     12,
+     "@t",
+     {
+      "en": "Statement: the voice falls ↘.",
+      "ko": "평서문: 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     12,
+     "@p",
+     {
+      "en": "Long pause (||) – about 0.5 seconds.",
+      "ko": "길게 쉬어요 (||). 약 0.5초."
+     }
+    ],
+    [
+     "억양",
+     13,
+     "@t",
+     {
+      "en": "그래서 호랑이를: level, then up on 를 →.",
+      "ko": "\"그래서 호랑이를\": 올려서 →."
+     }
+    ],
+    [
+     "쉼",
+     13,
+     "@p",
+     {
+      "en": "Short pause (|) before the quoted word ‘산신’ – about 0.25 seconds.",
+      "ko": "인용하는 말 ‘산신’ 앞에서 짧게 쉬어요 (|). 약 0.25초."
+     }
+    ],
+    [
+     "발음 변화",
+     14,
+     37,
+     {
+      "en": "‘산신’이라고 → [산시니라고]: ㄴ moves on to 이 (연음) – the quotation mark doesn’t stop it.",
+      "ko": "ㄴ이 넘어가요(연음) → [산시니라고]."
+     }
+    ],
+    [
+     "강조",
+     14,
+     37,
+     {
+      "en": "New word: 산신 (mountain god).",
+      "ko": "새 말: \"산신\"."
+     }
+    ],
+    [
+     "억양",
+     14,
+     "@t",
+     {
+      "en": "하여 (= 해서, written style) rises →.",
+      "ko": "\"하여\"(= 해서)에서 올려요 →."
+     }
+    ],
+    [
+     "쉼",
+     14,
+     "@p",
+     {
+      "en": "Short pause (|) – about 0.15 seconds.",
+      "ko": "짧게 쉬어요 (|). 약 0.15초."
+     }
+    ],
+    [
+     "강조",
+     15,
+     39,
+     {
+      "en": "New information: a guardian spirit (수호신).",
+      "ko": "새 정보: \"수호신\"."
+     }
+    ],
+    [
+     "소리",
+     15,
+     39,
+     {
+      "en": "수호신처럼: 호 with ㅗ (round lips), 처 and 럼 with ㅓ (open mouth, lips not round).",
+      "ko": "\"호\"는 ㅗ, \"처·럼\"은 ㅓ."
+     }
+    ],
+    [
+     "발음 변화",
+     15,
+     40,
+     {
+      "en": "생각했어요 → [생가캐써요]: ㄱ + ㅎ = [ㅋ] (격음화), and ㅆ moves on (연음).",
+      "ko": "ㄱ+ㅎ → [ㅋ](격음화), ㅆ이 넘어가요(연음) → [생가캐써요]."
+     }
+    ],
+    [
+     "억양",
+     15,
+     "@t",
+     {
+      "en": "End of the text: the voice falls ↘.",
+      "ko": "글의 끝: 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "en": "호랑이를 무서워하면서도 → 신성한 존재로 여겼어요 ↘",
+      "ko": "호랑이를 무서워하면서도 → 신성한 존재로 여겼어요 ↘"
+     },
+     {
+      "en": "-면서도 = at the same time, but … : two opposite feelings about one animal.",
+      "ko": "\"-면서도\": 반대되는 두 가지를 함께."
+     }
+    ],
+    [
+     {
+      "en": "그래서 호랑이를 → | ‘산신’이라고 하여 → | 수호신처럼 생각했어요 ↘",
+      "ko": "그래서 호랑이를 → | ‘산신’이라고 하여 → | 수호신처럼 생각했어요 ↘"
+     },
+     {
+      "en": "Short pauses around the quoted name ‘산신’ make it stand out.",
+      "ko": "인용한 이름 앞뒤로 짧게 쉬어요."
+     }
+    ],
+    [
+     {
+      "en": "[사람드른] · [산시니라고] · [생가캐써요]",
+      "ko": "[사람드른] · [산시니라고] · [생가캐써요]"
+     },
+     {
+      "en": "Linking and aspiration (ㄱ + ㅎ = ㅋ).",
+      "ko": "연음과 격음화."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "★ -(으)면서도",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "although, while at the same time …",
+      "ko": "앞과 뒤가 반대일 때"
+     },
+     "note": {
+      "en": "Two contrasting things at once: 호랑이를 무서워하면서도 신성한 존재로 여겼어요 = they feared the tiger, yet saw it as sacred. Without 도, -(으)면서 just means “while” (two actions at once): 음악을 들으면서 공부해요.",
+      "ko": "반대: 무서워하면서도 신성하게. \"-면서\" = 동시에: 음악을 들으면서 공부해요."
+     },
+     "s": 11
+    },
+    {
+     "de": "무서워하다 (-아/어하다)",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "to be afraid of (said about someone else)",
+      "ko": "다른 사람의 감정을 말할 때"
+     },
+     "note": {
+      "en": "무섭다 (scary) → 무서워하다: 저는 호랑이가 무서워요 (I find tigers scary) ↔ 사람들은 호랑이를 무서워해요 (people are afraid of tigers). Same: 좋다 → 좋아하다, 싫다 → 싫어하다.",
+      "ko": "무섭다 → 무서워하다, 좋다 → 좋아하다, 싫다 → 싫어하다."
+     },
+     "s": 11
+    },
+    {
+     "de": "★ N을/를 N(으)로 여기다",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "to regard N as N, to see N as N",
+      "ko": "어떤 것을 무엇이라고 생각하다"
+     },
+     "note": {
+      "en": "호랑이를 신성한 존재로 여겼어요 = they saw the tiger as a sacred being. Compare part A: 소를 귀하게 여겼어요 (adjective + -게 여기다).",
+      "ko": "호랑이를 신성한 존재로 여기다 ↔ 소를 귀하게 여기다."
+     },
+     "s": 12
+    },
+    {
+     "de": "★ 신성한 존재",
+     "tag": {
+      "en": "Vocabulary",
+      "ko": "어휘"
+     },
+     "mean": {
+      "en": "a sacred being",
+      "ko": "거룩하고 귀한 것"
+     },
+     "note": {
+      "en": "신성하다 = sacred, holy; 존재 = being, existence. 신성한 + noun: 신성한 곳 (a sacred place).",
+      "ko": "신성한 곳, 신성한 동물."
+     },
+     "s": 12
+    },
+    {
+     "de": "★ 산신",
+     "tag": {
+      "en": "Vocabulary",
+      "ko": "어휘"
+     },
+     "mean": {
+      "en": "mountain god",
+      "ko": "산을 지키는 신"
+     },
+     "note": {
+      "en": "산 (mountain) + 신 (god). N(이)라고 하다 = to call (it) N: 호랑이를 ‘산신’이라고 해요. 하여 is the written form of 해서. Pronounced [산시니라고].",
+      "ko": "산 + 신. N(이)라고 하다. 하여 = 해서. [산시니라고]."
+     },
+     "s": 14
+    },
+    {
+     "de": "★ 수호신",
+     "tag": {
+      "en": "Vocabulary",
+      "ko": "어휘"
+     },
+     "mean": {
+      "en": "guardian spirit, protector god",
+      "ko": "지켜 주는 신"
+     },
+     "note": {
+      "en": "수호 = protection, 신 = god. 수호신처럼 생각했어요 = they thought of it like a guardian spirit (N처럼 = like N).",
+      "ko": "수호 + 신. 수호신처럼 생각하다."
+     },
+     "s": 15
+    }
+   ],
+   "checks": [
+    {
+     "en": "무서워하면서도 rose →, then 신성한 존재로 여겼어요 fell ↘.",
+     "ko": "\"무서워하면서도\"는 올리고, \"여겼어요\"는 내렸다."
+    },
+    {
+     "en": "Short pauses before ‘산신’ and after 하여.",
+     "ko": "‘산신’ 앞과 \"하여\" 뒤에서 짧게 쉬었다."
+    },
+    {
+     "en": "생각했어요 [생가캐써요] with ㅋ.",
+     "ko": "\"생각했어요\"를 [생가캐써요]로 읽었다."
+    },
+    {
+     "en": "I can use -(으)면서도 and N을/를 N(으)로 여기다 in my own sentences.",
+     "ko": "\"-(으)면서도\", \"N을 N으로 여기다\"로 문장을 만들 수 있다."
+    }
+   ]
+  }
+ ],
+ "fullChecks": [
+  {
+   "en": "I read the whole text with long pauses between the sentences.",
+   "ko": "글 전체를 문장 사이에서 길게 쉬며 읽었다."
+  },
+  {
+   "en": "Every sentence end fell ↘; the connecting ends (→) stayed up.",
+   "ko": "문장 끝은 내리고(↘), 이어지는 곳(→)은 올렸다."
+  },
+  {
+   "en": "[옌날리야기], [괄련된], [일코], [외양깐] and [생가캐써요] were right.",
+   "ko": "[옌날리야기], [괄련된], [일코], [외양깐], [생가캐써요]를 정확히 읽었다."
+  },
+  {
+   "en": "My recording is about as long as the model (about 28 seconds).",
+   "ko": "내 녹음 길이가 원어민과 비슷했다 (약 28초)."
+  }
+ ]
+}
