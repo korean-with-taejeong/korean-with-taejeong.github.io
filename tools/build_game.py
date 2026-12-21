@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the position-words game page.
+"""Build a game page (position words, dates and time, ...). The JSON names its template ("template", default where-game).
 
 Usage:  python3 tools/build_game.py lessons/11-where-game.json
 Reads   template/where-game-template.html, the game JSON and audio/<id>/*.mp3 (w-<pos>, n-<thing>, sNN).
@@ -13,7 +13,7 @@ ROOT = lesson_build.ROOT
 
 def build_game(path):
     g = json.load(open(path, encoding='utf-8'))
-    tpl = open(os.path.join(ROOT, 'template', 'where-game-template.html'), encoding='utf-8').read()
+    tpl = open(os.path.join(ROOT, 'template', g.get('template', 'where-game-template.html')), encoding='utf-8').read()
     audio = {}
     for p in sorted(glob.glob(os.path.join(ROOT, 'audio', g['id'], '*.mp3'))):
         audio[os.path.splitext(os.path.basename(p))[0]] = 'data:audio/mpeg;base64,' + base64.b64encode(open(p, 'rb').read()).decode()

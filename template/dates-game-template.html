@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>/*__TITLE__*/</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Korean with Taejeong · position-words game (template)
+   Same look as the practice apps: warm paper, orange focus, blue/teal accents, Noto Sans KR for Korean.
+   Pictures are drawn in SVG (no photos), so nothing external is loaded except the fonts. */
+:root{color-scheme:light;--z:1;--bg:#FAF7F2;--bg2:#F2ECE3;--card:#FFFFFF;--line:#E6DCCF;--ink:#2B2420;--hi:#1C1713;--mut:#6B5F56;--dim:#998C81;--y:#F28C28;--yi:#2B1700;--at:#B4560F;--lav:#4F7CAC;--teal:#1E7F72;--cta:#2B2420;--ctai:#FAF7F2;--now:rgba(242,140,40,.17);--hit:rgba(79,124,172,.2);--red:#D9473A;--ok:#2E8B57;--okbg:rgba(46,139,87,.14);--badbg:rgba(217,71,58,.13);--wall:#F6EFE4;--floor:#E9DDCB}
+:root[data-look=night]{color-scheme:dark;--bg:#1F1A16;--bg2:#2A231E;--card:#28211C;--line:#3D342C;--ink:#F1EAE0;--hi:#FFF8EF;--mut:#C0B3A6;--dim:#8F8277;--y:#F5A04A;--yi:#2B1700;--at:#F5A04A;--lav:#8DB0DB;--teal:#6FD0BF;--cta:#F1EAE0;--ctai:#1F1A16;--now:rgba(245,160,74,.18);--hit:rgba(141,176,219,.26);--red:#EF6B5E;--ok:#58C98A;--okbg:rgba(88,201,138,.16);--badbg:rgba(239,107,94,.16);--wall:#2C241E;--floor:#3A3027}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:break-word}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Atkinson Hyperlegible Next","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+svg{display:block}
+.ko,.kr{font-family:"Noto Sans KR",-apple-system,"Apple SD Gothic Neo",sans-serif}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px calc(40px + env(safe-area-inset-bottom))}
+header.top{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg) 84%,transparent);padding:calc(8px + env(safe-area-inset-top)) 20px 6px;max-width:680px;margin:0 auto}
+.hrow{display:flex;align-items:center;gap:6px;min-height:56px}
+.icon{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;flex:none;color:var(--ink);text-decoration:none}
+.icon svg{width:23px;height:23px}
+.ht{flex:1;overflow:hidden}
+.ov,.tt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ov{font-size:12.5px;font-weight:700;color:var(--at)}
+.tt{font-size:19px;font-weight:700;color:var(--hi);line-height:1.25;font-family:"Noto Sans KR",sans-serif}
+.az{font-size:18px;font-weight:700;position:relative}.az i{position:absolute;right:4px;top:6px;font-style:normal;font-size:11px;color:var(--at)}
+.lg{font-size:14px;font-weight:700;border:1.5px solid var(--line);width:44px;height:36px;border-radius:10px}
+h1{font-size:clamp(28px,6.4vw,36px);line-height:1.18;margin:14px 0 8px;color:var(--hi);font-weight:700;text-wrap:balance;font-family:"Noto Sans KR",sans-serif}
+h1 small{display:block;font-size:.5em;color:var(--mut);font-weight:500;margin-top:4px;font-family:"Atkinson Hyperlegible Next",sans-serif}
+h2{font-size:calc(19px*var(--z));margin:26px 0 10px;color:var(--hi)}
+.lead{color:var(--mut);margin:0 0 18px;font-size:calc(16.5px*var(--z))}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:16px 18px;margin-bottom:12px}
+.row{display:flex;align-items:center;gap:14px}
+.big{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:14px 16px;margin-bottom:12px;min-height:76px}
+.big.pri{background:var(--cta);color:var(--ctai);border-color:var(--cta)}
+.big .num{flex:none;width:48px;height:48px;border-radius:14px;background:var(--bg2);display:grid;place-items:center;font-family:"Noto Sans KR",sans-serif;font-weight:700;color:var(--at);font-size:20px}
+.big.pri .num{background:rgba(255,255,255,.14);color:var(--ctai)}
+.big .bd{flex:1}.big .k{display:block;font-weight:700;font-size:calc(18px*var(--z))}.big .s{display:block;font-size:calc(13.5px*var(--z));opacity:.8;line-height:1.4}
+.stars{font-size:20px;letter-spacing:2px;color:var(--y);white-space:nowrap}.stars .off{color:var(--line)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 6px}
+.sw{width:50px;height:30px;border-radius:999px;background:var(--line);position:relative;flex:none}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .2s}
+.sw.on{background:var(--y)}.sw.on::after{left:23px}
+.romrow{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mut)}
+.foot{font-size:13px;color:var(--dim);margin-top:22px}
+.how{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:baseline;font-family:"Noto Sans KR",sans-serif;font-size:calc(21px*var(--z));margin:6px 0 12px;line-height:1.9}
+.how b{font-weight:700}.how .a{color:var(--lav)}.how .b{color:var(--at)}.how .c{color:var(--teal)}
+.note{font-size:calc(14.5px*var(--z));color:var(--mut);margin:0 0 6px;line-height:1.55}
+.note b{color:var(--hi)}
+.scene{border-radius:20px;overflow:hidden;border:1.5px solid var(--line);background:var(--wall);touch-action:manipulation}
+.scene svg{width:100%;height:auto}
+.scene.drag svg{touch-action:none;user-select:none;-webkit-user-select:none}
+.pbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);font-weight:700;font-size:15px;background:var(--card)}
+.pbtn svg{width:18px;height:18px}
+.pbtn.on{border-color:var(--y);color:var(--at)}
+.pbtn.s{min-height:38px;padding:0 12px;font-size:13.5px}
+.wcard{display:flex;flex-direction:column;gap:10px}
+.wk{font-family:"Noto Sans KR",sans-serif;font-size:calc(34px*var(--z));font-weight:700;color:var(--hi);line-height:1.2}
+.wk small{font-size:.5em;color:var(--dim);font-weight:500;margin-left:8px}
+.pron{font-size:calc(14px*var(--z));color:var(--teal);font-weight:700;margin-left:8px;font-family:"Noto Sans KR",sans-serif}
+.wde{font-size:calc(17px*var(--z));color:var(--ink)}
+.rom{font-size:calc(13.5px*var(--z));color:var(--dim);display:none}.showrom .rom{display:block}
+.ex{font-family:"Noto Sans KR",sans-serif;font-size:calc(20px*var(--z));line-height:1.6;color:var(--hi)}
+.ex .em{color:var(--at);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.objs{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:10px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px 10px;border-radius:18px;background:var(--card);border:1.5px solid var(--line);text-align:center;min-height:116px}
+.tile svg{width:62px;height:56px}
+.tile .tk{font-family:"Noto Sans KR",sans-serif;font-weight:700;font-size:calc(18px*var(--z));color:var(--hi)}
+.tile .td{font-size:calc(12.5px*var(--z));color:var(--mut);line-height:1.25}
+.hud{display:flex;align-items:center;gap:10px;margin:8px 0 10px;font-size:14px;color:var(--mut)}
+.bar{flex:1;height:7px;border-radius:4px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--y);border-radius:4px;transition:width .3s}
+.q{font-family:"Noto Sans KR",sans-serif;font-size:calc(clamp(24px,6.2vw,30px)*var(--z));font-weight:700;color:var(--hi);margin:16px 0 2px;line-height:1.3}
+.qde{color:var(--mut);margin:0 0 14px;font-size:calc(15.5px*var(--z))}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{min-height:68px;border-radius:18px;border:1.5px solid var(--line);background:var(--card);font-family:"Noto Sans KR",sans-serif;font-weight:700;font-size:calc(24px*var(--z));color:var(--hi);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;padding:6px}
+.opt .rom{font-size:12.5px;font-family:"Atkinson Hyperlegible Next",sans-serif;font-weight:400}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.bad{background:var(--badbg);border-color:var(--red)}
+.opt:disabled{cursor:default}
+.fb{border-radius:18px;padding:14px 16px;margin:14px 0 0;border:1.5px solid var(--line);background:var(--card)}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}.fb.bad{border-color:var(--red);background:var(--badbg)}
+.fb .t{font-weight:700;margin-bottom:4px;color:var(--hi)}
+.cta{display:block;width:100%;min-height:54px;border-radius:16px;background:var(--cta);color:var(--ctai);font-weight:700;font-size:17px;margin-top:14px}
+.cta.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.sent{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-family:"Noto Sans KR",sans-serif;font-size:calc(clamp(20px,5vw,25px)*var(--z));margin:14px 0 12px;line-height:1.5}
+.slot{min-width:76px;min-height:52px;padding:4px 10px;border-radius:14px;border:2px dashed var(--line);background:var(--bg2);display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--hi)}
+.slot.f{border-style:solid;border-color:var(--lav);background:var(--card)}
+.slot.ok{border-color:var(--ok);background:var(--okbg)}.slot.bad{border-color:var(--red);background:var(--badbg)}
+.bank{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 4px}
+.chip{min-height:52px;padding:4px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);font-family:"Noto Sans KR",sans-serif;font-weight:700;font-size:calc(21px*var(--z));color:var(--hi);box-shadow:0 2px 0 var(--line)}
+.chip.used{opacity:.25;box-shadow:none;pointer-events:none}
+.msg{font-size:calc(14.5px*var(--z));color:var(--mut);margin:10px 2px 0;min-height:1.4em}
+.res{text-align:center;padding:26px 8px 6px}
+.res .stars{font-size:44px;letter-spacing:6px}
+.res .sc{font-size:calc(22px*var(--z));font-weight:700;color:var(--hi);margin:8px 0 4px}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.shake{animation:shake .3s}
+.zone{fill:var(--now);stroke:var(--y);stroke-width:2;stroke-dasharray:5 4}
+.zone.hot{fill:var(--hit);stroke:var(--lav)}
+
+.scene.pic{background:var(--bg2)}
+.scene.pic svg{max-height:340px}
+.objs.small{grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px}
+.tile.sm{min-height:92px;padding:8px 4px}.tile.sm .tk{font-size:calc(19px*var(--z))}
+.tile.xs{min-height:56px;padding:6px 2px;justify-content:center}.tile.xs .tk{font-size:calc(16px*var(--z))}
+.opt.wide{min-height:62px;font-size:calc(20px*var(--z))}
+.opts.clocks{grid-template-columns:1fr 1fr}
+.clockbtn{padding:6px;min-height:0}.clockbtn svg{width:100%;height:auto}
+.listen{display:flex;gap:10px;justify-content:center;align-items:center;margin:14px 0 4px;flex-wrap:wrap}
+.big2{min-height:64px;padding:0 28px;font-size:18px;border-color:var(--y)}
+.slot .ph{color:var(--dim);font-weight:500}
+.sent.seq .slot{min-width:92px}
+.tile .pron{display:block}
+</style>
+</head>
+<body>
+<div id="hdr"></div>
+<main class="wrap" id="app"></main>
+<script>
+/*__DATA__*/
+const L = /*__GAME__*/{};
+const AUD = /*__AUDIO__*/{};
+const XL = L.xl || 'de';
+const ROOT = document.documentElement;
+const LS = {get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let lang = LS.get('kwt:lang', XL); if (lang !== 'ko') lang = XL;
+let showRom = LS.get('kwt:rom', false);
+if (LS.get('kwt:look', 'day') === 'night') ROOT.dataset.look = 'night';
+const ZL = [1, 1.15, 1.3]; let zi = Math.min(2, Math.max(0, LS.get('kwt:zi', 0) | 0)); ROOT.style.setProperty('--z', ZL[zi]);
+const SK = 'kwt:' + L.id + ':stars'; let stars = LS.get(SK, {g1: 0, g2: 0, g3: 0});
+
+/* ---------- UI texts [German, Korean] ---------- */
+const U = {
+ ov:['Korean with Taejeong','Korean with Taejeong'],
+ h1:['Wann ist es?','날짜와 시간'], h1s:['Datum, Wochentag, Uhrzeit','날짜 · 요일 · 시간'],
+ lead:['Kalender und Uhr lesen und hören: Datum, Wochentage, Monate, Uhrzeit (A1–A2).','달력과 시계를 보고 듣고 연습해요: 날짜, 요일, 월, 시간 (A1–A2).'],
+ learn:['Erst lernen: Wörter und Bilder','먼저 배우기: 단어와 그림'], learns:['Datum, Wochentage, Monate, Tage 1–31, Uhrzeit, mit Stimme','날짜, 요일, 월, 1~31일, 시간, 음성 포함'],
+ g1:['Kalender lesen','달력 보고 고르기'], g1s:['Welcher Tag, welcher Wochentag, welcher Monat? Wähle die richtige Antwort.','며칠, 무슨 요일, 몇 월인지 알맞은 말을 골라요.'],
+ g2:['Uhr lesen und hören','시계 보고 시간 말하기'], g2s:['Welche Uhrzeit ist das? Mal siehst du die Uhr, mal hörst du den Satz.','시계를 보거나 듣고 알맞은 시간을 골라요.'],
+ g3:['Reihenfolge','순서 맞추기'], g3s:['Wochentage und Monate in die richtige Reihenfolge bringen.','요일과 월을 순서대로 눌러요.'],
+ rom:['Umschrift (Romanisierung) anzeigen','로마자 표기 보기'],
+ foot:['Stimme: Danbi (ElevenLabs). Dein Fortschritt bleibt nur auf deinem Gerät.','음성: Danbi (ElevenLabs). 기록은 내 기기에만 저장돼요.'],
+ back:['Zurück','뒤로'], home:['Startseite','처음 화면'],
+ how:['So fragt und antwortet man','묻고 대답하는 법'],
+ how1:['Datum: <b>며칠</b> fragt nach dem Tag. Antwort: Zahl + <b>일</b> (25일 = der 25.). Dafür nimmst du die <b>sino-koreanischen</b> Zahlen: 일, 이, 삼 …','날짜는 <b>며칠</b>로 물어요. 한자어 수 + <b>일</b>로 대답해요 (25일).'],
+ how2:['Wochentag: <b>무슨 요일</b> = welcher Wochentag. Jeder Tag endet auf <b>요일</b>: 토요일 = Samstag.','요일은 <b>무슨 요일</b>로 물어요. 모든 요일 이름은 <b>요일</b>로 끝나요.'],
+ how3:['Monat: Zahl + <b>월</b> (1월 = Januar). Ausnahmen: 6월 = <b>유월</b>, 10월 = <b>시월</b>.','월은 수 + <b>월</b>이에요. 6월은 <b>유월</b>, 10월은 <b>시월</b>이에요.'],
+ how4:['Uhrzeit: <b>오전</b> (vormittags) oder <b>오후</b> (nachmittags) + Zahl + <b>시</b>. Bei 시 nimmst du die <b>koreanischen</b> Zahlen: 한 시, 두 시, 세 시 … Geschrieben wird oft 11시.','시간은 <b>오전/오후</b> + 고유어 수 + <b>시</b>예요: 한 시, 두 시 … 쓸 때는 11시처럼 써요.'],
+ how5:['Im Koreanischen gibt es keinen Wortakzent. Sprich alle Silben gleichmäßig.','한국어에는 단어 강세가 없어요. 모든 음절을 고르게 말해요.'],
+ vocH:['Wörter','단어'], exH:['Fragen und Antworten','질문과 대답'], dowH:['Wochentage 요일','요일'], monH:['Monate 월','월'], dayH:['Tage 1–31 일','1~31일'], timeH:['Uhrzeit 시','시간 시'],
+ elnote:['Die Namen kommen von Sonne, Mond und den fünf Elementen.','해, 달, 오행(불·물·나무·쇠·흙)에서 온 이름이에요.'],
+ timenote:['Bei 시 gilt: koreanische Zahlen. Bei 5–9 Uhr wird 시 zu <b>[씨]</b> (경음화).','시 앞에는 고유어 수를 써요. 5~9시는 시가 <b>[씨]</b>로 들려요(경음화).'],
+ q:['Frage {i} von {n}','{i} / {n}번'], next:['Weiter','다음'], finish:['Ergebnis ansehen','결과 보기'],
+ right:['Richtig!','맞아요!'], wrong:['Nicht ganz.','아쉬워요.'], answer:['Richtig ist:','정답:'],
+ listen:['Hören','듣기'], slow:['Langsam','느리게'], ex:['Beispiel','예문'],
+ todayD:['Heute ist der markierte Tag. Der Wievielte ist es?','표시한 날이 오늘이에요. 며칠이에요?'], todayW:['Heute ist der markierte Tag. Welcher Wochentag ist es?','표시한 날이 오늘이에요. 무슨 요일이에요?'], todayM:['Welcher Monat steht auf dem Kalender?','달력에 무슨 월이 적혀 있어요?'],
+ clockq:['Wie spät ist es?','몇 시예요?'], hearq:['Höre den Satz und tippe die passende Uhr.','문장을 듣고 알맞은 시계를 눌러요.'],
+ again:['Nochmal spielen','다시 하기'], to_home:['Zur Startseite','처음 화면으로'], other:['Anderes Spiel','다른 게임'],
+ s3:['Super!','대단해요!'], s2:['Gut gemacht!','잘했어요!'], s1:['Weiter so!','좋아요!'], s0:['Übe noch ein bisschen.','조금 더 연습해요.'],
+ pts:['{s} von {n} beim ersten Versuch','{n}개 중 {s}개 한 번에 맞힘'],
+ order:['Tippe die Wörter in die richtige Reihenfolge.','말을 순서대로 눌러요.'], wepick:['Tippe die zwei Tage des Wochenendes (주말).','주말 이틀을 눌러요.'],
+ r_wk:['Ordne die Wochentage von Montag bis Sonntag.','월요일부터 일요일까지 순서대로.'], r_wk2:['Ordne die Wochentage wie im Kalender: von Sonntag bis Samstag.','달력처럼 일요일부터 토요일까지 순서대로.'],
+ r_m1:['Ordne die Monate 1 bis 6.','1월부터 6월까지 순서대로.'], r_m2:['Ordne die Monate 7 bis 12.','7월부터 12월까지 순서대로.'], r_we:['Welche zwei Tage sind das Wochenende?','주말은 무슨 요일이에요?'],
+ sum:['Beim Ordnen zählt, ob alles beim ersten Versuch stimmt.','한 번에 맞히면 점수를 받아요.'],
+};
+const t = (k, v) => { let s = (U[k] || [k, k])[lang === 'ko' ? 1 : 0]; if (v) for (const n in v) s = s.split('{' + n + '}').join(v[n]); return s; };
+
+/* ---------- helpers ---------- */
+const DM = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+const KDOW = ['일', '월', '화', '수', '목', '금', '토'];
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pick = (a, n) => shuffle(a).slice(0, n);
+const rnd = n => Math.random() * n | 0;
+const romLine = r => r ? '<div class="rom">' + esc(r) + '</div>' : '';
+const stars3 = n => '<span class="stars" aria-label="' + n + ' / 3">' + [0, 1, 2].map(i => i < n ? '★' : '<span class="off">★</span>').join('') + '</span>';
+const IC = {
+ back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
+ moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>',
+ sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M5 5l1.8 1.8M17.2 17.2L19 19M19 5l-1.8 1.8M6.8 17.2L5 19"/></svg>',
+ wave:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 10v4M7 6v12M11 3v18M15 7v10M19 10v4"/></svg>',
+ turtle:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16a8 7 0 0 1 16 0z"/><path d="M20 12l2-2M6 19l-1 2M18 19l1 2M2 14l2 1"/></svg>'
+};
+/* sentence helpers (display text, audio key) */
+const dowOf = i => L.dows[i];
+const sDay = n => ({ko: n + '일이에요.', key: 'dn-' + n, r: L.days[n - 1].r + '-i-e-yo'});
+const sDow = i => ({ko: L.dows[i].ko + '이에요.', key: 'ds-' + i, r: L.dows[i].r + ' ieyo'});
+const sMon = n => ({ko: n + '월이에요.', key: 'ms-' + n, r: L.months[n - 1].r + ' ieyo'});
+const sTime = (h, ap) => ({ko: (ap === 'am' ? '오전 ' : '오후 ') + h + '시예요.', key: 't-' + ap + '-' + h, read: (ap === 'am' ? '오전 ' : '오후 ') + L.hours[h - 1].w + ' 시예요.', r: (ap === 'am' ? 'ojeon ' : 'ohu ') + L.hours[h - 1].r + ' siyeyo', pron: L.hours[h - 1].pron});
+const DEHOUR = h => (h === 12 ? 12 : h);
+
+/* ---------- audio ---------- */
+let cur = null;
+function play(key, rate) {
+ try { if (cur) { cur.pause(); cur = null; } } catch (e) {}
+ const src = AUD[key]; if (!src) return;
+ const a = new Audio(src); a.preload = 'auto';
+ a.playbackRate = rate || 1; a.preservesPitch = true; a.webkitPreservesPitch = true; a.mozPreservesPitch = true;
+ cur = a; const p = a.play(); if (p && p.catch) p.catch(() => {});
+}
+
+/* ---------- pictures (SVG): calendar and digital clock ---------- */
+const K = '#3A2C22', RED = '#D9473A', BLUE = '#4F7CAC';
+function calSVG(o) {
+ const month = o.month || 1, start = o.start == null ? 6 : o.start, days = o.days || DM[month - 1], hi = o.hi, cw = 320 / 7;
+ let s = '<svg viewBox="0 0 360 304" role="img" aria-label="' + month + '월">';
+ s += '<rect x="20" y="22" width="320" height="276" rx="12" fill="#fff" stroke="' + K + '" stroke-width="2"/>';
+ s += '<rect x="20" y="22" width="320" height="42" rx="12" fill="#5B8DB8" stroke="' + K + '" stroke-width="2"/><rect x="21" y="46" width="318" height="18" fill="#5B8DB8"/><path d="M20 64H340" stroke="' + K + '" stroke-width="2"/>';
+ for (let i = 0; i < 8; i++) s += '<rect x="' + (45 + i * 38.5 - 5) + '" y="9" width="10" height="28" rx="5" fill="#2F3E55"/>';
+ s += '<text x="180" y="52" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">' + month + '월</text>';
+ if (o.cm) s += '<ellipse cx="180" cy="44" rx="36" ry="19" fill="none" stroke="' + RED + '" stroke-width="3"/>';
+ for (let c = 0; c < 7; c++) s += '<text x="' + (20 + (c + .5) * cw).toFixed(1) + '" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="' + (c === 0 ? RED : c === 6 ? BLUE : '#6B5F56') + '">' + KDOW[c] + '</text>';
+ for (let d = 1; d <= days; d++) {
+  const idx = start + d - 1, c = idx % 7, r = idx / 7 | 0, x = 20 + (c + .5) * cw, y = 92 + r * 33;
+  if (d === hi) s += '<circle cx="' + x.toFixed(1) + '" cy="' + (y + 16) + '" r="15" fill="rgba(217,71,58,.12)" stroke="' + RED + '" stroke-width="3"/>';
+  s += '<text x="' + x.toFixed(1) + '" y="' + (y + 21) + '" text-anchor="middle" font-size="15" font-weight="' + (d === hi ? 700 : 500) + '" fill="' + (c === 0 ? RED : c === 6 ? BLUE : '#2B2420') + '">' + d + '</text>';
+ }
+ if (o.wk) [0, 6].forEach(c => { s += '<rect x="' + (20 + c * cw + 2).toFixed(1) + '" y="70" width="' + (cw - 4).toFixed(1) + '" height="222" rx="5" fill="none" stroke="' + RED + '" stroke-width="2.5"/>'; });
+ return s + '</svg>';
+}
+const SEG = {0:'abcdef',1:'bc',2:'abged',3:'abgcd',4:'fgbc',5:'afgcd',6:'afgedc',7:'abc',8:'abcdefg',9:'abcdfg'};
+function digit(x, y, ch) {
+ const w = 36, h = 72, th = 7, on = SEG[ch] || '', P = {a:[x+4,y,w-8,th], g:[x+4,y+h/2-th/2,w-8,th], d:[x+4,y+h-th,w-8,th], f:[x,y+4,th,h/2-6], b:[x+w-th,y+4,th,h/2-6], e:[x,y+h/2+2,th,h/2-6], c:[x+w-th,y+h/2+2,th,h/2-6]};
+ return 'abcdefg'.split('').map(k => '<rect x="' + P[k][0] + '" y="' + P[k][1] + '" width="' + P[k][2] + '" height="' + P[k][3] + '" rx="2.5" fill="' + (on.includes(k) ? '#F4F4F4' : '#2E2E2E') + '"/>').join('');
+}
+function clockSVG(h, ap) {
+ const hh = String(h).padStart(2, '0');
+ let s = '<svg viewBox="0 0 360 170" role="img" aria-label="' + (ap === 'am' ? 'AM ' : 'PM ') + h + ':00">';
+ s += '<rect x="6" y="6" width="348" height="158" rx="24" fill="#3C8F93" stroke="' + K + '" stroke-width="3"/><rect x="22" y="22" width="316" height="126" rx="12" fill="#161616"/>';
+ s += '<text x="40" y="68" font-size="26" font-weight="700" fill="#fff">' + (ap === 'am' ? 'AM' : 'PM') + '</text>';
+ s += digit(96, 49, hh[0]) + digit(142, 49, hh[1]) + '<rect x="188" y="69" width="8" height="8" fill="#F4F4F4"/><rect x="188" y="93" width="8" height="8" fill="#F4F4F4"/>' + digit(206, 49, '0') + digit(252, 49, '0');
+ return s + '</svg>';
+}
+function bubbleSVG() {
+ return '<svg viewBox="0 0 360 200"><path d="M60 30 H300 Q320 30 320 50 V120 Q320 140 300 140 H190 L150 178 L156 140 H60 Q40 140 40 120 V50 Q40 30 60 30Z" fill="#FFF4DC" stroke="' + K + '" stroke-width="3" stroke-linejoin="round"/><text x="180" y="112" text-anchor="middle" font-size="72" font-weight="700" fill="' + RED + '">?</text></svg>';
+}
+const PICS = {date: () => calSVG({month: 1, start: 6, hi: 25}), when: bubbleSVG, month: () => calSVG({month: 1, start: 6, cm: true}), day: () => calSVG({month: 1, start: 6, hi: 27}), weekend: () => calSVG({month: 1, start: 6, wk: true}), am: () => clockSVG(11, 'am'), pm: () => clockSVG(5, 'pm')};
+
+/* ---------- views ---------- */
+const app = document.getElementById('app'), hdr = document.getElementById('hdr');
+let view = 'home', G = null;
+function viewTitle() { return view === 'learn' ? t('learn') : view === 'g1' ? t('g1') : view === 'g2' ? t('g2') : view === 'g3' ? t('g3') : view === 'res' ? t('g' + G.k.slice(1)) : t('h1'); }
+function header() {
+ const home = view === 'home';
+ hdr.innerHTML = '<header class="top"><div class="hrow">'
+  + (home ? '<a class="icon" href="../index.html" aria-label="' + t('back') + '">' + IC.back + '</a>' : '<button class="icon" data-a="home" aria-label="' + t('home') + '">' + IC.back + '</button>')
+  + '<div class="ht"><div class="ov">' + t('ov') + '</div><div class="tt">' + (home ? t('h1') : esc(viewTitle())) + '</div></div>'
+  + '<button class="icon az" data-a="size" aria-label="Text size">Aa' + (zi ? '<i>' + '+'.repeat(zi) + '</i>' : '') + '</button>'
+  + '<button class="icon" data-a="look" aria-label="Dark mode">' + (ROOT.dataset.look === 'night' ? IC.sun : IC.moon) + '</button>'
+  + '<button class="lg" data-a="lang" aria-label="Language">' + (lang === 'ko' ? 'DE' : '한') + '</button>'
+  + '</div></header>';
+}
+const pbtn = (key, label, rate, icon) => '<button class="pbtn s" data-a="play" data-k="' + key + '"' + (rate ? ' data-r="' + rate + '"' : '') + '>' + (icon || IC.wave) + label + '</button>';
+function vHome() {
+ const gm = (k, n) => '<button class="big" data-a="start" data-k="' + k + '"><span class="num">' + n + '</span><span class="bd"><span class="k">' + t(k) + '</span><span class="s">' + t(k + 's') + '</span></span>' + stars3(stars[k] || 0) + '</button>';
+ return '<h1>' + t('h1') + '<small>' + (lang === 'ko' ? 'Wann ist es?' : '날짜와 시간') + '</small></h1><p class="lead">' + t('lead') + '</p>'
+  + '<button class="big pri" data-a="learn"><span class="num">📖</span><span class="bd"><span class="k">' + t('learn') + '</span><span class="s">' + t('learns') + '</span></span></button>'
+  + gm('g1', '①') + gm('g2', '②') + gm('g3', '③')
+  + '<div class="pills"><button class="romrow" data-a="rom" aria-pressed="' + showRom + '"><span class="sw' + (showRom ? ' on' : '') + '"></span><span>' + t('rom') + '</span></button></div>'
+  + '<p class="foot">' + t('foot') + '</p>';
+}
+function vLearn() {
+ const vcard = v => '<div class="card wcard"><div class="scene pic">' + PICS[v.k]() + '</div><div class="wk">' + v.ko + '</div><div class="wde">' + v.de + '</div>'
+  + '<div class="ex">' + esc(v.ex) + '</div><div class="note">' + esc(v.exde) + '</div>' + (v.note ? '<div class="pron">' + esc(v.note) + '</div>' : '')
+  + '<div class="acts"><button class="pbtn" data-a="play" data-k="v-' + v.k + '">' + IC.wave + v.ko + '</button><button class="pbtn" data-a="play" data-k="vx-' + v.k + '">' + IC.wave + t('ex') + '</button><button class="pbtn" data-a="play" data-k="vx-' + v.k + '" data-r=".75">' + IC.turtle + t('slow') + '</button></div></div>';
+ const ecard = e => '<div class="card"><div class="ex"><b>' + esc(e.q) + '</b></div><div class="note">' + esc(e.qde) + '</div><div class="acts" style="margin:6px 0 10px">' + pbtn('e-' + e.k, t('listen')) + '</div>'
+  + '<div class="ex">→ ' + esc(e.a) + '</div><div class="note">' + esc(e.ade) + '</div><div class="acts" style="margin-top:6px">' + pbtn('e-' + e.k + '-a', t('listen')) + '</div>' + (e.note ? '<div class="pron" style="margin:8px 0 0">' + esc(e.note) + '</div>' : '') + '</div>';
+ const dtile = (d, i) => '<button class="tile" data-a="play" data-k="dw-' + i + '"><span class="tk">' + d.ko + '</span><span class="td">' + d.de + '</span>' + (d.pron ? '<span class="pron" style="margin:0">' + d.pron + '</span>' : '') + '<span class="td" style="opacity:.8">' + d.ini + ' = ' + d.el + '</span><span class="rom">' + d.r + '</span></button>';
+ const mtile = m => '<button class="tile sm" data-a="play" data-k="mw-' + m.n + '"><span class="tk">' + m.ko + '</span><span class="td">' + m.de + '</span>' + (m.pron ? '<span class="pron" style="margin:0">' + m.pron + '</span>' : '') + '<span class="rom">' + m.r + '</span></button>';
+ const ntile = d => '<button class="tile xs" data-a="play" data-k="dd-' + d.n + '"><span class="tk">' + d.ko + '</span><span class="rom">' + d.r + '</span></button>';
+ const htile = h => '<button class="tile sm" data-a="play" data-k="h-' + h.n + '"><span class="tk">' + h.n + '시</span><span class="td">' + h.w + ' 시</span>' + (h.pron ? '<span class="pron" style="margin:0">' + h.pron + '</span>' : '') + '<span class="rom">' + h.r + ' si</span></button>';
+ return '<h1>' + t('learn') + '</h1>'
+  + '<div class="card"><h2 style="margin-top:0">' + t('how') + '</h2><div class="how"><b class="a">며칠</b><span>→</span><b class="b">25일</b><span>이에요.</span></div><div class="how"><b class="a">무슨 요일</b><span>→</span><b class="b">토요일</b><span>이에요.</span></div><div class="how"><b class="a">몇 시</b><span>→</span><b class="c">오전 11시</b><span>예요.</span></div>'
+  + [1, 2, 3, 4, 5].map(i => '<p class="note">' + t('how' + i) + '</p>').join('') + '</div>'
+  + '<h2>' + t('vocH') + '</h2>' + L.vocab.map(vcard).join('')
+  + '<h2>' + t('exH') + '</h2>' + L.exprs.map(ecard).join('')
+  + '<h2>' + t('dowH') + '</h2><p class="note">' + t('elnote') + '</p><div class="objs">' + L.dows.map(dtile).join('') + '</div><div class="acts" style="margin-top:10px">' + pbtn('l-dow2', t('listen')) + '</div>'
+  + '<h2>' + t('monH') + '</h2><div class="objs">' + L.months.map(mtile).join('') + '</div><div class="acts" style="margin-top:10px">' + pbtn('l-m1', '1–6월') + pbtn('l-m2', '7–12월') + '</div>'
+  + '<h2>' + t('dayH') + '</h2><div class="objs small">' + L.days.map(ntile).join('') + '</div>'
+  + '<h2>' + t('timeH') + '</h2><p class="note">' + t('timenote') + '</p><div class="objs">' + L.hours.map(htile).join('') + '</div>'
+  + '<button class="cta" data-a="home">' + t('to_home') + '</button>';
+}
+function hudHTML() { return '<div class="hud"><span>' + t('q', {i: Math.min(G.i + 1, G.n), n: G.n}) + '</span><div class="bar"><i style="width:' + (G.i / G.n * 100) + '%"></i></div><span>★ ' + G.score + '</span></div>'; }
+function fbBox(cls, title, s, de, extra) {
+ return '<div class="fb ' + cls + '"><div class="t">' + title + '</div><div class="ex">' + esc(s.ko) + '</div>' + romLine(s.r) + (extra ? '<div class="pron" style="margin:2px 0">' + extra + '</div>' : '') + (de ? '<div class="note">' + esc(de) + '</div>' : '')
+  + '<div class="acts" style="margin-top:8px">' + pbtn(s.key, t('listen')) + pbtn(s.key, t('slow'), '.75', IC.turtle) + '</div></div>';
+}
+/* ---- game 1: calendar ---- */
+function genQ1(type) {
+ const month = 1 + rnd(12), days = DM[month - 1], start = rnd(7);
+ if (type === 'month') {
+  const opts = shuffle([month].concat(pick([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter(x => x !== month), 3)));
+  return {type, month, start, days, correct: month, opts: opts.map(n => ({id: n, s: sMon(n)})), cal: {month, start, days, cm: true}, q: '몇 월이에요?', qkey: 'e-month', hint: t('todayM'),
+   de: n => n + '월 = ' + L.months[n - 1].de};
+ }
+ const day = 1 + rnd(days), dow = (start + day - 1) % 7;
+ const cal = {month, start, days, hi: day};
+ if (type === 'date') {
+  const near = [day - 1, day + 1, day - 7, day + 7, day - 2, day + 2, day + 10, day - 10].filter(x => x >= 1 && x <= days && x !== day);
+  const opts = shuffle([day].concat(pick(near, 3)));
+  return {type, month, start, days, correct: day, opts: opts.map(n => ({id: n, s: sDay(n)})), cal, q: '오늘이 며칠이에요?', qkey: 'e-today-date', hint: t('todayD'), de: n => n + '일 = der ' + n + '.'};
+ }
+ const opts = shuffle([dow].concat(pick([0, 1, 2, 3, 4, 5, 6].filter(x => x !== dow), 3)));
+ return {type, month, start, days, correct: dow, opts: opts.map(n => ({id: n, s: sDow(n)})), cal, q: '오늘이 무슨 요일이에요?', qkey: 'e-today-dow', hint: t('todayW'), de: n => L.dows[n].ko + ' = ' + L.dows[n].de};
+}
+function vG1() {
+ const q = G.q, done = G.st === 'done';
+ const btns = q.opts.map(o => { let c = ''; if (done) { if (o.id === q.correct) c = ' ok'; else if (o.id === G.pickId) c = ' bad'; } return '<button class="opt wide' + c + '" data-a="pick" data-id="' + o.id + '"' + (done ? ' disabled' : '') + '><span class="ko">' + o.s.ko + '</span>' + romLine(o.s.r) + '</button>'; }).join('');
+ const corr = q.opts.find(o => o.id === q.correct).s;
+ const fb = done ? fbBox(G.pickId === q.correct ? 'ok' : 'bad', G.pickId === q.correct ? t('right') : t('wrong') + ' ' + t('answer'), corr, q.de(q.correct)) + '<button class="cta" data-a="next">' + (G.i + 1 >= G.n ? t('finish') : t('next')) + '</button>' : '';
+ return hudHTML() + '<div class="scene pic">' + calSVG(q.cal) + '</div><div class="q">' + q.q + '</div><div class="qde">' + q.hint + '</div><div class="opts">' + btns + '</div>' + fb;
+}
+/* ---- game 2: clock ---- */
+function genQ2(mode) {
+ const h = 1 + rnd(12), ap = rnd(2) ? 'am' : 'pm', other = ap === 'am' ? 'pm' : 'am';
+ const hs = n => pick([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter(x => x !== h), n);
+ const o = shuffle([[h, ap], [h, other], [hs(2)[0], ap], [hs(2)[1], ap]].filter((v, i, a) => a.findIndex(w => w[0] === v[0] && w[1] === v[1]) === i));
+ while (o.length < 4) { const x = [1 + rnd(12), rnd(2) ? 'am' : 'pm']; if (!o.some(w => w[0] === x[0] && w[1] === x[1])) o.push(x); }
+ return {mode, h, ap, opts: shuffle(o).map(v => ({h: v[0], ap: v[1], s: sTime(v[0], v[1])})), correct: sTime(h, ap)};
+}
+function vG2() {
+ const q = G.q, done = G.st === 'done', c = q.correct;
+ const isRight = G.pickId === 'ok';
+ let body;
+ if (q.mode === 'read') {
+  body = '<div class="scene pic">' + clockSVG(q.h, q.ap) + '</div><div class="q">몇 시예요?</div><div class="qde">' + t('clockq') + '</div><div class="opts">'
+   + q.opts.map(o => { const id = o.h + o.ap; let cl = ''; if (done) { if (id === q.h + q.ap) cl = ' ok'; else if (id === G.pickId) cl = ' bad'; } return '<button class="opt wide' + cl + '" data-a="pick" data-id="' + id + '"' + (done ? ' disabled' : '') + '><span class="ko">' + o.s.ko + '</span>' + romLine(o.s.r) + '</button>'; }).join('') + '</div>';
+ } else {
+  body = '<div class="listen"><button class="pbtn big2" data-a="play" data-k="' + c.key + '">' + IC.wave + t('listen') + '</button>' + pbtn(c.key, t('slow'), '.75', IC.turtle) + '</div><p class="qde" style="text-align:center">' + t('hearq') + '</p><div class="opts clocks">'
+   + q.opts.map(o => { const id = o.h + o.ap; let cl = ''; if (done) { if (id === q.h + q.ap) cl = ' ok'; else if (id === G.pickId) cl = ' bad'; } return '<button class="opt clockbtn' + cl + '" data-a="pick" data-id="' + id + '"' + (done ? ' disabled' : '') + '>' + clockSVG(o.h, o.ap) + '</button>'; }).join('') + '</div>';
+ }
+ const ok = G.pickId === q.h + q.ap;
+ const fb = done ? fbBox(ok ? 'ok' : 'bad', ok ? t('right') : t('wrong') + ' ' + t('answer'), c, (c.read || '').replace(/예요\.$/, '예요.') + ' · ' + (q.ap === 'am' ? 'Vormittag' : 'Nachmittag') + ', ' + (q.ap === 'am' ? q.h : (q.h === 12 ? 12 : q.h + 12)) + ' Uhr', c.pron ? c.pron : '') + '<button class="cta" data-a="next">' + (G.i + 1 >= G.n ? t('finish') : t('next')) + '</button>' : '';
+ return hudHTML() + body + fb;
+}
+/* ---- game 3: order ---- */
+function roundsC() {
+ const D = L.dows, mon = [1, 2, 3, 4, 5, 6, 0];
+ const W = ids => ids.map(i => ({id: 'd' + i, ko: D[i].ko}));
+ const M = (a, b) => { const r = []; for (let n = a; n <= b; n++) r.push({id: 'm' + n, ko: n + '월'}); return r; };
+ return [
+  {k: 'wk', tx: 'r_wk', target: W(mon), aud: 'l-dow'},
+  {k: 'm1', tx: 'r_m1', target: M(1, 6), aud: 'l-m1'},
+  {k: 'we', tx: 'r_we', target: W([6, 0]), set: true, aud: 'e-weekend2', pool: W([0, 1, 2, 3, 4, 5, 6])},
+  {k: 'm2', tx: 'r_m2', target: M(7, 12), aud: 'l-m2'},
+  {k: 'wk2', tx: 'r_wk2', target: W([0, 1, 2, 3, 4, 5, 6]), aud: 'l-dow2'},
+ ];
+}
+function vG3() {
+ const r = G.rounds[G.i], done = G.st === 'done';
+ if (!G.slots) { G.slots = r.target.map(() => null); G.chips = shuffle(r.pool || r.target); }
+ const slot = i => { const c = G.slots[i]; const ch = c ? G.chips.find(x => x.id === c) : null; let cls = 'slot' + (ch ? ' f' : ''); if (G.bad && G.bad.includes(i)) cls += ' bad'; if (done) cls += ' ok'; return '<button class="' + cls + '" data-a="slot" data-i="' + i + '">' + (ch ? ch.ko : '<span class="ph">' + (r.set ? '?' : i + 1) + '</span>') + '</button>'; };
+ const line = r.target.map((x, i) => slot(i)).join('');
+ const bank = G.chips.map(c => '<button class="chip' + (G.slots.includes(c.id) ? ' used' : '') + '" data-a="chip" data-c="' + c.id + '">' + c.ko + '</button>').join('');
+ const msg = done ? '<div class="fb ok"><div class="t">' + t('right') + '</div><div class="acts">' + pbtn(r.aud, t('listen')) + '</div></div><button class="cta" data-a="next">' + (G.i + 1 >= G.n ? t('finish') : t('next')) + '</button>' : '<div class="bank">' + bank + '</div><p class="msg">' + (G.msg || '') + '</p>';
+ return hudHTML() + '<div class="card" style="margin-top:6px"><div class="q" style="margin-top:0;font-size:calc(21px*var(--z))">' + t(r.tx) + '</div><p class="note">' + (r.set ? t('wepick') : t('order')) + '</p></div><div class="sent seq">' + line + '</div>' + msg;
+}
+function vRes() {
+ const pct = G.score / G.n, n = pct >= .9 ? 3 : pct >= .7 ? 2 : pct >= .5 ? 1 : 0;
+ return '<div class="res">' + stars3(n) + '<div class="sc">' + t('s' + n) + '</div><p class="lead">' + t('pts', {s: G.score, n: G.n}) + '</p></div>'
+  + '<button class="cta" data-a="start" data-k="' + G.k + '">' + t('again') + '</button><button class="cta alt" data-a="other">' + t('other') + '</button><button class="cta alt" data-a="home">' + t('to_home') + '</button>';
+}
+function render(keep) {
+ header(); app.className = 'wrap' + (showRom ? ' showrom' : '');
+ app.innerHTML = view === 'home' ? vHome() : view === 'learn' ? vLearn() : view === 'g1' ? vG1() : view === 'g2' ? vG2() : view === 'g3' ? vG3() : vRes();
+ if (!keep) window.scrollTo(0, 0);
+}
+/* ---------- game flow ---------- */
+function newGame(k) {
+ if (k === 'g1') { const ty = shuffle(['date', 'date', 'date', 'date', 'dow', 'dow', 'dow', 'dow', 'month', 'month']); const g = {k, n: 10, i: 0, score: 0, types: ty, st: 'ask'}; g.q = genQ1(ty[0]); return g; }
+ if (k === 'g2') { const md = shuffle(['read', 'read', 'read', 'read', 'read', 'read', 'listen', 'listen', 'listen', 'listen']); const g = {k, n: 10, i: 0, score: 0, modes: md, st: 'ask'}; g.q = genQ2(md[0]); return g; }
+ const g = {k, n: 5, i: 0, score: 0, rounds: roundsC(), st: 'ask', slots: null, mistakes: 0}; return g;
+}
+function afterShow() { if (!G) return; if (view === 'g2' && G.q && G.q.mode === 'listen' && G.st === 'ask') play(G.q.correct.key); }
+function finishGame() {
+ const pct = G.score / G.n, n = pct >= .9 ? 3 : pct >= .7 ? 2 : pct >= .5 ? 1 : 0;
+ if (n > (stars[G.k] || 0)) { stars[G.k] = n; LS.set(SK, stars); }
+ view = 'res'; render();
+}
+function nextRound() {
+ G.i++; if (G.i >= G.n) return finishGame();
+ G.st = 'ask'; G.pickId = null; G.msg = ''; G.bad = null; G.mistakes = 0; G.slots = null;
+ if (G.k === 'g1') G.q = genQ1(G.types[G.i]); else if (G.k === 'g2') G.q = genQ2(G.modes[G.i]);
+ render(); afterShow();
+}
+document.addEventListener('click', e => {
+ const b = e.target.closest('[data-a]'); if (!b) return;
+ const a = b.dataset.a;
+ if (a === 'play') return play(b.dataset.k, parseFloat(b.dataset.r) || 1);
+ if (a === 'lang') { lang = lang === 'ko' ? XL : 'ko'; LS.set('kwt:lang', lang); return render(true); }
+ if (a === 'size') { zi = (zi + 1) % ZL.length; LS.set('kwt:zi', zi); ROOT.style.setProperty('--z', ZL[zi]); return header(); }
+ if (a === 'look') { const n = ROOT.dataset.look === 'night'; if (n) delete ROOT.dataset.look; else ROOT.dataset.look = 'night'; LS.set('kwt:look', n ? 'day' : 'night'); return header(); }
+ if (a === 'rom') { showRom = !showRom; LS.set('kwt:rom', showRom); return render(true); }
+ if (a === 'home' || a === 'other') { view = 'home'; G = null; return render(); }
+ if (a === 'learn') { view = 'learn'; return render(); }
+ if (a === 'start') { G = newGame(b.dataset.k); view = G.k; render(); return afterShow(); }
+ if (a === 'next') return nextRound();
+ if (a === 'pick' && G.st === 'ask') {
+  G.pickId = b.dataset.id; G.st = 'done';
+  let ok, key;
+  if (G.k === 'g1') { ok = String(G.pickId) === String(G.q.correct); key = G.q.opts.find(o => o.id === G.q.correct).s.key; }
+  else { ok = G.pickId === G.q.h + G.q.ap; key = G.q.correct.key; }
+  if (ok) G.score++;
+  render(true); play(key); return;
+ }
+ if (a === 'chip') {
+  const r = G.rounds[G.i], i = G.slots.indexOf(null); if (i < 0 || G.slots.includes(b.dataset.c) || G.st === 'done') return;
+  G.slots[i] = b.dataset.c; G.bad = null; G.msg = '';
+  if (G.slots.every(x => x)) {
+   const bad = [];
+   if (r.set) { const want = r.target.map(x => x.id); G.slots.forEach((s, j) => { if (!want.includes(s)) bad.push(j); }); }
+   else r.target.forEach((tk, j) => { if (G.slots[j] !== tk.id) bad.push(j); });
+   if (!bad.length) { if (G.mistakes === 0) G.score++; G.st = 'done'; render(true); play(r.aud); return; }
+   G.mistakes++; G.bad = bad; render(true);
+   setTimeout(() => { if (!G || G.st === 'done') return; bad.forEach(j => G.slots[j] = null); G.bad = null; G.msg = t('wrong') + ' ' + t('order'); render(true); }, 1100);
+   return;
+  }
+  return render(true);
+ }
+ if (a === 'slot') { const i = +b.dataset.i; if (G.st === 'done' || G.bad) return; G.slots[i] = null; return render(true); }
+});
+render();
+</script>
+</body>
+</html>
