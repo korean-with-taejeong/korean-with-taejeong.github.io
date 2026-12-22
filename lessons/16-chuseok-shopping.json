@@ -1,0 +1,968 @@
+{
+ "id": "16-chuseok-shopping",
+ "num": {
+  "en": "Lesson 16",
+  "de": "Lektion 16",
+  "ko": "16과"
+ },
+ "title": {
+  "en": "Shopping for Chuseok",
+  "de": "Einkaufen für Chuseok",
+  "ko": "추석 장보기"
+ },
+ "level": "A2",
+ "xl": "de",
+ "voice": "Danbi",
+ "model": "eleven_v4",
+ "focus": {
+  "de": "-(으)러 가다 · 장을 보다 · N을 맞아 · -(으)ㄴ/는데 · 할인을 받다 · 8,000원 [팔처 눤] · 10% [십 퍼센트]",
+  "ko": "-(으)러 가다 · 장을 보다 · N을 맞아 · -(으)ㄴ/는데 · 할인을 받다 · 8,000원 [팔처 눤] · 10% [십 퍼센트]"
+ },
+ "audio": "audio/16-chuseok-shopping.mp3",
+ "text": "추석을 맞아 마트에 장을 보러 갔어요. 양념은 간장을 사고 식재료는 돼지고기를 샀어요. 간장은 8,000원인데 10%를 할인 받았어요.",
+ "words": [
+  {
+   "t": "추석을",
+   "s": 0.02,
+   "e": 0.48,
+   "p": "추서글",
+   "tags": [
+    "연음"
+   ],
+   "r": "chuseogeul"
+  },
+  {
+   "t": "맞아",
+   "s": 0.48,
+   "e": 1.0,
+   "p": "마자",
+   "tags": [
+    "연음"
+   ],
+   "r": "maja"
+  },
+  {
+   "t": "마트에",
+   "s": 1.02,
+   "e": 1.52,
+   "r": "mateue"
+  },
+  {
+   "t": "장을",
+   "s": 1.53,
+   "e": 1.9,
+   "r": "jangeul",
+   "f": 1
+  },
+  {
+   "t": "보러",
+   "s": 1.9,
+   "e": 2.12,
+   "r": "boreo"
+  },
+  {
+   "t": "갔어요.",
+   "s": 2.13,
+   "e": 2.68,
+   "p": "가써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "gasseoyo"
+  },
+  {
+   "t": "양념은",
+   "s": 3.21,
+   "e": 3.86,
+   "p": "양녀믄",
+   "tags": [
+    "연음"
+   ],
+   "r": "yangnyeomeun",
+   "f": 1
+  },
+  {
+   "t": "간장을",
+   "s": 3.87,
+   "e": 4.42,
+   "r": "ganjangeul"
+  },
+  {
+   "t": "사고",
+   "s": 4.43,
+   "e": 4.88,
+   "r": "sago"
+  },
+  {
+   "t": "식재료는",
+   "s": 5.14,
+   "e": 5.9,
+   "p": "식째료는",
+   "tags": [
+    "경음화"
+   ],
+   "r": "sikjjaeryoneun",
+   "f": 1
+  },
+  {
+   "t": "돼지고기를",
+   "s": 5.94,
+   "e": 6.62,
+   "r": "dwaejigogireul"
+  },
+  {
+   "t": "샀어요.",
+   "s": 6.62,
+   "e": 7.1,
+   "p": "사써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "sasseoyo"
+  },
+  {
+   "t": "간장은",
+   "s": 7.69,
+   "e": 8.29,
+   "r": "ganjangeun"
+  },
+  {
+   "t": "8,000원인데",
+   "s": 8.31,
+   "e": 9.18,
+   "p": "팔처 눠닌데",
+   "tags": [
+    "연음"
+   ],
+   "r": "palcheo nwoninde",
+   "f": 1
+  },
+  {
+   "t": "10%를",
+   "s": 9.37,
+   "e": 10.19,
+   "p": "십 퍼센트를",
+   "r": "sip peosenteureul",
+   "f": 1
+  },
+  {
+   "t": "할인",
+   "s": 10.19,
+   "e": 10.47,
+   "p": "하린",
+   "tags": [
+    "연음"
+   ],
+   "r": "harin"
+  },
+  {
+   "t": "받았어요.",
+   "s": 10.47,
+   "e": 11.07,
+   "p": "바다써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "badasseoyo"
+  }
+ ],
+ "segs": [
+  {
+   "w": [
+    0,
+    1
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    0.0,
+    1.01
+   ]
+  },
+  {
+   "w": [
+    2,
+    5
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    1.01,
+    2.74
+   ]
+  },
+  {
+   "w": [
+    6,
+    8
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    3.19,
+    4.92
+   ]
+  },
+  {
+   "w": [
+    9,
+    11
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    5.11,
+    7.14
+   ]
+  },
+  {
+   "w": [
+    12,
+    13
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    7.67,
+    9.22
+   ]
+  },
+  {
+   "w": [
+    14,
+    16
+   ],
+   "tone": "↘",
+   "pause": "",
+   "t": [
+    9.35,
+    11.14
+   ]
+  }
+ ],
+ "paras": [
+  {
+   "id": "a",
+   "key": "A",
+   "title": {
+    "de": "Einkaufen vor Chuseok",
+    "ko": "추석을 맞아 장보기"
+   },
+   "segs": [
+    0,
+    1
+   ],
+   "chunks": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "tr": {
+    "de": "Zu Chuseok bin ich in den Supermarkt gegangen, um Lebensmittel einzukaufen.",
+    "ko": "Zu Chuseok bin ich in den Supermarkt gegangen, um Lebensmittel einzukaufen."
+   },
+   "items": [
+    [
+     "발음 변화",
+     0,
+     0,
+     {
+      "de": "추석을 → [추서글]: ㄱ rutscht zu 을 (연음).",
+      "ko": "ㄱ이 넘어가요(연음) → [추서글]."
+     }
+    ],
+    [
+     "소리",
+     0,
+     0,
+     {
+      "de": "추석: ㅊ mit Luftstoß. 석 mit ㅓ – Mund offen, Lippen nicht rund (nicht ㅗ).",
+      "ko": "\"추\"는 거센소리 ㅊ, \"석\"은 ㅓ(ㅗ 아님)."
+     }
+    ],
+    [
+     "발음 변화",
+     0,
+     1,
+     {
+      "de": "맞아 → [마자]: ㅈ rutscht zu 아 (연음).",
+      "ko": "ㅈ이 넘어가요(연음) → [마자]."
+     }
+    ],
+    [
+     "억양",
+     0,
+     "@t",
+     {
+      "de": "추석을 맞아 – der Anlass. Die Stimme geht bei 맞아 hoch, dann geht es ohne Pause weiter →.",
+      "ko": "\"추석을 맞아\"에서 끝을 올리고 쉬지 않고 이어요 →."
+     }
+    ],
+    [
+     "소리",
+     1,
+     2,
+     {
+      "de": "마트에: drei Silben, 마-트-에. 트 mit ㅡ – Lippen breit, nicht rund (kein „u“). Vor ㅌ ist es ganz kurz still; das gehört zum ㅌ und ist keine Pause.",
+      "ko": "\"트\"는 ㅡ(ㅜ 아님). ㅌ 앞의 짧은 조용함은 쉼이 아니라 ㅌ 소리예요."
+     }
+    ],
+    [
+     "강조",
+     1,
+     3,
+     {
+      "de": "Neue Information: Wozu in den Supermarkt? Zum Einkaufen (장을 보러). Koreanisch hat keine Wortbetonung – fett markiert ist nur die neue Information.",
+      "ko": "새 정보: 왜 갔어요? \"장을 보러\". 한국어에는 단어 강세가 없어서, 굵은 글씨는 새 정보만 표시해요."
+     }
+    ],
+    [
+     "소리",
+     1,
+     4,
+     {
+      "de": "보러: erst ㅗ (Lippen rund), dann ㅓ (Lippen locker, Mund offen).",
+      "ko": "\"보\"는 ㅗ, \"러\"는 ㅓ. 입 모양이 달라요."
+     }
+    ],
+    [
+     "발음 변화",
+     1,
+     5,
+     {
+      "de": "갔어요 → [가써요]: ㅆ rutscht zu 어 (연음). Das ㅆ ist scharf und gespannt.",
+      "ko": "ㅆ이 넘어가요(연음) → [가써요]."
+     }
+    ],
+    [
+     "억양",
+     1,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt bei 갔어요 ↘. Ganz am Ende klingt Danbi wieder ein kleines bisschen höher – das ist nur freundlich, keine Frage.",
+      "ko": "평서문: \"갔어요\"에서 내려요 ↘. 맨 끝이 아주 조금 올라가는 것은 부드러운 말투예요. 질문이 아니에요."
+     }
+    ],
+    [
+     "쉼",
+     1,
+     "@p",
+     {
+      "de": "Lange Pause (||) zwischen den Sätzen – etwa 0,5 Sekunden.",
+      "ko": "문장 사이에서 길게 쉬어요 (||). 약 0.5초."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "추석을 맞아 → 마트에 장을 보러 갔어요 ↘ ||",
+      "ko": "추석을 맞아 → 마트에 장을 보러 갔어요 ↘ ||"
+     },
+     {
+      "de": "Erst der Anlass, dann wohin und wozu. Im Satz keine Pause, erst am Ende fällt die Stimme.",
+      "ko": "먼저 이유(추석), 다음에 어디에·왜. 문장 안에서는 쉬지 않고 끝에서만 내려요."
+     }
+    ],
+    [
+     {
+      "de": "[추서글] · [마자] · [가써요]",
+      "ko": "[추서글] · [마자] · [가써요]"
+     },
+     {
+      "de": "Dreimal Bindung (연음): Der Endkonsonant rutscht zum nächsten Vokal.",
+      "ko": "세 번 모두 연음: 받침이 다음 모음으로 넘어가요."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "★ N을/를 맞아",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "zu / anlässlich N",
+      "ko": "어떤 날이 되어서"
+     },
+     "note": {
+      "de": "맞다 heißt hier „(einen Tag) begrüßen, empfangen“. 추석을 맞아 = zu Chuseok. Genauso: 새해를 맞아 (zum neuen Jahr), 생일을 맞아 (zum Geburtstag). Klingt eher schriftlich, wie in einem Text oder in der Werbung. Im Gespräch einfacher: 추석이라서 (weil Chuseok ist).",
+      "ko": "새해를 맞아, 생일을 맞아. 글이나 광고에서 많이 써요. 말할 때: 추석이라서."
+     },
+     "s": 0
+    },
+    {
+     "de": "★ 장을 보다",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "(Lebensmittel) einkaufen",
+      "ko": "마트나 시장에서 먹을 것을 사다"
+     },
+     "note": {
+      "de": "장 = Markt, wörtlich „den Markt sehen“. Nur für den Einkauf von Lebensmitteln und Dingen für den Haushalt: 마트에서 장을 봤어요. Für Kleidung usw. sagt man 쇼핑하다.",
+      "ko": "마트에서 장을 봤어요. 옷을 살 때는 \"쇼핑하다\"."
+     },
+     "s": 1
+    },
+    {
+     "de": "★ -(으)러 가다",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "gehen, um … zu tun",
+      "ko": "어떤 일을 하려고 가다"
+     },
+     "note": {
+      "de": "Verbstamm + (으)러 + 가다/오다: 보다 → 보러 가요, 사다 → 사러 가요, 먹다 → 먹으러 가요. Nach Vokal und ㄹ: 러 (놀러 가요), nach anderen Konsonanten: 으러. Der Ort steht mit 에: 마트에 장을 보러 갔어요. Die Vergangenheit kommt nur an 가다: 보러 갔어요 (nicht 봤으러).",
+      "ko": "보러 가요, 먹으러 가요, 놀러 가요. 장소는 \"에\". 과거는 \"가다\"에만: 보러 갔어요."
+     },
+     "s": 1
+    },
+    {
+     "de": "추석",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "Chuseok, das koreanische Erntefest",
+      "ko": "음력 8월 15일 명절"
+     },
+     "note": {
+      "de": "Eines der größten Feste in Korea, am 15. Tag des 8. Monats im Mondkalender (September oder Oktober). Die Familie trifft sich, kocht zusammen und isst 송편 (gefüllte Reiskuchen).",
+      "ko": "음력 8월 15일. 가족이 모여서 음식을 만들고 송편을 먹어요."
+     },
+     "s": 0
+    }
+   ],
+   "checks": [
+    {
+     "de": "추석을 [추서글] und 맞아 [마자] verbunden gelesen.",
+     "ko": "[추서글], [마자]로 이어서 읽었다."
+    },
+    {
+     "de": "보러: zuerst ㅗ mit runden Lippen, dann ㅓ.",
+     "ko": "\"보러\"의 ㅗ와 ㅓ를 다르게 읽었다."
+    },
+    {
+     "de": "Den Satz ohne Pause gelesen, bei 갔어요 [가써요] ↘.",
+     "ko": "쉬지 않고 읽고 [가써요]에서 내렸다 ↘."
+    },
+    {
+     "de": "Ich kann mit -(으)러 가다 sagen, wohin ich gehe und wozu.",
+     "ko": "\"-(으)러 가다\"로 어디에 왜 가는지 말할 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "key": "B",
+   "title": {
+    "de": "Was habe ich gekauft?",
+    "ko": "무엇을 샀어요?"
+   },
+   "segs": [
+    2,
+    3
+   ],
+   "chunks": [
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "tr": {
+    "de": "Als Würzmittel habe ich Sojasoße gekauft, und an Lebensmitteln Schweinefleisch.",
+    "ko": "Als Würzmittel habe ich Sojasoße gekauft, und an Lebensmitteln Schweinefleisch."
+   },
+   "items": [
+    [
+     "발음 변화",
+     2,
+     6,
+     {
+      "de": "양념은 → [양녀믄]: ㅁ rutscht zu 은 (연음).",
+      "ko": "ㅁ이 넘어가요(연음) → [양녀믄]."
+     }
+    ],
+    [
+     "강조",
+     2,
+     6,
+     {
+      "de": "Gegensatz: 양념은 ↔ 식재료는. Mit 은/는 vergleicht man zwei Dinge: „was die Würzmittel angeht … und was die Lebensmittel angeht …“. Beide Wörter spricht Danbi hoch.",
+      "ko": "대조: 양념은 ↔ 식재료는. \"은/는\"으로 두 가지를 비교해요. 둘 다 높게 읽어요."
+     }
+    ],
+    [
+     "소리",
+     2,
+     7,
+     {
+      "de": "간장을: 간 endet mit ㄴ („n“), 장 mit ㅇ („ng“). Nicht verwechseln!",
+      "ko": "\"간\"은 받침 ㄴ, \"장\"은 받침 ㅇ. 구별하세요."
+     }
+    ],
+    [
+     "소리",
+     2,
+     8,
+     {
+      "de": "사고: normales ㅅ, weich. In 샀어요 am Ende des Satzes hörst du dagegen auch das scharfe ㅆ.",
+      "ko": "\"사고\"는 예사소리 ㅅ. \"샀어요\"의 ㅆ과 비교해 보세요."
+     }
+    ],
+    [
+     "억양",
+     2,
+     "@t",
+     {
+      "de": "-고 verbindet zwei Käufe. Bei 고 geht die Stimme deutlich hoch: Es kommt noch etwas →.",
+      "ko": "\"-고\"로 이어요. \"고\"를 높게 올려요: 말이 더 있어요 →."
+     }
+    ],
+    [
+     "쉼",
+     2,
+     "@p",
+     {
+      "de": "Kurze Pause (|) nach 사고 – etwa 0,3 Sekunden.",
+      "ko": "\"사고\" 뒤에서 짧게 쉬어요 (|). 약 0.3초."
+     }
+    ],
+    [
+     "발음 변화",
+     3,
+     9,
+     {
+      "de": "식재료는 → [식째료는]: Nach ㄱ wird ㅈ gespannt [ㅉ] (경음화). Vor ㅉ ist es ganz kurz still – 식 nicht mit einem extra „k“ loslassen.",
+      "ko": "ㄱ 뒤에서 ㅈ → [ㅉ](경음화) → [식째료는]. 받침 ㄱ을 터뜨리지 마세요."
+     }
+    ],
+    [
+     "강조",
+     3,
+     9,
+     {
+      "de": "Der zweite Teil des Gegensatzes: 식재료는.",
+      "ko": "대조의 두 번째: \"식재료는\"."
+     }
+    ],
+    [
+     "소리",
+     3,
+     10,
+     {
+      "de": "돼지고기를: 돼 klingt wie „twä“ mit wenig Luft. ㅈ und ㄱ bleiben weich (nicht ㅊ, nicht ㅋ). Vor 돼 ist es ganz kurz still, das ist keine Pause.",
+      "ko": "\"돼\"는 ㄷ(ㅌ 아님), ㅈ·ㄱ도 부드럽게. \"돼\" 앞의 짧은 조용함은 쉼이 아니에요."
+     }
+    ],
+    [
+     "발음 변화",
+     3,
+     11,
+     {
+      "de": "샀어요 → [사써요]: ㅆ rutscht zu 어 (연음).",
+      "ko": "ㅆ이 넘어가요(연음) → [사써요]."
+     }
+    ],
+    [
+     "억양",
+     3,
+     "@t",
+     {
+      "de": "Satzende: Die Stimme fällt ↘.",
+      "ko": "평서문: 끝을 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     3,
+     "@p",
+     {
+      "de": "Lange Pause (||) zwischen den Sätzen – etwa 0,6 Sekunden.",
+      "ko": "문장 사이에서 길게 쉬어요 (||). 약 0.6초."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "양념은 간장을 사고 → | 식재료는 돼지고기를 샀어요 ↘ ||",
+      "ko": "양념은 간장을 사고 → | 식재료는 돼지고기를 샀어요 ↘ ||"
+     },
+     {
+      "de": "Zwei gleich gebaute Hälften: N은 N을 사고, N는 N를 샀어요. Nach 사고 hoch und kurz Pause, am Ende tief.",
+      "ko": "똑같은 모양이 두 번: N은 N을 사고, N는 N를 샀어요. \"사고\"는 올리고 쉬고, 끝은 내려요."
+     }
+    ],
+    [
+     {
+      "de": "[식째료는]",
+      "ko": "[식째료는]"
+     },
+     {
+      "de": "Geschrieben ㅈ, gesprochen ㅉ: ㄱ + ㅈ → [ㄱㅉ] (경음화).",
+      "ko": "쓰기는 ㅈ, 말하기는 ㅉ: ㄱ + ㅈ → [ㄱㅉ]."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "N은/는 … -고 N은/는 …",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "N … und N dagegen …",
+      "ko": "두 가지를 비교해서 말하기"
+     },
+     "note": {
+      "de": "은/는 stellt zwei Dinge nebeneinander: 양념은 간장을 사고 식재료는 돼지고기를 샀어요. Genauso: 저는 커피를 마시고 친구는 차를 마셨어요. Die Vergangenheit steht nur am Ende: 사고 … 샀어요.",
+      "ko": "저는 커피를 마시고 친구는 차를 마셨어요. 과거는 문장 끝에만."
+     },
+     "s": 2
+    },
+    {
+     "de": "양념 · 간장",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "Würzmittel · Sojasoße",
+      "ko": "음식 맛을 내는 것 · 짠 검은색 양념"
+     },
+     "note": {
+      "de": "양념 = alles, womit man würzt: 간장 (Sojasoße), 소금 (Salz), 설탕 (Zucker), 고추장 (Chilipaste). 양념 heißt auch eine fertige Marinade oder Soße: 양념치킨.",
+      "ko": "간장, 소금, 설탕, 고추장. 양념치킨."
+     },
+     "s": 2
+    },
+    {
+     "de": "식재료",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "Zutaten, Lebensmittel zum Kochen",
+      "ko": "음식을 만들 때 쓰는 재료"
+     },
+     "note": {
+      "de": "식 (Essen) + 재료 (Material) = womit man kocht: 고기 (Fleisch), 채소 (Gemüse), 생선 (Fisch). Aussprache: [식째료].",
+      "ko": "고기, 채소, 생선. [식째료]."
+     },
+     "s": 3
+    },
+    {
+     "de": "돼지고기",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "Schweinefleisch",
+      "ko": "돼지의 고기"
+     },
+     "note": {
+      "de": "돼지 (Schwein) + 고기 (Fleisch). Genauso: 소고기 (Rindfleisch), 닭고기 [닥꼬기] (Hähnchenfleisch).",
+      "ko": "소고기, 닭고기 [닥꼬기]."
+     },
+     "s": 3
+    }
+   ],
+   "checks": [
+    {
+     "de": "식재료는 klang wie [식째료는] – mit gespanntem ㅉ.",
+     "ko": "[식째료는]으로 읽었다."
+    },
+    {
+     "de": "간장: ㄴ in 간 und ㅇ in 장 klar unterschieden.",
+     "ko": "\"간장\"의 받침 ㄴ과 ㅇ을 구별했다."
+    },
+    {
+     "de": "Bei 사고 hoch →, kurze Pause, dann weiter.",
+     "ko": "\"사고\"를 올리고 짧게 쉬었다."
+    },
+    {
+     "de": "Ich kann zwei Dinge mit N은 … -고 N은 … vergleichen.",
+     "ko": "\"N은 … -고 N은 …\"으로 두 가지를 말할 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "key": "C",
+   "title": {
+    "de": "Preis und Rabatt",
+    "ko": "가격과 할인"
+   },
+   "segs": [
+    4,
+    5
+   ],
+   "chunks": [
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "tr": {
+    "de": "Die Sojasoße kostet 8.000 Won, aber ich habe 10 % Rabatt bekommen.",
+    "ko": "Die Sojasoße kostet 8.000 Won, aber ich habe 10 % Rabatt bekommen."
+   },
+   "items": [
+    [
+     "억양",
+     4,
+     12,
+     {
+      "de": "간장은 – das Thema. Die Stimme bleibt oben und es geht ohne Pause weiter zum Preis.",
+      "ko": "주제 \"간장은\". 높게 두고 쉬지 않고 가격으로 이어요."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     13,
+     {
+      "de": "8,000원인데 → [팔처 눠닌데]: Man liest 팔천 원인데. ㄴ von 천 rutscht zu 원, ㄴ von 원 rutscht zu 인 (연음).",
+      "ko": "\"팔천 원인데\"로 읽어요. ㄴ이 두 번 넘어가요(연음) → [팔처 눠닌데]."
+     }
+    ],
+    [
+     "강조",
+     4,
+     13,
+     {
+      "de": "Neue Information: der Preis. Danbi spricht 팔천 sehr hoch.",
+      "ko": "새 정보: 가격. \"팔천\"을 아주 높게 읽어요."
+     }
+    ],
+    [
+     "소리",
+     4,
+     13,
+     {
+      "de": "팔천: zwei Laute mit Luftstoß, ㅍ und ㅊ. ㄹ in 팔 mit der Zunge oben halten.",
+      "ko": "거센소리 ㅍ, ㅊ. 받침 ㄹ은 혀를 위에 붙여요."
+     }
+    ],
+    [
+     "억양",
+     4,
+     "@t",
+     {
+      "de": "-ㄴ데: Die Stimme geht bei 데 hoch. Das Wichtige kommt noch →.",
+      "ko": "\"-ㄴ데\"에서 \"데\"를 올려요. 중요한 말이 뒤에 와요 →."
+     }
+    ],
+    [
+     "쉼",
+     4,
+     "@p",
+     {
+      "de": "Kurze Pause (|) nach -ㄴ데 – etwa 0,2 Sekunden.",
+      "ko": "\"-ㄴ데\" 뒤에서 짧게 쉬어요 (|). 약 0.2초."
+     }
+    ],
+    [
+     "소리",
+     5,
+     14,
+     {
+      "de": "10%를 liest man [십 퍼센트를]. Bei 십 die Lippen schließen und nicht mehr öffnen, bis das ㅍ von 퍼 kommt.",
+      "ko": "[십 퍼센트를]로 읽어요. \"십\"에서 입술을 닫고 \"퍼\"의 ㅍ에서 열어요."
+     }
+    ],
+    [
+     "강조",
+     5,
+     14,
+     {
+      "de": "Neue Information: Wie viel Rabatt? 10 %. Hier ist Danbis Stimme im ganzen Text am höchsten.",
+      "ko": "새 정보: 얼마나? \"10%\". 이 글에서 음이 가장 높아요."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     15,
+     {
+      "de": "할인 → [하린]: ㄹ rutscht zu 인 (연음) und wird ein kurzes, einmal getipptes „r“.",
+      "ko": "ㄹ이 넘어가요(연음) → [하린]."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     16,
+     {
+      "de": "받았어요 → [바다써요]: ㄷ rutscht zu 아, ㅆ rutscht zu 어 (연음).",
+      "ko": "ㄷ과 ㅆ이 넘어가요(연음) → [바다써요]."
+     }
+    ],
+    [
+     "억양",
+     5,
+     "@t",
+     {
+      "de": "Ende des Textes: Die Stimme fällt ↘.",
+      "ko": "글의 끝: 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "de": "간장은 8,000원인데 → | 10%를 할인 받았어요 ↘",
+      "ko": "간장은 8,000원인데 → | 10%를 할인 받았어요 ↘"
+     },
+     {
+      "de": "Vor -ㄴ데 steht die Hintergrundinformation (der Preis), danach das, was wichtig ist (der Rabatt).",
+      "ko": "\"-ㄴ데\" 앞은 배경(가격), 뒤는 하고 싶은 말(할인)."
+     }
+    ],
+    [
+     {
+      "de": "8,000원 = 팔천 원 · 10% = 십 퍼센트",
+      "ko": "8,000원 = 팔천 원 · 10% = 십 퍼센트"
+     },
+     {
+      "de": "Preise und Prozente liest man mit den sinokoreanischen Zahlen (일, 이, 삼 …).",
+      "ko": "가격과 퍼센트는 일, 이, 삼으로 읽어요."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "★ N인데 · -(으)ㄴ/는데",
+     "tag": {
+      "de": "Grammatik",
+      "ko": "문법"
+     },
+     "mean": {
+      "de": "… und / aber … (Hintergrund, dann das Wichtige)",
+      "ko": "배경을 먼저 말하고 이어 가기"
+     },
+     "note": {
+      "de": "Zuerst die Situation, dann das, was man sagen will. Nomen: 8,000원인데. Adjektiv: 비싼데 (teuer, aber …), 작은데. Verb: 사는데, 먹는데; auch 있는데. Vergangenheit: 샀는데. Auf Deutsch je nach Satz „und“, „aber“ oder gar nichts.",
+      "ko": "명사: 원인데 / 형용사: 비싼데, 작은데 / 동사: 사는데, 먹는데, 있는데 / 과거: 샀는데."
+     },
+     "s": 4
+    },
+    {
+     "de": "★ Preise lesen: 8,000원",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "8.000 Won = 팔천 원",
+      "ko": "가격 읽기"
+     },
+     "note": {
+      "de": "백 = 100, 천 = 1.000, 만 = 10.000. 8,000원 = 팔천 원, 1,000원 = 천 원 (ohne 일), 10,000원 = 만 원, 12,500원 = 만 이천오백 원. In Korea steht ein Komma, wo auf Deutsch ein Punkt steht. Fragen: 얼마예요?",
+      "ko": "천 원, 팔천 원, 만 원, 만 이천오백 원. 얼마예요?"
+     },
+     "s": 4
+    },
+    {
+     "de": "★ 10% = 십 퍼센트",
+     "tag": {
+      "de": "Wortschatz",
+      "ko": "어휘"
+     },
+     "mean": {
+      "de": "10 Prozent",
+      "ko": "퍼센트 읽기"
+     },
+     "note": {
+      "de": "Sinokoreanische Zahl + 퍼센트: 5% = 오 퍼센트, 20% = 이십 퍼센트, 50% = 오십 퍼센트. Im Gespräch hört man auch 프로: 십 프로.",
+      "ko": "오 퍼센트, 이십 퍼센트, 오십 퍼센트. 말할 때는 \"십 프로\"도 써요."
+     },
+     "s": 5
+    },
+    {
+     "de": "★ 할인(을) 받다",
+     "tag": {
+      "de": "Ausdruck",
+      "ko": "표현"
+     },
+     "mean": {
+      "de": "Rabatt bekommen",
+      "ko": "싸게 사다"
+     },
+     "note": {
+      "de": "할인 = Rabatt, 받다 = bekommen. 10%를 할인 받았어요 = Ich habe 10 % Rabatt bekommen. Der Laden gibt Rabatt: 할인하다 – 지금 할인해요? (Ist das gerade reduziert?) Im Geschäft steht oft 할인 oder 세일.",
+      "ko": "지금 할인해요? 가게에서는 \"할인\", \"세일\"이라고 써요."
+     },
+     "s": 5
+    }
+   ],
+   "checks": [
+    {
+     "de": "8,000원인데 als [팔처 눠닌데] gelesen, mit Luftstoß bei ㅍ und ㅊ.",
+     "ko": "[팔처 눠닌데]로 읽었다. ㅍ, ㅊ은 거센소리."
+    },
+    {
+     "de": "10%를 als [십 퍼센트를] gelesen, ㅂ nicht losgelassen.",
+     "ko": "[십 퍼센트를]로 읽고 ㅂ을 터뜨리지 않았다."
+    },
+    {
+     "de": "Nach -ㄴ데 hoch → und eine kurze Pause.",
+     "ko": "\"-ㄴ데\"를 올리고 짧게 쉬었다."
+    },
+    {
+     "de": "Ich kann sagen, was etwas kostet und wie viel Rabatt ich bekommen habe.",
+     "ko": "가격과 할인을 말할 수 있다."
+    }
+   ]
+  }
+ ],
+ "fullChecks": [
+  {
+   "de": "Ich habe alle drei Sätze gelesen, mit langen Pausen dazwischen.",
+   "ko": "세 문장을 읽고 문장 사이에서 길게 쉬었다."
+  },
+  {
+   "de": "Nach 사고 und 8,000원인데: Stimme hoch und kurze Pause.",
+   "ko": "\"사고\"와 \"8,000원인데\" 뒤에서 올리고 짧게 쉬었다."
+  },
+  {
+   "de": "Zahlen flüssig gelesen: [팔처 눠닌데], [십 퍼센트를].",
+   "ko": "숫자를 막힘없이 읽었다: [팔처 눠닌데], [십 퍼센트를]."
+  },
+  {
+   "de": "Meine Aufnahme ist ungefähr so lang wie das Vorbild (etwa 11 Sekunden).",
+   "ko": "내 녹음 길이가 원어민과 비슷했다 (약 11초)."
+  }
+ ]
+}
