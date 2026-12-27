@@ -310,9 +310,9 @@ function genQ1(type) {
 }
 function vG1() {
  const q = G.q, done = G.st === 'done';
- const btns = q.opts.map(o => { let c = ''; if (done) { if (o.id === q.correct) c = ' ok'; else if (o.id === G.pickId) c = ' bad'; } return '<button class="opt wide' + c + '" data-a="pick" data-id="' + o.id + '"' + (done ? ' disabled' : '') + '><span class="ko">' + o.s.ko + '</span>' + romLine(o.s.r) + '</button>'; }).join('');
+ const btns = q.opts.map(o => { let c = ''; if (done) { if (String(o.id) === String(q.correct)) c = ' ok'; else if (String(o.id) === String(G.pickId)) c = ' bad'; } return '<button class="opt wide' + c + '" data-a="pick" data-id="' + o.id + '"' + (done ? ' disabled' : '') + '><span class="ko">' + o.s.ko + '</span>' + romLine(o.s.r) + '</button>'; }).join('');
  const corr = q.opts.find(o => o.id === q.correct).s;
- const fb = done ? fbBox(G.pickId === q.correct ? 'ok' : 'bad', G.pickId === q.correct ? t('right') : t('wrong') + ' ' + t('answer'), corr, q.de(q.correct)) + '<button class="cta" data-a="next">' + (G.i + 1 >= G.n ? t('finish') : t('next')) + '</button>' : '';
+ const fb = done ? fbBox(String(G.pickId) === String(q.correct) ? 'ok' : 'bad', String(G.pickId) === String(q.correct) ? t('right') : t('wrong') + ' ' + t('answer'), corr, q.de(q.correct)) + '<button class="cta" data-a="next">' + (G.i + 1 >= G.n ? t('finish') : t('next')) + '</button>' : '';
  return hudHTML() + '<div class="scene pic">' + calSVG(q.cal) + '</div><div class="q">' + q.q + '</div><div class="qde">' + q.hint + '</div><div class="opts">' + btns + '</div>' + fb;
 }
 /* ---- game 2: clock ---- */
