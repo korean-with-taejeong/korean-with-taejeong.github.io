@@ -15,8 +15,8 @@
  "voice": "Danbi",
  "model": "eleven_v4",
  "focus": {
-  "de": "Ortswörter 위에 · 앞에 · 사이에 · 왼쪽에 · 에 ↔ 에서 · [커비]",
-  "ko": "위치 말 · 에/에서 · 합니다체 · [커비]"
+  "de": "Ortswörter 위에 · 앞에 · 사이에 · 왼쪽에 · 에 ↔ 에서 · [커비] ↔ 커피",
+  "ko": "위치 말 · 에/에서 · 합니다체 · [커비] ↔ 커피"
  },
  "audio": "audio/10-truongs-room.mp3",
  "text": "여기는 쯔엉 씨 방입니다. 방에 책상이 있습니다. 쯔엉 씨는 여기에서 공부를 합니다. 책상 위에 컴퓨터, 공책, 연필, 컵이 있습니다. 컴퓨터 앞에 공책과 연필이 있습니다. 공책은 연필과 컵 사이에 있습니다. 책상 왼쪽에 가방이 있습니다.",
@@ -899,6 +899,15 @@
      }
     ],
     [
+     "소리",
+     8,
+     17,
+     {
+      "de": "Nicht verwechseln: 컵이 [커비] (die Tasse) – weiches ㅂ ohne Luft. 커피 (Kaffee) hat ㅍ mit starkem Luftstoß. Beide Wörter hörst du auf der ★-Karte direkt nacheinander.",
+      "ko": "\"컵이\" [커비]는 부드러운 ㅂ, \"커피\"는 바람이 센 ㅍ. ★ 카드에서 이어 들어 봐요."
+     }
+    ],
+    [
      "억양",
      8,
      "@t",
@@ -998,6 +1007,15 @@
      }
     ],
     [
+     "소리",
+     12,
+     26,
+     {
+      "de": "컵 allein: Für ㅂ schließen sich die Lippen und bleiben zu – kein „p“-Knall und kein „ə“ danach (nicht „kəpə“).",
+      "ko": "받침 ㅂ: 입술을 닫고 그대로 – 터뜨리지 않아요."
+     }
+    ],
+    [
      "발음 변화",
      12,
      27,
@@ -1086,6 +1104,26 @@
    ],
    "idi": [
     {
+     "de": "★ 컵 [커비] ↔ 커피",
+     "tag": {
+      "de": "Aussprache",
+      "ko": "발음"
+     },
+     "mean": {
+      "de": "Tasse, Becher ↔ Kaffee – nicht verwechseln!",
+      "ko": "컵(cup) ↔ 커피(coffee)"
+     },
+     "note": {
+      "de": "컵 = Tasse, Becher (vom englischen „cup“). Am Wortende schließt ㅂ nur die Lippen – ohne Luft: [컵]. Mit 이 rutscht ㅂ zum Vokal und klingt weich wie „b“: 컵이 [커비]. 커피 = Kaffee (von „coffee“): ㅍ mit einem starken Luftstoß. Test: Halte die Hand vor den Mund – bei 피 spürst du Luft, bei 비 fast keine. ▶ spielt 컵이 있습니다 und 커피가 있습니다 direkt nacheinander.",
+      "ko": "컵이 [커비]: ㅂ은 부드럽게, 바람 없이. 커피: ㅍ은 바람이 세게. 손을 입 앞에 대고 비교해요. ▶ \"컵이 있습니다\" → \"커피가 있습니다\" 이어 듣기."
+     },
+     "s": 8,
+     "t": [
+      22.4,
+      25.08
+     ]
+    },
+    {
      "de": "N 위에 · 앞에 · 뒤에",
      "tag": {
       "de": "Grammatik",
@@ -1172,8 +1210,8 @@
      "ko": "나열할 때 쉼표마다 올리고 짧게 쉬었다."
     },
     {
-     "de": "컵이 klang wie [커비].",
-     "ko": "\"컵이\"를 [커비]로 읽었다."
+     "de": "컵이 [커비] (weiches ㅂ, ohne Luft) und 커피 (ㅍ mit Luft) klar unterschieden.",
+     "ko": "\"컵이\" [커비]와 \"커피\"를 구별해서 말했다."
     },
     {
      "de": "앞에 [아페], 공책은 [공채근] und 왼쪽에 [왼쪼게] habe ich verbunden.",
