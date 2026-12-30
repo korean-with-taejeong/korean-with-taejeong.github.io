@@ -1,0 +1,1873 @@
+{
+ "id": "17-nureongi",
+ "num": {
+  "en": "Lesson 17",
+  "ko": "17과"
+ },
+ "title": {
+  "en": "Nureongi the loyal dog",
+  "ko": "누렁이 이야기"
+ },
+ "level": "B1",
+ "voice": "Danbi",
+ "model": "eleven_v4",
+ "focus": {
+  "en": "기르며 · 잠이 들다 · 불이 나다 · 깨웠지만 · 적셔 · 뒹굴며 · 슬픔에 빠지다 · [옌날] · [물까] · [적쎠]",
+  "ko": "기르며 · 잠이 들다 · 불이 나다 · 깨웠지만 · 적셔 · 뒹굴며 · 슬픔에 빠지다 · [옌날] · [물까] · [적쎠]"
+ },
+ "audio": "audio/17-nureongi.mp3",
+ "text": "옛날 어느 마을에 한 할아버지가 ‘누렁이’라는 개를 기르며 살고 있었어요. 어느 날 할아버지가 술을 많이 마시고 풀밭에서 잠이 들었어요. 그때, 숲에서 불이 났어요. 누렁이는 할아버지를 깨웠지만 할아버지는 일어나지 않았어요. 그래서 누렁이는 물가로 가서 자기 몸에 물을 적셔 불이 붙은 잔디 위를 뒹굴며 불을 껐어요. 그렇게 할아버지를 구하고 죽었어요.",
+ "words": [
+  {
+   "t": "옛날",
+   "s": 0.02,
+   "e": 0.56,
+   "p": "옌날",
+   "tags": [
+    "비음화"
+   ],
+   "r": "yennal"
+  },
+  {
+   "t": "어느",
+   "s": 0.64,
+   "e": 0.8,
+   "r": "eoneu"
+  },
+  {
+   "t": "마을에",
+   "s": 0.88,
+   "e": 1.38,
+   "p": "마으레",
+   "tags": [
+    "연음"
+   ],
+   "r": "maeure"
+  },
+  {
+   "t": "한",
+   "s": 1.42,
+   "e": 1.76,
+   "r": "han"
+  },
+  {
+   "t": "할아버지가",
+   "s": 1.84,
+   "e": 2.72,
+   "p": "하라버지가",
+   "tags": [
+    "연음"
+   ],
+   "r": "harabeojiga"
+  },
+  {
+   "t": "‘누렁이’라는",
+   "s": 2.83,
+   "e": 3.52,
+   "r": "nureongiraneun",
+   "f": 1
+  },
+  {
+   "t": "개를",
+   "s": 3.6,
+   "e": 3.84,
+   "r": "gaereul"
+  },
+  {
+   "t": "기르며",
+   "s": 3.88,
+   "e": 4.24,
+   "r": "gireumyeo"
+  },
+  {
+   "t": "살고",
+   "s": 4.3,
+   "e": 4.52,
+   "r": "salgo"
+  },
+  {
+   "t": "있었어요.",
+   "s": 4.56,
+   "e": 5.12,
+   "p": "이써써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "isseosseoyo"
+  },
+  {
+   "t": "어느",
+   "s": 5.84,
+   "e": 6.08,
+   "r": "eoneu"
+  },
+  {
+   "t": "날",
+   "s": 6.16,
+   "e": 6.38,
+   "r": "nal"
+  },
+  {
+   "t": "할아버지가",
+   "s": 6.54,
+   "e": 7.36,
+   "p": "하라버지가",
+   "tags": [
+    "연음"
+   ],
+   "r": "harabeojiga"
+  },
+  {
+   "t": "술을",
+   "s": 7.44,
+   "e": 7.68,
+   "p": "수를",
+   "tags": [
+    "연음"
+   ],
+   "r": "sureul"
+  },
+  {
+   "t": "많이",
+   "s": 7.8,
+   "e": 8.0,
+   "p": "마니",
+   "tags": [
+    "ㅎ 탈락"
+   ],
+   "r": "mani"
+  },
+  {
+   "t": "마시고",
+   "s": 8.08,
+   "e": 8.53,
+   "r": "masigo"
+  },
+  {
+   "t": "풀밭에서",
+   "s": 8.62,
+   "e": 9.36,
+   "p": "풀바테서",
+   "tags": [
+    "연음"
+   ],
+   "r": "pulbateseo"
+  },
+  {
+   "t": "잠이",
+   "s": 9.48,
+   "e": 9.68,
+   "p": "자미",
+   "tags": [
+    "연음"
+   ],
+   "r": "jami",
+   "f": 1
+  },
+  {
+   "t": "들었어요.",
+   "s": 9.72,
+   "e": 10.16,
+   "p": "드러써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "deureosseoyo"
+  },
+  {
+   "t": "그때,",
+   "s": 10.8,
+   "e": 11.12,
+   "r": "geuttae"
+  },
+  {
+   "t": "숲에서",
+   "s": 11.5,
+   "e": 12.0,
+   "p": "수페서",
+   "tags": [
+    "연음"
+   ],
+   "r": "supeseo"
+  },
+  {
+   "t": "불이",
+   "s": 12.08,
+   "e": 12.24,
+   "p": "부리",
+   "tags": [
+    "연음"
+   ],
+   "r": "buri",
+   "f": 1
+  },
+  {
+   "t": "났어요.",
+   "s": 12.24,
+   "e": 12.8,
+   "p": "나써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "nasseoyo"
+  },
+  {
+   "t": "누렁이는",
+   "s": 13.52,
+   "e": 14.08,
+   "r": "nureongineun"
+  },
+  {
+   "t": "할아버지를",
+   "s": 14.16,
+   "e": 14.64,
+   "p": "하라버지를",
+   "tags": [
+    "연음"
+   ],
+   "r": "harabeojireul"
+  },
+  {
+   "t": "깨웠지만",
+   "s": 14.72,
+   "e": 15.32,
+   "p": "깨웓찌만",
+   "tags": [
+    "받침 대표음",
+    "경음화"
+   ],
+   "r": "kkaewotjjiman",
+   "f": 1
+  },
+  {
+   "t": "할아버지는",
+   "s": 15.54,
+   "e": 16.24,
+   "p": "하라버지는",
+   "tags": [
+    "연음"
+   ],
+   "r": "harabeojineun"
+  },
+  {
+   "t": "일어나지",
+   "s": 16.32,
+   "e": 16.72,
+   "p": "이러나지",
+   "tags": [
+    "연음"
+   ],
+   "r": "ireonaji",
+   "f": 1
+  },
+  {
+   "t": "않았어요.",
+   "s": 16.8,
+   "e": 17.36,
+   "p": "아나써요",
+   "tags": [
+    "ㅎ 탈락",
+    "연음"
+   ],
+   "r": "anasseoyo"
+  },
+  {
+   "t": "그래서",
+   "s": 18.0,
+   "e": 18.48,
+   "r": "geuraeseo"
+  },
+  {
+   "t": "누렁이는",
+   "s": 18.56,
+   "e": 19.12,
+   "r": "nureongineun"
+  },
+  {
+   "t": "물가로",
+   "s": 19.22,
+   "e": 19.6,
+   "p": "물까로",
+   "tags": [
+    "경음화"
+   ],
+   "r": "mulkkaro"
+  },
+  {
+   "t": "가서",
+   "s": 19.68,
+   "e": 19.98,
+   "r": "gaseo"
+  },
+  {
+   "t": "자기",
+   "s": 20.12,
+   "e": 20.48,
+   "r": "jagi"
+  },
+  {
+   "t": "몸에",
+   "s": 20.56,
+   "e": 20.8,
+   "p": "모메",
+   "tags": [
+    "연음"
+   ],
+   "r": "mome"
+  },
+  {
+   "t": "물을",
+   "s": 20.88,
+   "e": 21.12,
+   "p": "무를",
+   "tags": [
+    "연음"
+   ],
+   "r": "mureul",
+   "f": 1
+  },
+  {
+   "t": "적셔",
+   "s": 21.2,
+   "e": 21.64,
+   "p": "적쎠",
+   "tags": [
+    "경음화"
+   ],
+   "r": "jeokssyeo"
+  },
+  {
+   "t": "불이",
+   "s": 21.82,
+   "e": 22.08,
+   "p": "부리",
+   "tags": [
+    "연음"
+   ],
+   "r": "buri"
+  },
+  {
+   "t": "붙은",
+   "s": 22.2,
+   "e": 22.4,
+   "p": "부튼",
+   "tags": [
+    "연음"
+   ],
+   "r": "buteun"
+  },
+  {
+   "t": "잔디",
+   "s": 22.56,
+   "e": 22.8,
+   "r": "jandi"
+  },
+  {
+   "t": "위를",
+   "s": 22.88,
+   "e": 23.12,
+   "r": "wireul"
+  },
+  {
+   "t": "뒹굴며",
+   "s": 23.2,
+   "e": 23.68,
+   "r": "dwinggulmyeo",
+   "f": 1
+  },
+  {
+   "t": "불을",
+   "s": 23.72,
+   "e": 24.0,
+   "p": "부를",
+   "tags": [
+    "연음"
+   ],
+   "r": "bureul"
+  },
+  {
+   "t": "껐어요.",
+   "s": 24.08,
+   "e": 24.56,
+   "p": "꺼써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "kkeosseoyo"
+  },
+  {
+   "t": "그렇게",
+   "s": 25.2,
+   "e": 25.84,
+   "p": "그러케",
+   "tags": [
+    "격음화"
+   ],
+   "r": "geureoke"
+  },
+  {
+   "t": "할아버지를",
+   "s": 25.92,
+   "e": 26.48,
+   "p": "하라버지를",
+   "tags": [
+    "연음"
+   ],
+   "r": "harabeojireul"
+  },
+  {
+   "t": "구하고",
+   "s": 26.56,
+   "e": 27.05,
+   "r": "guhago"
+  },
+  {
+   "t": "죽었어요.",
+   "s": 27.1,
+   "e": 27.84,
+   "p": "주거써요",
+   "tags": [
+    "연음"
+   ],
+   "r": "jugeosseoyo",
+   "f": 1
+  }
+ ],
+ "segs": [
+  {
+   "w": [
+    0,
+    2
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    0.0,
+    1.4
+   ]
+  },
+  {
+   "w": [
+    3,
+    7
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    1.4,
+    4.28
+   ]
+  },
+  {
+   "w": [
+    8,
+    9
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    4.28,
+    5.4
+   ]
+  },
+  {
+   "w": [
+    10,
+    11
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    5.6,
+    6.5
+   ]
+  },
+  {
+   "w": [
+    12,
+    15
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    6.5,
+    8.6
+   ]
+  },
+  {
+   "w": [
+    16,
+    18
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    8.6,
+    10.4
+   ]
+  },
+  {
+   "w": [
+    19,
+    19
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    10.62,
+    11.34
+   ]
+  },
+  {
+   "w": [
+    20,
+    22
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    11.34,
+    13.1
+   ]
+  },
+  {
+   "w": [
+    23,
+    25
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    13.24,
+    15.44
+   ]
+  },
+  {
+   "w": [
+    26,
+    28
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    15.44,
+    17.6
+   ]
+  },
+  {
+   "w": [
+    29,
+    30
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    17.76,
+    19.18
+   ]
+  },
+  {
+   "w": [
+    31,
+    32
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    19.18,
+    20.06
+   ]
+  },
+  {
+   "w": [
+    33,
+    36
+   ],
+   "tone": "→",
+   "pause": "|",
+   "t": [
+    20.06,
+    21.74
+   ]
+  },
+  {
+   "w": [
+    37,
+    41
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    21.74,
+    23.71
+   ]
+  },
+  {
+   "w": [
+    42,
+    43
+   ],
+   "tone": "↘",
+   "pause": "||",
+   "t": [
+    23.71,
+    24.84
+   ]
+  },
+  {
+   "w": [
+    44,
+    46
+   ],
+   "tone": "→",
+   "pause": "",
+   "t": [
+    24.96,
+    27.08
+   ]
+  },
+  {
+   "w": [
+    47,
+    47
+   ],
+   "tone": "↘",
+   "pause": "",
+   "t": [
+    27.08,
+    28.08
+   ]
+  }
+ ],
+ "paras": [
+  {
+   "id": "a",
+   "key": "A",
+   "title": {
+    "en": "An old man and his dog",
+    "ko": "할아버지와 누렁이"
+   },
+   "segs": [
+    0,
+    5
+   ],
+   "chunks": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "tr": {
+    "en": "Long ago, in a village, there lived an old man who kept a dog called Nureongi. One day the old man drank a lot and fell asleep in a meadow.",
+    "ko": "Long ago, in a village, there lived an old man who kept a dog called Nureongi. One day the old man drank a lot and fell asleep in a meadow."
+   },
+   "items": [
+    [
+     "발음 변화",
+     0,
+     0,
+     {
+      "en": "옛날 → [옌날]: ㅅ sounds like [ㄷ] and turns into [ㄴ] before ㄴ (비음화). In the audio you hear a long n.",
+      "ko": "ㅅ→[ㄷ]→ㄴ 앞에서 [ㄴ](비음화) → [옌날]."
+     }
+    ],
+    [
+     "발음 변화",
+     0,
+     2,
+     {
+      "en": "마을에 → [마으레]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [마으레]."
+     }
+    ],
+    [
+     "억양",
+     0,
+     "@t",
+     {
+      "en": "Setting the scene (when? where?): the voice rises at 마을에 →.",
+      "ko": "때와 곳: \"마을에\"에서 올려요 →."
+     }
+    ],
+    [
+     "쉼",
+     0,
+     "@p",
+     {
+      "en": "Short pause (|) – then a soft breathy ㅎ for 한.",
+      "ko": "짧게 쉬고 (|) 숨소리 ㅎ로 \"한\"."
+     }
+    ],
+    [
+     "발음 변화",
+     1,
+     4,
+     {
+      "en": "할아버지가 → [하라버지가]: the final consonant moves to the next vowel (연음). You will hear 할아버지 [하라버지] many times in this story.",
+      "ko": "받침이 넘어가요(연음) → [하라버지가]. 이 이야기에 여러 번 나와요."
+     }
+    ],
+    [
+     "강조",
+     1,
+     5,
+     {
+      "en": "New information: the dog’s name, ‘누렁이’. Korean has no word stress – bold only marks new information or contrast.",
+      "ko": "새 정보: 개 이름 ‘누렁이’. 한국어에는 단어 강세가 없어서, 굵은 글씨는 새 정보와 대조만 표시해요."
+     }
+    ],
+    [
+     "소리",
+     1,
+     5,
+     {
+      "en": "누렁이: the final ㅇ of 렁 does NOT move to 이 – say 누렁-이 with “ng”, never 누러니.",
+      "ko": "받침 ㅇ은 넘어가지 않아요: [누렁이] (누러니 아님)."
+     }
+    ],
+    [
+     "억양",
+     1,
+     "@t",
+     {
+      "en": "-(으)며 links two things he did (kept a dog AND lived): the voice stays up →, no pause.",
+      "ko": "\"-며\"로 이어요: 쉬지 않고 →."
+     }
+    ],
+    [
+     "발음 변화",
+     2,
+     9,
+     {
+      "en": "있었어요 → [이써써요]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [이써써요]."
+     }
+    ],
+    [
+     "억양",
+     2,
+     "@t",
+     {
+      "en": "End of the sentence: the voice falls ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     2,
+     "@p",
+     {
+      "en": "Long pause (||) – about 0.6 seconds.",
+      "ko": "길게 쉬어요 (||). 약 0.6초."
+     }
+    ],
+    [
+     "억양",
+     3,
+     "@t",
+     {
+      "en": "어느 날 (one day) starts a new scene: up →.",
+      "ko": "\"어느 날\": 새 장면, 올려요 →."
+     }
+    ],
+    [
+     "쉼",
+     3,
+     "@p",
+     {
+      "en": "Short pause (|) with a breath – about 0.2 seconds.",
+      "ko": "숨을 쉬며 짧게 쉬어요 (|). 약 0.2초."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     12,
+     {
+      "en": "할아버지가 → [하라버지가]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [하라버지가]."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     13,
+     {
+      "en": "술을 → [수를]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [수를]."
+     }
+    ],
+    [
+     "발음 변화",
+     4,
+     14,
+     {
+      "en": "많이 → [마니]: the ㅎ of ㄶ is silent before a vowel (ㅎ 탈락).",
+      "ko": "ㄶ의 ㅎ은 소리 나지 않아요 → [마니]."
+     }
+    ],
+    [
+     "억양",
+     4,
+     "@t",
+     {
+      "en": "-고: first he drank, then … – the voice rises high on 마시고 →. The short silence before 풀밭에서 is the ㅍ closure, not a pause.",
+      "ko": "\"-고\": 높이 올려요 →. \"풀밭에서\" 앞의 짧은 조용함은 ㅍ을 위해 막은 것이에요."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     16,
+     {
+      "en": "풀밭에서 → [풀바테서]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [풀바테서]."
+     }
+    ],
+    [
+     "강조",
+     5,
+     17,
+     {
+      "en": "New information: he fell asleep (잠이 들었어요).",
+      "ko": "새 정보: \"잠이\" 들었어요."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     17,
+     {
+      "en": "잠이 → [자미]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [자미]."
+     }
+    ],
+    [
+     "발음 변화",
+     5,
+     18,
+     {
+      "en": "들었어요 → [드러써요]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [드러써요]."
+     }
+    ],
+    [
+     "억양",
+     5,
+     "@t",
+     {
+      "en": "End of the sentence: the voice falls ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     5,
+     "@p",
+     {
+      "en": "Long pause (||) – about 0.6 seconds.",
+      "ko": "길게 쉬어요 (||). 약 0.6초."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "en": "옛날 어느 마을에 → | 한 할아버지가 … 기르며 → 살고 있었어요 ↘",
+      "ko": "옛날 어느 마을에 → | 한 할아버지가 … 기르며 → 살고 있었어요 ↘"
+     },
+     {
+      "en": "A typical story opening: when and where first, a short pause, then who.",
+      "ko": "이야기 시작: 때·곳 → 짧게 쉼 → 누가."
+     }
+    ],
+    [
+     {
+      "en": "어느 날 → | 할아버지가 … 마시고 → 풀밭에서 잠이 들었어요 ↘",
+      "ko": "어느 날 → | 할아버지가 … 마시고 → 풀밭에서 잠이 들었어요 ↘"
+     },
+     {
+      "en": "“One day” opens the action. -고 joins drinking and falling asleep.",
+      "ko": "\"어느 날\"로 사건 시작, \"-고\"로 이어요."
+     }
+    ],
+    [
+     {
+      "en": "[옌날] · [하라버지가] · [마니] · [자미]",
+      "ko": "[옌날] · [하라버지가] · [마니] · [자미]"
+     },
+     {
+      "en": "Nasalisation, linking and silent ㅎ – but ㅇ never moves: [누렁이].",
+      "ko": "비음화, 연음, ㅎ 탈락. 받침 ㅇ은 넘어가지 않아요."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "★ 옛날",
+     "tag": {
+      "en": "Vocabulary",
+      "ko": "어휘"
+     },
+     "mean": {
+      "en": "long ago, once upon a time",
+      "ko": "아주 오래전"
+     },
+     "note": {
+      "en": "The classic way to start a Korean story: 옛날 어느 마을에 … (Long ago, in a village …) or 옛날 옛날에 … (Once upon a time …). Pronounced [옌날].",
+      "ko": "이야기의 시작: 옛날 어느 마을에 / 옛날 옛날에. [옌날]."
+     },
+     "s": 0
+    },
+    {
+     "de": "★ ‘누렁이’",
+     "tag": {
+      "en": "Vocabulary",
+      "ko": "어휘"
+     },
+     "mean": {
+      "en": "Nureongi – a typical name for a yellowish dog",
+      "ko": "누런 개를 부르는 이름"
+     },
+     "note": {
+      "en": "From 누렇다 (yellowish) + -이. Many Korean country dogs are called 누렁이 or 바둑이 (spotted). N(이)라는 N = an N called N: ‘누렁이’라는 개.",
+      "ko": "누렇다 + -이. N(이)라는 N: ‘누렁이’라는 개."
+     },
+     "s": 1
+    },
+    {
+     "de": "★ (개를) 기르며",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "keeping (a dog), and …",
+      "ko": "개를 키우면서"
+     },
+     "note": {
+      "en": "기르다 = to keep/raise (an animal), to grow (plants, hair); in speech also 키우다. -(으)며 = and / while – the written form of -(으)면서: 개를 기르며 살았어요 = he lived keeping a dog.",
+      "ko": "기르다 = 키우다. \"-(으)며\" = \"-(으)면서\" (글말)."
+     },
+     "s": 1
+    },
+    {
+     "de": "N(이)라는 N",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "an N called / named N",
+      "ko": "이름이 N인"
+     },
+     "note": {
+      "en": "‘누렁이’라는 개 = a dog called Nureongi. After a vowel: 라는 (누렁이라는), after a consonant: 이라는 (민준이라는 친구).",
+      "ko": "받침 없으면 라는, 있으면 이라는."
+     },
+     "s": 1
+    },
+    {
+     "de": "★ 잠이 들다",
+     "tag": {
+      "en": "Expression",
+      "ko": "표현"
+     },
+     "mean": {
+      "en": "to fall asleep",
+      "ko": "잠을 자기 시작하다"
+     },
+     "note": {
+      "en": "잠 = sleep; 들다 = to enter. 잠이 들었어요 = he fell asleep. Also written as one verb: 잠들다. Compare 잠을 자다 = to sleep. Pronounced [자미 드러써요].",
+      "ko": "잠이 들다 = 잠들다. 잠을 자다와 비교. [자미 드러써요]."
+     },
+     "s": 5
+    },
+    {
+     "de": "-고 (and then)",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "and then – one action after another",
+      "ko": "앞의 일 다음에"
+     },
+     "note": {
+      "en": "술을 많이 마시고 잠이 들었어요 = he drank a lot and (then) fell asleep. The tense goes only at the end: 마시고 … 들었어요.",
+      "ko": "시제는 마지막에만: 마시고 … 들었어요."
+     },
+     "s": 4
+    }
+   ],
+   "checks": [
+    {
+     "en": "옛날 [옌날], 마을에 [마으레] and 할아버지가 [하라버지가] were linked.",
+     "ko": "[옌날], [마으레], [하라버지가]를 이어 읽었다."
+    },
+    {
+     "en": "‘누렁이’ with “ng” – not 누러니.",
+     "ko": "‘누렁이’를 받침 ㅇ으로 읽었다 (누러니 아님)."
+    },
+    {
+     "en": "Short pauses after 마을에 and 어느 날, long pauses after the sentences.",
+     "ko": "\"마을에\", \"어느 날\" 뒤 짧게, 문장 뒤 길게 쉬었다."
+    },
+    {
+     "en": "I can use 기르다 and 잠이 들다 in my own sentences.",
+     "ko": "\"기르다\", \"잠이 들다\"로 문장을 만들 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "key": "B",
+   "title": {
+    "en": "Fire!",
+    "ko": "불이 났어요"
+   },
+   "segs": [
+    6,
+    9
+   ],
+   "chunks": [
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     8,
+     9
+    ]
+   ],
+   "tr": {
+    "en": "At that moment, a fire broke out in the forest. Nureongi tried to wake the old man, but the old man didn’t get up.",
+    "ko": "At that moment, a fire broke out in the forest. Nureongi tried to wake the old man, but the old man didn’t get up."
+   },
+   "items": [
+    [
+     "소리",
+     6,
+     19,
+     {
+      "en": "그때: tense ㄸ – tight throat, no puff of air. Not 그대 (soft) and not 그태 (with air). In the audio the voice starts right after the closure.",
+      "ko": "된소리 ㄸ: 그대(예사소리)도 그태(거센소리)도 아니에요."
+     }
+    ],
+    [
+     "억양",
+     6,
+     "@t",
+     {
+      "en": "그때 (at that moment) – the voice goes up →: something is about to happen.",
+      "ko": "\"그때\": 올려요 → (무슨 일이 생겨요)."
+     }
+    ],
+    [
+     "쉼",
+     6,
+     "@p",
+     {
+      "en": "Short pause (|) at the comma – about 0.3 seconds.",
+      "ko": "쉼표에서 짧게 쉬어요 (|). 약 0.3초."
+     }
+    ],
+    [
+     "발음 변화",
+     7,
+     20,
+     {
+      "en": "숲에서 → [수페서]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [수페서]."
+     }
+    ],
+    [
+     "강조",
+     7,
+     21,
+     {
+      "en": "New information: fire (불)!",
+      "ko": "새 정보: \"불\"!"
+     }
+    ],
+    [
+     "발음 변화",
+     7,
+     21,
+     {
+      "en": "불이 → [부리]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [부리]."
+     }
+    ],
+    [
+     "발음 변화",
+     7,
+     22,
+     {
+      "en": "났어요 → [나써요]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [나써요]."
+     }
+    ],
+    [
+     "억양",
+     7,
+     "@t",
+     {
+      "en": "End of the sentence: the voice falls ↘ (a small lift at the very end is normal).",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     7,
+     "@p",
+     {
+      "en": "Long pause (||) – about 0.6 seconds.",
+      "ko": "길게 쉬어요 (||). 약 0.6초."
+     }
+    ],
+    [
+     "발음 변화",
+     8,
+     24,
+     {
+      "en": "할아버지를 → [하라버지를]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [하라버지를]."
+     }
+    ],
+    [
+     "강조",
+     8,
+     25,
+     {
+      "en": "Contrast, part 1: he woke him … (깨웠지만)",
+      "ko": "대조 1: \"깨웠지만\" …"
+     }
+    ],
+    [
+     "발음 변화",
+     8,
+     25,
+     {
+      "en": "깨웠지만 → [깨웓찌만]: ㅆ sounds like [ㄷ] (받침 대표음) and makes ㅈ tense [ㅉ] (경음화).",
+      "ko": "받침 ㅆ → [ㄷ], ㅈ → [ㅉ] → [깨웓찌만]."
+     }
+    ],
+    [
+     "억양",
+     8,
+     "@t",
+     {
+      "en": "-지만 (but): the voice goes up on 지 and comes down a little before the pause – the sentence is not finished →.",
+      "ko": "\"-지만\": \"지\"에서 올렸다가 조금 내리고 쉬어요. 문장은 계속 →."
+     }
+    ],
+    [
+     "쉼",
+     8,
+     "@p",
+     {
+      "en": "Short pause (|) with a breath – about 0.25 seconds.",
+      "ko": "숨을 쉬며 짧게 쉬어요 (|). 약 0.25초."
+     }
+    ],
+    [
+     "발음 변화",
+     9,
+     26,
+     {
+      "en": "할아버지는 → [하라버지는]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [하라버지는]."
+     }
+    ],
+    [
+     "강조",
+     9,
+     27,
+     {
+      "en": "Contrast, part 2: … but he didn’t get up (일어나지).",
+      "ko": "대조 2: … \"일어나지\" 않았어요."
+     }
+    ],
+    [
+     "발음 변화",
+     9,
+     27,
+     {
+      "en": "일어나지 → [이러나지]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [이러나지]."
+     }
+    ],
+    [
+     "발음 변화",
+     9,
+     28,
+     {
+      "en": "않았어요 → [아나써요]: the ㅎ of ㄶ is silent (ㅎ 탈락), ㄴ and ㅆ move on (연음).",
+      "ko": "ㅎ 탈락 + 연음 → [아나써요]."
+     }
+    ],
+    [
+     "억양",
+     9,
+     "@t",
+     {
+      "en": "End of the sentence: the voice falls ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     9,
+     "@p",
+     {
+      "en": "Long pause (||) – about 0.6 seconds.",
+      "ko": "길게 쉬어요 (||). 약 0.6초."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "en": "그때, → | 숲에서 불이 났어요 ↘",
+      "ko": "그때, → | 숲에서 불이 났어요 ↘"
+     },
+     {
+      "en": "A dramatic turn: 그때 – short pause – the news (불이 났어요).",
+      "ko": "극적인 순간: 그때 → 쉼 → 사건."
+     }
+    ],
+    [
+     {
+      "en": "누렁이는 할아버지를 깨웠지만 → | 할아버지는 일어나지 않았어요 ↘",
+      "ko": "누렁이는 할아버지를 깨웠지만 → | 할아버지는 일어나지 않았어요 ↘"
+     },
+     {
+      "en": "-지만 sets up a contrast: what the dog did ↔ what the man didn’t do.",
+      "ko": "\"-지만\": 누렁이가 한 일 ↔ 할아버지가 하지 않은 일."
+     }
+    ],
+    [
+     {
+      "en": "[그때] · [깨웓찌만] · [아나써요]",
+      "ko": "[그때] · [깨웓찌만] · [아나써요]"
+     },
+     {
+      "en": "Tense sounds (ㄸ, ㅉ) and silent ㅎ.",
+      "ko": "된소리(ㄸ, ㅉ)와 ㅎ 탈락."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "★ 그때",
+     "tag": {
+      "en": "Vocabulary",
+      "ko": "어휘"
+     },
+     "mean": {
+      "en": "at that moment, then",
+      "ko": "바로 그 시간에"
+     },
+     "note": {
+      "en": "그 (that) + 때 (time). Very common in stories: 그때, 숲에서 불이 났어요. Pronounced with tense ㄸ: [그때].",
+      "ko": "그 + 때. [그때] (된소리)."
+     },
+     "s": 6
+    },
+    {
+     "de": "★ 불이 나다",
+     "tag": {
+      "en": "Expression",
+      "ko": "표현"
+     },
+     "mean": {
+      "en": "a fire breaks out",
+      "ko": "불이 시작되다"
+     },
+     "note": {
+      "en": "불 = fire; 나다 = to break out, happen. 숲에서 불이 났어요 = a fire broke out in the forest. Opposite in part C: 불을 끄다 (to put out a fire).",
+      "ko": "불이 나다 ↔ 불을 끄다."
+     },
+     "s": 7
+    },
+    {
+     "de": "★ 깨웠지만",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "(he) woke (him), but …",
+      "ko": "깨웠어요. 하지만 …"
+     },
+     "note": {
+      "en": "깨우다 = to wake someone up (you do it to another person); 깨다 = to wake up (yourself). -지만 = but: 깨웠지만 일어나지 않았어요. Pronounced [깨웓찌만].",
+      "ko": "깨우다(다른 사람을) ↔ 깨다(내가). \"-지만\" = 하지만. [깨웓찌만]."
+     },
+     "s": 8
+    },
+    {
+     "de": "일어나다 · -지 않다",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "to get up · not …",
+      "ko": "일어나다, -지 않다"
+     },
+     "note": {
+      "en": "일어나다 = to get up (from bed or the ground). -지 않다 = not: 일어나지 않았어요 = he did not get up. Same as 안 일어났어요.",
+      "ko": "일어나지 않았어요 = 안 일어났어요."
+     },
+     "s": 9
+    }
+   ],
+   "checks": [
+    {
+     "en": "그때 with tense ㄸ – not 그대 – and a short pause after the comma.",
+     "ko": "\"그때\"를 된소리로 읽고 쉼표에서 짧게 쉬었다."
+    },
+    {
+     "en": "깨웠지만 [깨웓찌만], then a short pause.",
+     "ko": "[깨웓찌만]으로 읽고 짧게 쉬었다."
+    },
+    {
+     "en": "않았어요 [아나써요], falling at the end ↘.",
+     "ko": "[아나써요]로 읽고 끝을 내렸다 ↘."
+    },
+    {
+     "en": "I can explain 깨우다 vs 깨다 and use -지만.",
+     "ko": "\"깨우다\"와 \"깨다\"를 구별하고 \"-지만\"을 쓸 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "key": "C",
+   "title": {
+    "en": "Nureongi saves him",
+    "ko": "할아버지를 구한 누렁이"
+   },
+   "segs": [
+    10,
+    16
+   ],
+   "chunks": [
+    [
+     10
+    ],
+    [
+     11
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     12
+    ],
+    [
+     13
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     14
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     15
+    ],
+    [
+     16
+    ],
+    [
+     15,
+     16
+    ]
+   ],
+   "tr": {
+    "en": "So Nureongi went to the water, soaked his own body, and put out the fire by rolling around on the burning grass. That is how he saved the old man – and died.",
+    "ko": "So Nureongi went to the water, soaked his own body, and put out the fire by rolling around on the burning grass. That is how he saved the old man – and died."
+   },
+   "items": [
+    [
+     "억양",
+     10,
+     "@t",
+     {
+      "en": "그래서 누렁이는: the voice goes up and on →.",
+      "ko": "\"그래서 누렁이는\": 올려서 이어요 →."
+     }
+    ],
+    [
+     "발음 변화",
+     11,
+     31,
+     {
+      "en": "물가로 → [물까로]: 가 after ㄹ is tense [까] here (경음화). In the audio the voice stops completely for ㄲ.",
+      "ko": "ㄹ 뒤 \"가\" → [까](경음화) → [물까로]."
+     }
+    ],
+    [
+     "억양",
+     11,
+     "@t",
+     {
+      "en": "-아서: he went there AND (there) …: up →.",
+      "ko": "\"-아서\": 가서 거기에서 … →."
+     }
+    ],
+    [
+     "쉼",
+     11,
+     "@p",
+     {
+      "en": "Short pause (|) with a breath – about 0.2 seconds.",
+      "ko": "숨을 쉬며 짧게 쉬어요 (|). 약 0.2초."
+     }
+    ],
+    [
+     "소리",
+     12,
+     33,
+     {
+      "en": "자기: ㄱ between two vowels is soft, almost like “g” – not 자끼, not 자키.",
+      "ko": "모음 사이 ㄱ은 부드럽게: [자기] (자끼·자키 아님)."
+     }
+    ],
+    [
+     "발음 변화",
+     12,
+     34,
+     {
+      "en": "몸에 → [모메]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [모메]."
+     }
+    ],
+    [
+     "강조",
+     12,
+     35,
+     {
+      "en": "The key action: water (물을) on his body.",
+      "ko": "핵심: \"물을\" 적셔요."
+     }
+    ],
+    [
+     "발음 변화",
+     12,
+     35,
+     {
+      "en": "물을 → [무를]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [무를]."
+     }
+    ],
+    [
+     "발음 변화",
+     12,
+     36,
+     {
+      "en": "적셔 → [적쎠]: after ㄱ, ㅅ becomes tense [ㅆ] (경음화) – in the audio a long, sharp [ss].",
+      "ko": "ㄱ 뒤 ㅅ → [ㅆ](경음화) → [적쎠]."
+     }
+    ],
+    [
+     "억양",
+     12,
+     "@t",
+     {
+      "en": "적셔 (= 적셔서, soaked and …) rises →.",
+      "ko": "\"적셔\"(= 적셔서)에서 올려요 →."
+     }
+    ],
+    [
+     "쉼",
+     12,
+     "@p",
+     {
+      "en": "Short pause (|) – about 0.2 seconds.",
+      "ko": "짧게 쉬어요 (|). 약 0.2초."
+     }
+    ],
+    [
+     "발음 변화",
+     13,
+     37,
+     {
+      "en": "불이 → [부리]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [부리]."
+     }
+    ],
+    [
+     "발음 변화",
+     13,
+     38,
+     {
+      "en": "붙은 → [부튼]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [부튼]."
+     }
+    ],
+    [
+     "강조",
+     13,
+     41,
+     {
+      "en": "New information: how? By rolling around (뒹굴며).",
+      "ko": "새 정보: 어떻게? \"뒹굴며\"."
+     }
+    ],
+    [
+     "억양",
+     13,
+     "@t",
+     {
+      "en": "-(으)며 (while rolling): up →, straight on to 불을 껐어요.",
+      "ko": "\"-며\": 올려서 바로 이어요 →."
+     }
+    ],
+    [
+     "발음 변화",
+     14,
+     42,
+     {
+      "en": "불을 → [부를]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [부를]."
+     }
+    ],
+    [
+     "발음 변화",
+     14,
+     43,
+     {
+      "en": "껐어요 → [꺼써요]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [꺼써요]."
+     }
+    ],
+    [
+     "억양",
+     14,
+     "@t",
+     {
+      "en": "End of the sentence: the voice falls ↘.",
+      "ko": "문장 끝: 내려요 ↘."
+     }
+    ],
+    [
+     "쉼",
+     14,
+     "@p",
+     {
+      "en": "Long pause (||) – about 0.7 seconds.",
+      "ko": "길게 쉬어요 (||). 약 0.7초."
+     }
+    ],
+    [
+     "발음 변화",
+     15,
+     44,
+     {
+      "en": "그렇게 → [그러케]: ㅎ + ㄱ = [ㅋ] (격음화).",
+      "ko": "ㅎ + ㄱ → [ㅋ](격음화) → [그러케]."
+     }
+    ],
+    [
+     "발음 변화",
+     15,
+     45,
+     {
+      "en": "할아버지를 → [하라버지를]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [하라버지를]."
+     }
+    ],
+    [
+     "억양",
+     15,
+     "@t",
+     {
+      "en": "-고: he saved him AND died – level →, no pause before 죽었어요.",
+      "ko": "\"-고\": 쉬지 않고 →."
+     }
+    ],
+    [
+     "강조",
+     16,
+     47,
+     {
+      "en": "The sad ending: he died (죽었어요).",
+      "ko": "슬픈 결말: \"죽었어요\"."
+     }
+    ],
+    [
+     "발음 변화",
+     16,
+     47,
+     {
+      "en": "죽었어요 → [주거써요]: the final consonant moves to the next vowel (연음).",
+      "ko": "받침이 넘어가요(연음) → [주거써요]."
+     }
+    ],
+    [
+     "억양",
+     16,
+     "@t",
+     {
+      "en": "End of the story: the voice falls low ↘.",
+      "ko": "이야기 끝: 낮게 내려요 ↘."
+     }
+    ]
+   ],
+   "why": [
+    [
+     {
+      "en": "물가로 가서 → | 자기 몸에 물을 적셔 → | 불이 붙은 잔디 위를 뒹굴며 → 불을 껐어요 ↘",
+      "ko": "물가로 가서 → | 자기 몸에 물을 적셔 → | 불이 붙은 잔디 위를 뒹굴며 → 불을 껐어요 ↘"
+     },
+     {
+      "en": "One long sentence, four steps: go → soak → roll → put out. Short pauses between the steps, the voice falls only at the end.",
+      "ko": "긴 문장, 네 단계: 가서 → 적셔 → 뒹굴며 → 껐어요. 끝에서만 내려요."
+     }
+    ],
+    [
+     {
+      "en": "그렇게 할아버지를 구하고 → 죽었어요 ↘",
+      "ko": "그렇게 할아버지를 구하고 → 죽었어요 ↘"
+     },
+     {
+      "en": "-고 joins saving and dying in one breath – the sad end of the story.",
+      "ko": "\"-고\"로 구하고 죽었어요. 슬픈 끝."
+     }
+    ],
+    [
+     {
+      "en": "[물까로] · [적쎠] · [부튼] · [그러케]",
+      "ko": "[물까로] · [적쎠] · [부튼] · [그러케]"
+     },
+     {
+      "en": "Tense and aspirated sounds – and a soft ㄱ in 자기.",
+      "ko": "된소리·거센소리, 그리고 \"자기\"의 부드러운 ㄱ."
+     }
+    ]
+   ],
+   "idi": [
+    {
+     "de": "★ 물가",
+     "tag": {
+      "en": "Vocabulary",
+      "ko": "어휘"
+     },
+     "mean": {
+      "en": "waterside, edge of the water",
+      "ko": "물이 있는 곳의 가장자리"
+     },
+     "note": {
+      "en": "물 (water) + 가 (edge). Pronounced [물까]. Same 가: 바닷가 (seaside), 강가 [강까] (riverside).",
+      "ko": "물 + 가. [물까]. 바닷가, 강가."
+     },
+     "s": 11
+    },
+    {
+     "de": "★ 자기 (몸)",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "his/her own (body), oneself",
+      "ko": "앞에 나온 사람 자신"
+     },
+     "note": {
+      "en": "자기 refers back to the subject: 누렁이는 자기 몸에 물을 적셨어요 = Nureongi soaked his OWN body. 자기 방 = his/her own room.",
+      "ko": "자기 = 앞에 나온 사람 자신. 자기 몸, 자기 방."
+     },
+     "s": 12
+    },
+    {
+     "de": "★ (물을) 적셔",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "soaking (with water), and …",
+      "ko": "물에 젖게 하다"
+     },
+     "note": {
+      "en": "적시다 = to make wet, to soak. 적시 + 어 → 적셔 (= 적셔서): soaked and then … Pronounced [적쎠]. Intransitive partner: 젖다 (to get wet).",
+      "ko": "적시다 → 적셔(서). 젖다와 비교. [적쎠]."
+     },
+     "s": 12
+    },
+    {
+     "de": "불이 붙다",
+     "tag": {
+      "en": "Expression",
+      "ko": "표현"
+     },
+     "mean": {
+      "en": "to catch fire, be on fire",
+      "ko": "불이 옮아 타기 시작하다"
+     },
+     "note": {
+      "en": "불이 붙은 잔디 = grass that has caught fire (the description comes BEFORE the noun). Pronounced [부리 부튼].",
+      "ko": "불이 붙은 잔디. [부리 부튼]."
+     },
+     "s": 13
+    },
+    {
+     "de": "★ 뒹굴며",
+     "tag": {
+      "en": "Grammar",
+      "ko": "문법"
+     },
+     "mean": {
+      "en": "rolling around, and …",
+      "ko": "누워서 이리저리 구르면서"
+     },
+     "note": {
+      "en": "뒹굴다 = to roll around (on the ground). -(으)며 = while/and (written style): 잔디 위를 뒹굴며 불을 껐어요 = he put out the fire by rolling on the grass. -(으)며 again, like 기르며 in part A.",
+      "ko": "뒹굴다 + -(으)며. A의 \"기르며\"와 같아요."
+     },
+     "s": 13
+    },
+    {
+     "de": "불을 끄다",
+     "tag": {
+      "en": "Expression",
+      "ko": "표현"
+     },
+     "mean": {
+      "en": "to put out a fire",
+      "ko": "불이 타지 않게 하다"
+     },
+     "note": {
+      "en": "끄다 → 꺼요 → 껐어요 (ㅡ drops before 어). Also for lights and devices: 불을 끄세요 (switch off the light). Opposite: 불이 나다 (part B).",
+      "ko": "끄다 → 껐어요. 불을 끄다 ↔ 불이 나다."
+     },
+     "s": 14
+    },
+    {
+     "de": "N을/를 구하다",
+     "tag": {
+      "en": "Expression",
+      "ko": "표현"
+     },
+     "mean": {
+      "en": "to save, rescue N",
+      "ko": "위험에서 살리다"
+     },
+     "note": {
+      "en": "할아버지를 구하고 죽었어요 = he saved the old man and died. 그렇게 = in that way.",
+      "ko": "할아버지를 구하다. 그렇게 = 그런 방법으로."
+     },
+     "s": 15
+    },
+    {
+     "de": "★ 슬픔에 빠지다",
+     "tag": {
+      "en": "Expression",
+      "ko": "표현"
+     },
+     "mean": {
+      "en": "to be overcome with grief (lit. “to fall into sadness”)",
+      "ko": "아주 슬퍼하다"
+     },
+     "note": {
+      "en": "슬픔 = sadness (슬프다 → 슬픔); 빠지다 = to fall into. The next sentence of the story starts: 슬픔에 빠진 할아버지는 … = the grief-stricken old man … ▶ plays “할아버지는 슬픔에 빠졌어요. 슬픔에 빠진 할아버지.” Pronounced [슬프메].",
+      "ko": "슬프다 → 슬픔. 다음 문장: 슬픔에 빠진 할아버지는 … ▶ 원어민 음성. [슬프메]."
+     },
+     "s": 16,
+     "t": [
+      28.64,
+      33.44
+     ]
+    }
+   ],
+   "checks": [
+    {
+     "en": "물가로 [물까로] and 적셔 [적쎠] with tense sounds; 자기 with a soft ㄱ.",
+     "ko": "[물까로], [적쎠]를 된소리로, \"자기\"는 부드럽게 읽었다."
+    },
+    {
+     "en": "Short pauses after 가서 and 적셔, no pause after 뒹굴며.",
+     "ko": "\"가서\", \"적셔\" 뒤에서 짧게 쉬고, \"뒹굴며\" 뒤는 쉬지 않았다."
+    },
+    {
+     "en": "그렇게 [그러케] and the last 죽었어요 falling low ↘.",
+     "ko": "[그러케]로 읽고 \"죽었어요\"를 낮게 내렸다."
+    },
+    {
+     "en": "I can tell the end of the story with 불을 끄다, 구하다 and 슬픔에 빠지다.",
+     "ko": "\"불을 끄다\", \"구하다\", \"슬픔에 빠지다\"로 끝부분을 말할 수 있다."
+    }
+   ]
+  }
+ ],
+ "fullChecks": [
+  {
+   "en": "I told the whole story with long pauses between the sentences.",
+   "ko": "이야기 전체를 문장 사이에서 길게 쉬며 읽었다."
+  },
+  {
+   "en": "Every sentence end fell ↘; the connecting ends (→) stayed up.",
+   "ko": "문장 끝은 내리고(↘), 이어지는 곳(→)은 올렸다."
+  },
+  {
+   "en": "[옌날], ‘누렁이’, 그때, [물까로], [적쎠] and [그러케] were right.",
+   "ko": "[옌날], ‘누렁이’, \"그때\", [물까로], [적쎠], [그러케]를 정확히 읽었다."
+  },
+  {
+   "en": "My recording is about as long as the model (about 28 seconds).",
+   "ko": "내 녹음 길이가 원어민과 비슷했다 (약 28초)."
+  }
+ ]
+}
